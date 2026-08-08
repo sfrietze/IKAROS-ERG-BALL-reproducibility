@@ -1,0 +1,2 @@
+comparison	design	genes_in_count_matrix	genes_with_nonzero_baseMean	significant_up	significant_down	significant_total	padj_threshold	absolute_log2FC_threshold
+IK1_vs_CON_adjusted_for_cell_line	~ cell_line + condition	60669	31356	1091	1205	2296	0.05	1

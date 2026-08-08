@@ -1,0 +1,28 @@
+name	target_degree	label	network	degree_cutoff
+NFE2	406	NFE2	IK6-specific	38
+NR3C2	344	NR3C2	IK6-specific	38
+ETV4	306	ETV4	IK6-specific	38
+MAF	269	MAF	IK6-specific	38
+EGR3	258	EGR3	IK6-specific	38
+ONECUT2	198	ONECUT2	IK6-specific	38
+TBX21	198	TBX21	IK6-specific	38
+DLX1	197	DLX1	IK6-specific	38
+ERG	177	ERG	IK6-specific	38
+EGR2	158	EGR2	IK6-specific	38
+IKZF1	144	IKZF1	IK6-specific	38
+RUNX3	133	RUNX3	IK6-specific	38
+MYB	118	MYB	IK6-specific	38
+HMX2	114		IK6-specific	38
+GFI1	95		IK6-specific	38
+SP2	91		IK6-specific	38
+TCF7	79		IK6-specific	38
+HIC1	71		IK6-specific	38
+MYBL1	64		IK6-specific	38
+LYL1	63		IK6-specific	38
+IRF5	59		IK6-specific	38
+VENTX	51		IK6-specific	38
+NR4A2	47		IK6-specific	38
+ATF3	43		IK6-specific	38
+E2F3	43		IK6-specific	38
+FOSB	38		IK6-specific	38
+LMO2	38		IK6-specific	38

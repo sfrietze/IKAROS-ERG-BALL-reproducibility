@@ -1,0 +1,7 @@
+parameter	value
+displayed_TFs	ETS1,TCF7,EGR2,EBF1,IKZF1,SPIB,PAX5,ELK3,WT1,LEF1,MYB,IRF4,FLI1,ERG,TBX21,GFI1,CEBPA,HEY2
+TF_pair_definition	number of distinct predicted target genes shared by each TF pair
+minimum_shared_targets	53
+node_color	sign of IK1 minus CON mean target degree
+node_size	absolute target-degree change normalized to the largest displayed change
+edge_width	number of shared predicted target genes

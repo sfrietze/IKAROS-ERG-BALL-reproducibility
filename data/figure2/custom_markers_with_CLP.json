@@ -1,0 +1,14 @@
+{
+    "HSC":["NPR3", "CD34", "KIT", "CD33", "CD38"],
+    
+    "CLP":["CD34","FLT3"],
+    
+    "Pro B": ["STAG3", "CYGB", "SOCS2", "DNTT", "TP53INP1", "FAM111B", "TYMS", "SPN", "PTPRC"],
+    
+    "Pre Bl":["TOP2A","MME"],
+    
+    "Pre Bs": ["IGLL1", "VPREB1", "PCDH9", "SOX4", "TCL1A"],    
+
+    "Immature B":["MS4A1", "HLA-DQA1"]
+}
+

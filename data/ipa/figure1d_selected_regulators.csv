@@ -1,0 +1,17 @@
+Regulator,Score,pval,Direction
+IKZF1,3.388,1.66e-14,Activated
+KLF2,1.92,9.6e-8,Activated
+BCL6,2.284,1.47e-5,Activated
+PAX5,2.173,3.62e-4,Activated
+SOX11,2.22,6.69e-4,Activated
+RUNX3,2.357,0.00137,Activated
+TAF4,2.595,0.00154,Activated
+TSC22D3,1.928,0.00368,Activated
+MYC,-2.946,3.48e-10,Inhibited
+SP1,-2.243,1.46e-6,Inhibited
+ERG,-2.972,3.83e-6,Inhibited
+PGR,-2.057,3.05e-5,Inhibited
+TCF12,-2.196,3.21e-5,Inhibited
+TCF4,-2.245,6.26e-5,Inhibited
+KLF4,-2.129,8.26e-5,Inhibited
+NOTCH3,-2.223,9.36e-5,Inhibited

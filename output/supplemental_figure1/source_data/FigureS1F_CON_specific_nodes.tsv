@@ -1,0 +1,31 @@
+name	target_degree	label	network	degree_cutoff
+WT1	380	WT1	CON-specific	39.5
+ERG	216	ERG	CON-specific	39.5
+HEY2	185	HEY2	CON-specific	39.5
+TBX21	174	TBX21	CON-specific	39.5
+CEBPA	158	CEBPA	CON-specific	39.5
+BCL6B	151	BCL6B	CON-specific	39.5
+MYB	118	MYB	CON-specific	39.5
+NR3C2	116	NR3C2	CON-specific	39.5
+IRF4	113	IRF4	CON-specific	39.5
+GFI1	107	GFI1	CON-specific	39.5
+PRDM1	105		CON-specific	39.5
+FLI1	89	FLI1	CON-specific	39.5
+JDP2	82		CON-specific	39.5
+ZNF354C	81		CON-specific	39.5
+FOXO3	75		CON-specific	39.5
+VENTX	72		CON-specific	39.5
+LMO2	70		CON-specific	39.5
+TFAP2E	67		CON-specific	39.5
+E2F3	61		CON-specific	39.5
+LEF1	61	LEF1	CON-specific	39.5
+FOXJ2	59		CON-specific	39.5
+TFAP2A	59		CON-specific	39.5
+ETV1	53		CON-specific	39.5
+ETV5	53		CON-specific	39.5
+ETS2	52		CON-specific	39.5
+ETV3	51		CON-specific	39.5
+BATF	47		CON-specific	39.5
+ELK3	47		CON-specific	39.5
+RORC	47		CON-specific	39.5
+IRF5	41		CON-specific	39.5

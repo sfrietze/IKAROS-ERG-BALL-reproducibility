@@ -1,0 +1,2 @@
+comparison	design	peaks_tested	open	closed	total	padj_threshold	absolute_log2FC_threshold
+IK1_vs_CON_adjusted_for_cell_line	~ cell_line + condition	51118	4047	6480	10527	0.05	1

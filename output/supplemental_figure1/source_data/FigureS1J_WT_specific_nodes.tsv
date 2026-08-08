@@ -1,0 +1,43 @@
+name	target_degree	label	network	degree_cutoff
+FOXO6	486	FOXO6	WT-specific	47.25
+SOX11	456	SOX11	WT-specific	47.25
+ZIC2	390	ZIC2	WT-specific	47.25
+PAX5	280	PAX5	WT-specific	47.25
+INSM1	215	INSM1	WT-specific	47.25
+EBF1	214	EBF1	WT-specific	47.25
+SPI1	209	SPI1	WT-specific	47.25
+HEY2	197	HEY2	WT-specific	47.25
+IRF8	197	IRF8	WT-specific	47.25
+AR	185	AR	WT-specific	47.25
+IRX1	184		WT-specific	47.25
+IRF4	183	IRF4	WT-specific	47.25
+SPIB	177	SPIB	WT-specific	47.25
+WT1	177		WT-specific	47.25
+ISL2	170		WT-specific	47.25
+POU3F3	167		WT-specific	47.25
+HMX3	164		WT-specific	47.25
+FLI1	158	FLI1	WT-specific	47.25
+POU2F2	153		WT-specific	47.25
+TP73	148		WT-specific	47.25
+MAFA	141		WT-specific	47.25
+E2F2	134		WT-specific	47.25
+RUNX2	130	RUNX2	WT-specific	47.25
+CEBPA	118	CEBPA	WT-specific	47.25
+SOX7	114		WT-specific	47.25
+TBX1	105		WT-specific	47.25
+SP4	101		WT-specific	47.25
+FOXO4	100		WT-specific	47.25
+TFAP2A	99		WT-specific	47.25
+BACH2	81		WT-specific	47.25
+FOXO1	79	FOXO1	WT-specific	47.25
+CUX2	78		WT-specific	47.25
+POU2F1	78		WT-specific	47.25
+IRX2	77		WT-specific	47.25
+HEYL	74		WT-specific	47.25
+BARX1	72		WT-specific	47.25
+GABPA	71		WT-specific	47.25
+PRDM1	64		WT-specific	47.25
+TBX19	64		WT-specific	47.25
+ZNF415	52		WT-specific	47.25
+RFX3	49		WT-specific	47.25
+HIC2	48		WT-specific	47.25

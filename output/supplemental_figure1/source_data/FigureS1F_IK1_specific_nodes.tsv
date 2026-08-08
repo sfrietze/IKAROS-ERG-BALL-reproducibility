@@ -1,0 +1,33 @@
+name	target_degree	label	network	degree_cutoff
+SPIB	557	SPIB	IK1-specific	39.25
+PAX5	221	PAX5	IK1-specific	39.25
+EGR2	182	EGR2	IK1-specific	39.25
+POU2F2	155	POU2F2	IK1-specific	39.25
+EBF1	149	EBF1	IK1-specific	39.25
+SPI1	149	SPI1	IK1-specific	39.25
+RUNX3	143	RUNX3	IK1-specific	39.25
+SP2	106	SP2	IK1-specific	39.25
+IKZF1	96	IKZF1	IK1-specific	39.25
+FOXO4	95	FOXO4	IK1-specific	39.25
+HIC1	93		IK1-specific	39.25
+HMX3	86		IK1-specific	39.25
+LYL1	84		IK1-specific	39.25
+GLI1	80		IK1-specific	39.25
+POU2F1	79		IK1-specific	39.25
+TFEC	77		IK1-specific	39.25
+IRF8	75	IRF8	IK1-specific	39.25
+BACH2	70		IK1-specific	39.25
+TBX19	66		IK1-specific	39.25
+SP4	58		IK1-specific	39.25
+HOXC4	53		IK1-specific	39.25
+IRF1	52		IK1-specific	39.25
+RFX3	52		IK1-specific	39.25
+ELF4	50		IK1-specific	39.25
+FOXO1	49		IK1-specific	39.25
+EGR1	48		IK1-specific	39.25
+ETV4	47		IK1-specific	39.25
+NHLH1	46		IK1-specific	39.25
+EGR3	45		IK1-specific	39.25
+TCF7	42	TCF7	IK1-specific	39.25
+ZSCAN22	42		IK1-specific	39.25
+DBP	40		IK1-specific	39.25
