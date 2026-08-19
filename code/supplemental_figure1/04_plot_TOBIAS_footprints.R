@@ -11,32 +11,13 @@ suppressPackageStartupMessages({
   library(tibble)
 })
 
-bed_dir <- paste0(
-  "/slipstream/home/joeboyd/R/IKdata_TOBIAS_analysis/",
-  "output_BINDetect_Combined.all"
-)
+bed_dir <- "data/tobias/bindetect_bound"
 
 bigwig_files <- c(
-  MXP5_CON = paste0(
-    "/slipstream_old/home/sethandy/projects/BALL/NAR_final/",
-    "data/merged_corrected/MXP5_GFP/",
-    "MXP5_GFP_merged_corrected.bw"
-  ),
-  MXP5_IK1 = paste0(
-    "/slipstream_old/home/sethandy/projects/BALL/NAR_final/",
-    "data/merged_corrected/MXP5_IK/",
-    "MXP5_IK_merged_corrected.bw"
-  ),
-  PDX2_CON = paste0(
-    "/slipstream_old/home/sethandy/projects/BALL/NAR_final/",
-    "data/merged_corrected/PDX2_GFP/",
-    "PDX2_GFP_merged_corrected.bw"
-  ),
-  PDX2_IK1 = paste0(
-    "/slipstream_old/home/sethandy/projects/BALL/NAR_final/",
-    "data/merged_corrected/PDX2_IK/",
-    "PDX2_IK_merged_corrected.bw"
-  )
+  MXP5_CON = "data/atac/corrected_bigwigs/MXP5_CON_merged_corrected.bw",
+  MXP5_IK1 = "data/atac/corrected_bigwigs/MXP5_IK1_merged_corrected.bw",
+  PDX2_CON = "data/atac/corrected_bigwigs/PDX2_CON_merged_corrected.bw",
+  PDX2_IK1 = "data/atac/corrected_bigwigs/PDX2_IK1_merged_corrected.bw"
 )
 
 tobias_file <- "data/tobias/bindetect_results.txt"
@@ -72,9 +53,7 @@ tf_info <- tf_info %>%
   mutate(
     bed_file = file.path(
       bed_dir,
-      folder,
-      "beds",
-      paste0(folder, "_Combined_GFP_bound.bed")
+      paste0(TF, "_Combined_GFP_bound.bed")
     )
   )
 

@@ -6,7 +6,7 @@ suppressPackageStartupMessages({
 
 counts_file <- "data/rna/raw_counts.tsv"
 meta_file <- "data/rna/sample_metadata.tsv"
-gtf_file <- "/slipstream_old/home/sethandy/reference/gencode.v36.annotation.gtf"
+gtf_file <- "data/figure3/annotation/gencode.v36.annotation.gtf"
 out_file <- "data/rna/induction_normalized_counts.tsv.gz"
 
 counts <- fread(counts_file)

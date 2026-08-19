@@ -1,0 +1,7 @@
+factor	category	count
+IKAROS	CON-specific	1228
+IKAROS	shared	881
+IKAROS	IK1-specific	2253
+ERG	CON-specific	996
+ERG	shared_overlap_instances	1107
+ERG	IK1-specific	155

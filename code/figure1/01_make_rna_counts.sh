@@ -1,7 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-indir="/gpfs2/pi-sfrietze/data/preBALL_IKinduction/output"
+indir="${FIG1_STAR_DIR:-}"
+
+if [[ -z "$indir" ]]; then
+    echo "ERROR: FIG1_STAR_DIR is not set." >&2
+    echo "Set FIG1_STAR_DIR to the directory containing STAR ReadsPerGene.out.tab files." >&2
+    echo "The processed count matrix is already provided as data/rna/raw_counts.tsv." >&2
+    exit 1
+fi
 manifest="data/rna/sample_metadata.tsv"
 outfile="data/rna/raw_counts.tsv"
 

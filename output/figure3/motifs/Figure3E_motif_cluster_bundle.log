@@ -1,0 +1,19 @@
+There were 50 or more warnings (use warnings() to see the first 50)
+           group                                     region_file
+ IKAROS_CON_only data/figure3/motifs/regions/IKAROS_CON_only.bed
+ IKAROS_IK1_only data/figure3/motifs/regions/IKAROS_IK1_only.bed
+   IKAROS_shared   data/figure3/motifs/regions/IKAROS_shared.bed
+    ERG_CON_only    data/figure3/motifs/regions/ERG_CON_only.bed
+    ERG_IK1_only    data/figure3/motifs/regions/ERG_IK1_only.bed
+      ERG_shared      data/figure3/motifs/regions/ERG_shared.bed
+ regions_before_sequence_filtering sequences_used_for_motif_analysis
+                              1207                              1206
+                              2211                              2211
+                               901                               901
+                               996                               996
+                               155                               155
+                              1098                              1098
+Motifs selected: 32 
+Bundle dimensions: 32 x 6 
+Groups: IKAROS_CON_only, IKAROS_IK1_only, IKAROS_shared, ERG_CON_only, ERG_IK1_only, ERG_shared 
+Wrote: output/figure3/motifs/Figure3E_motif_cluster_bundle.rds 

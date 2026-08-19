@@ -221,6 +221,12 @@ The final Figure 2H tracks are generated with:
 
     code/figure2/multiome/figures/Figure2H_ERG_scATAC_tracks.R
 
+Using the inputs included in this reproducibility package:
+
+    export FIG2_SCATAC_BW_DIR="data/figure3/developmental_scATAC"
+    export FIG2_GTF="data/figure3/annotation/gencode.v36.annotation.gtf"
+    Rscript code/figure2/multiome/figures/Figure2H_ERG_scATAC_tracks.R
+
 The plotting workflow uses `seqsetvis`, `ssvTracks`, `GenomicRanges`,
 `rtracklayer`, and `ggplot2`.
 
@@ -232,24 +238,17 @@ with gene annotation obtained from GENCODE v36.
 The Figure 2 reconstruction was performed using the analysis environments
 required by the original workflow.
 
-The principal Python environment used for the reconstructed multiome and
-trajectory analysis included approximately:
+The Python environment used for the reconstructed multiome and SCENIC+
+analysis is recorded in:
 
-    Python 3.10
-    Scanpy 1.10.4
-    MuData 0.3.3
-    matplotlib 3.6.3
-    SCENIC+ 1.0a1
+    environment/figure2/scenicplusJ5.yml
 
-The SCENIC+ workflow also depends on packages including pycisTopic and
-pycistarget.
+A separate environment used for Figure 2E motif-logo generation is recorded in:
 
-Historical SCENIC+ dependencies required minor software compatibility
-adjustments for execution in the reconstructed environment, including Python
-typing compatibility and sparse-matrix compatibility. These changes were
-software compatibility fixes and did not redefine the biological analysis.
+    environment/figure2/figure2_motif_logos.yml
 
-Motif-logo generation requires pyJASPAR and logomaker.
+The SCENIC+ workflow depends on packages including pycisTopic and
+pycistarget. Motif-logo generation requires pyJASPAR and logomaker.
 
 Figure 2H requires an R/Bioconductor environment containing the packages
 listed in the Figure 2H script.
@@ -263,14 +262,13 @@ Publicly available raw data are not duplicated because they can be obtained
 directly from their original public repository, including the healthy bone
 marrow multiome data from GEO accession GSE194122.
 
-Large derived files are also kept external to the repository because of their
-size. These include, where applicable:
+Large derived intermediate datasets are generally kept external to the
+repository because of their size. These include, where applicable:
 
     raw FASTQ files
     Cell Ranger ARC output directories
     BAM files
     ATAC fragment files
-    large BigWig collections
     AnnData (.h5ad) objects
     MuData (.h5mu) objects
     SCENIC+ intermediate files
@@ -278,28 +276,19 @@ size. These include, where applicable:
     cisTarget and DEM intermediate results
     trajectory intermediate objects
 
+Genome-wide signal tracks required directly by final manuscript plotting code
+may be retained once in the reproducibility package and reused across figures.
+The developmental scATAC-seq BigWigs used by Figure 2H and Figure 3 are stored
+under:
+
+    data/figure3/developmental_scATAC/
+
 Paths to large files used on the original computing systems are not intended
 to define permanent data locations. The analysis scripts accept or document
 the corresponding external inputs so that these files can be regenerated or
 provided separately.
 
-## Zenodo archive policy
-
-Large Figure 2 raw and derived input files are not uploaded to the associated
-Zenodo archive when they are already publicly available from the original
-data source or represent large regenerable intermediate analysis objects.
-
-In particular, the public GSE194122 sequencing data are referenced by
-accession rather than duplicated in Zenodo.
-
-Large intermediate AnnData, MuData, BAM, fragment, BigWig, SCENIC+,
-cisTopic, cisTarget, DEM, and trajectory objects are likewise not included
-unless specifically required for reproduction and practical to archive.
-
-This avoids unnecessary duplication of public datasets and very large
-regenerable intermediate files.
-
-## Files retained in the repository and archive
+## Files retained in the repository
 
 The reproducibility package retains the components needed to document the
 analysis and connect the computational workflow to the manuscript figures.
@@ -324,7 +313,7 @@ Source-data tables are retained under:
 Keeping the final figure outputs allows direct comparison between the
 repository-generated results and the panels incorporated into the manuscript,
 without requiring large public and intermediate datasets to be duplicated in
-the repository or Zenodo archive.
+the repository.
 
 ## Reproducibility scope
 

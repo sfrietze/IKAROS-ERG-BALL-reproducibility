@@ -7,7 +7,7 @@ from collections import defaultdict
 import pandas as pd
 
 COUNTS = "data/rna/raw_counts.tsv"
-GTF = "/slipstream_old/home/sethandy/reference/gencode.v36.annotation.gtf"
+GTF = "data/figure3/annotation/gencode.v36.annotation.gtf"
 OUT = "data/rna/induction_TPM.tsv.gz"
 
 exons = defaultdict(list)

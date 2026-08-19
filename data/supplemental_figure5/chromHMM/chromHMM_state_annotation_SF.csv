@@ -1,0 +1,16 @@
+query_name,ref_name,DESCRIPTION,MNEMONIC,hex_col,COLOR CODE,state_names,simple_names
+E8,11_EnhWk,Weak Enhancer,EnhWk,#FFFF00,"255,255,0",EnhWk,EnhWk
+E2,12_ZNF/Rpts,ZNF genes & repeats,ZNF/Rpts,#66CDAA,"102,205,170",ZNF/Rpts,ZNF/Rpts
+E3,13_Het,Heterochromatin,Het,#8A91D0,"138,145,208",Het,Quies
+E1,14_TssBiv,Bivalent/Poised TSS,TssBiv,#CD5C5C,"205,92,92",TssBiv,Het
+E12,14_TssBiv,Bivalent/Poised TSS,TssBiv,#CD5C5C,"205,92,92",TssBiv,Biv
+E15,15_EnhBiv,Bivalent Enhancer,EnhBiv,#BDB76B,"189,183,107",EnhBiv,CTCF
+E13,15_EnhBiv,Bivalent Enhancer,EnhBiv,#BDB76B,"189,183,107",EnhBiv,ReprPC
+E14,17_ReprPCWk,Weak Repressed PolyComb,ReprPCWk,#C0C0C0,"192,192,192",ReprPCWk,Quies
+E10,1_TssA,Active TSS,TssA,#FF0000,"255,0,0",TssA,Tss
+E9,3_TssFlnkU,Flanking TSS Upstream,TssFlnkU,#FF4500,"255,69,0",TssFlnkU,Tss
+E11,4_TssFlnkD,Flanking TSS Downstream,TssFlnkD,#FF4500,"255,69,0",TssFlnkD,Tss
+E4,5_Tx,Strong transcription,Tx,#008000,"0,128,0",Tx,Tx
+E5,8_EnhG2,Genic enhancer2,EnhG2,#C2E105,"194,225,5",EnhG2,Enh
+E6,9_EnhA1,Active Enhancer 1,EnhA1,#FFC34D,"255,195,77",EnhA1,Enh
+E7,9_EnhA1,Active Enhancer 1,EnhA1,#FFC34D,"255,195,77",EnhA1,Enh

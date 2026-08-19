@@ -1,0 +1,14 @@
+mark	direction	N
+H3K27ac	up	870
+H3K27ac	down	981
+H3K27ac	mixed	1
+H3K4me1	up	94
+H3K4me1	down	5
+H3K4me3	down	231
+H3K4me3	up	172
+H3K27me3	down	7800
+H3K27me3	up	3802
+H3K9me3	up	2005
+H3K9me3	down	854
+H3K36me3	down	105
+H3K36me3	up	16

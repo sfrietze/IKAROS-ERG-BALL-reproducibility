@@ -19,3 +19,38 @@ data/figure2/healthy_bcell/IK1_concordant_clusters_final.rds
 data/figure2/healthy_bcell/concordant_gene_heatmap_matrices.rds
 data/figure2/healthy_bcell/IK1_concordant_clusters_final.rds
 data/figure2/healthy_bcell/concordant_gene_heatmap_matrices.rds
+
+# Local / temporary
+scratch/
+slurm-*.out
+*.pre_final_audit
+*.bak*
+*.wrong_version
+*.TOBIAS_backup
+NR==1
+RSCRIPT
+}
+
+# Large genomic tracks / matrices not stored in Git
+data/atac/bigwig/
+data/figure3/bigwig/
+data/figure3/developmental_scATAC/
+data/figure3/rna_bigwig/
+data/supplemental_figure3/bigwig/
+data/figure6/tracks/
+
+data/derived/figure6/hic_mats_pool.50kb.Rds
+data/derived/figure6/hic_mats_pool.50kb.z.Rds
+data/derived/figure6/hic_mats_pooled.10kb.Rds
+data/figure6/hichip/hic_mats_replicates.Rds
+
+# Large reference / derived objects
+data/figure3/annotation/gencode.v36.annotation.gtf
+output/figure3/derived/gencode.v36.txdb.sqlite
+output/figure5/matrix/Figure5CD_matrix.mat.gz
+
+# Large HiChIP source-data exports
+output/figure6/source_data/Figure6H_CCDC26_matched_contact_pairs.tsv.gz
+output/figure6/source_data/Figure6H_matched_HiChIP_pairs.tsv.gz
+data/atac/corrected_bigwigs/*.TOBIAS_backup
+data/figure4/STRINGdb/9606.protein.links.v12.0.txt.gz

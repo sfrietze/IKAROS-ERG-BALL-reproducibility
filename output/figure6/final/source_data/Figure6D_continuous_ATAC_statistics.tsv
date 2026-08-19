@@ -1,0 +1,2 @@
+feature	n_loss	n_gain	median_loss	median_gain	median_difference	pvalue	FDR
+ATAC_continuous	610	152	-0.231314357154305	-0.122473494916649	-0.108840862237656	0.16672786595879	0.16672786595879

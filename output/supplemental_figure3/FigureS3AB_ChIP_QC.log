@@ -1,0 +1,25 @@
+QC samples:
+     assay          sample mapped_reads    mean_frip
+    <fctr>          <fctr>        <num>        <num>
+ 1:    ERG    ERG_CON_rep1     24882473 2.250419e-06
+ 2:    ERG    ERG_CON_rep2     29146133 1.867006e-06
+ 3:    ERG    ERG_IK1_rep1     32392466 1.693357e-06
+ 4:    ERG    ERG_IK1_rep2     32583706 1.400700e-06
+ 5:    ERG       ERG_Input     11650243 3.330403e-08
+ 6: IKAROS IKAROS_CON_rep1     19854041 1.152410e-06
+ 7: IKAROS IKAROS_CON_rep2     23387929 1.009495e-06
+ 8: IKAROS IKAROS_IK1_rep1     25117409 2.072666e-06
+ 9: IKAROS IKAROS_IK1_rep2     23822103 1.699514e-06
+10: IKAROS    IKAROS_Input     11650243 4.635096e-08
+
+Peak counts:
+            sample peaks
+            <char> <int>
+1:    ERG_CON_rep1 11011
+2:    ERG_CON_rep2  7729
+3:    ERG_IK1_rep1  6260
+4:    ERG_IK1_rep2  4596
+5: IKAROS_CON_rep1  1979
+6: IKAROS_CON_rep2   759
+7: IKAROS_IK1_rep1  5592
+8: IKAROS_IK1_rep2  3447

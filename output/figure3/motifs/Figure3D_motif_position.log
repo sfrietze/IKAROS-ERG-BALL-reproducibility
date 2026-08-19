@@ -1,0 +1,19 @@
+See system.file("LICENSE", package="MotifDb") for use restrictions.
+There were 50 or more warnings (use warnings() to see the first 50)
+There were 50 or more warnings (use warnings() to see the first 50)
+Warning messages:
+1: The `<scale>` argument of `guides()` cannot be `FALSE`. Use "none" instead as
+of ggplot2 3.3.4.
+ℹ The deprecated feature was likely used in the ggseqlogo package.
+  Please report the issue at <https://github.com/omarwagih/ggseqlogo/issues>. 
+2: `aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information.
+ℹ The deprecated feature was likely used in the ggseqlogo package.
+  Please report the issue at <https://github.com/omarwagih/ggseqlogo/issues>. 
+Warning message:
+annotation$theme is not a valid theme.
+Please use `theme()` to construct themes. 
+Warning message:
+annotation$theme is not a valid theme.
+Please use `theme()` to construct themes. 

@@ -1,9 +1,9 @@
 sample	cell_line	condition	replicate	bam	peaks
-P24C_1	PDX2	CON	1	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/PDX2_GFP_rep1.final.bam	data/atac/sample_peaks/P24C_1.narrowPeak
-P24C_2	PDX2	CON	2	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/PDX2_GFP_rep2.final.bam	data/atac/sample_peaks/P24C_2.narrowPeak
-P24IK1_1	PDX2	IK1	1	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/PDX2_IK_rep1.final.bam	data/atac/sample_peaks/P24IK1_1.narrowPeak
-P24IK1_2	PDX2	IK1	2	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/PDX2_IK_rep2.final.bam	data/atac/sample_peaks/P24IK1_2.narrowPeak
-M24C_1	MXP5	CON	1	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/MXP5_GFP_rep2.G160op_Ad23.final.bam	data/atac/sample_peaks/M24C_1.narrowPeak
-M24C_2	MXP5	CON	2	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/MXP5_GFP_rep2.final.bam	data/atac/sample_peaks/M24C_2.narrowPeak
-M24IK1_1	MXP5	IK1	1	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/MXP5_IK_rep2.I160op_Ad24.final.bam	data/atac/sample_peaks/M24IK1_1.narrowPeak
-M24IK1_2	MXP5	IK1	2	/slipstream/home/joeboyd/R/IKdata.big_data/ATACseq/induction/MXP5_IK_rep2.final.bam	data/atac/sample_peaks/M24IK1_2.narrowPeak
+P24C_1	PDX2	CON	1	EXTERNAL_ATAC_BAM_DIR/PDX2_GFP_rep1.final.bam	data/atac/sample_peaks/P24C_1.narrowPeak
+P24C_2	PDX2	CON	2	EXTERNAL_ATAC_BAM_DIR/PDX2_GFP_rep2.final.bam	data/atac/sample_peaks/P24C_2.narrowPeak
+P24IK1_1	PDX2	IK1	1	EXTERNAL_ATAC_BAM_DIR/PDX2_IK_rep1.final.bam	data/atac/sample_peaks/P24IK1_1.narrowPeak
+P24IK1_2	PDX2	IK1	2	EXTERNAL_ATAC_BAM_DIR/PDX2_IK_rep2.final.bam	data/atac/sample_peaks/P24IK1_2.narrowPeak
+M24C_1	MXP5	CON	1	EXTERNAL_ATAC_BAM_DIR/MXP5_GFP_rep2.G160op_Ad23.final.bam	data/atac/sample_peaks/M24C_1.narrowPeak
+M24C_2	MXP5	CON	2	EXTERNAL_ATAC_BAM_DIR/MXP5_GFP_rep2.final.bam	data/atac/sample_peaks/M24C_2.narrowPeak
+M24IK1_1	MXP5	IK1	1	EXTERNAL_ATAC_BAM_DIR/MXP5_IK_rep2.I160op_Ad24.final.bam	data/atac/sample_peaks/M24IK1_1.narrowPeak
+M24IK1_2	MXP5	IK1	2	EXTERNAL_ATAC_BAM_DIR/MXP5_IK_rep2.final.bam	data/atac/sample_peaks/M24IK1_2.narrowPeak

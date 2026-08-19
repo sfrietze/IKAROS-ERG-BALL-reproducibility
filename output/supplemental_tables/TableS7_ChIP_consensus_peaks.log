@@ -1,0 +1,21 @@
+Consensus peaks:
+   factor condition overlap_class     N
+   <char>    <char>        <char> <int>
+1:    ERG       CON      CON_only   996
+2:    ERG       CON        shared  1098
+3:    ERG       IK1      IK1_only   155
+4:    ERG       IK1        shared  1101
+5: IKAROS       CON      CON_only  1228
+6: IKAROS       CON        shared   881
+7: IKAROS       IK1      IK1_only  2253
+8: IKAROS       IK1        shared   881
+
+Condition totals:
+   factor condition     N
+   <char>    <char> <int>
+1:    ERG       CON  2094
+2:    ERG       IK1  1256
+3: IKAROS       CON  2109
+4: IKAROS       IK1  3134
+
+Wrote: output/supplemental_tables/TableS7_ChIP_consensus_peaks.tsv.gz 

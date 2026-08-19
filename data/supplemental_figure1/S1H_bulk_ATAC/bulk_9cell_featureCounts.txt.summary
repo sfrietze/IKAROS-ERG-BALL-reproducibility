@@ -1,0 +1,15 @@
+Status	data/supplemental_figure1/S1H_bulk_ATAC/bams/IAH8R_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/IAH8R_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/ICN1_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/ICN1_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/JFK10R_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/JFK10R_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/LAX7_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/LAX7_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/LAX7R_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/LAX7R_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/MXP2_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/MXP2_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/MXP5_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/MXP5_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/PDX2_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/PDX2_rep2.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/SF05_rep1.final.bam	data/supplemental_figure1/S1H_bulk_ATAC/bams/SF05_rep2.final.bam
+Assigned	8323894	9210780	5120609	8145174	4185747	3237208	7164017	3068714	7522115	8688770	6398296	3682163	4233607	933028	3028528	1443860	5795831	4809526
+Unassigned_Unmapped	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Read_Type	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_MultiMapping	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Secondary	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_NoFeatures	11282379	12850909	9247382	14624034	7859709	5677564	9836694	7377177	9869311	11314989	14090509	8535206	10130024	3582711	7862697	4898255	11043127	9394294
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Ambiguity	5924	3507	3921	4652	1584	782	2765	1602	3874	3653	2890	3106	2251	1295	1423	2372	3358	3373

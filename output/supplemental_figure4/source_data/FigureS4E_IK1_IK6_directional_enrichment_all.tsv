@@ -1,0 +1,528 @@
+Direction	Database	Term	Overlap	Adjusted.P.value	Genes
+Higher in IK1	GO biological process	SRP-dependent cotranslational protein targeting to membrane (GO:0006614)	5/90	4.166891986741031e-6	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	cytoplasmic translation (GO:0002181)	5/93	4.166891986741031e-6	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	cotranslational protein targeting to membrane (GO:0006613)	5/94	4.166891986741031e-6	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	protein targeting to ER (GO:0045047)	5/103	4.95607920625739e-6	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	nuclear-transcribed mRNA catabolic process, nonsense-mediated decay (GO:0000184)	5/113	6.317616750466747e-6	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	positive regulation of establishment of protein localization to mitochondrion (GO:1903749)	4/56	1.7818010167003217e-5	YWHAE;YWHAB;RAC2;YWHAZ
+Higher in IK1	GO biological process	peptide biosynthetic process (GO:0043043)	5/162	2.723715516349662e-5	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	nuclear-transcribed mRNA catabolic process (GO:0000956)	5/171	3.1157295348139845e-5	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	ribosome biogenesis (GO:0042254)	5/192	4.9094482783589386e-5	NPM1;RPL10;RPL32;RPL13;RPS2
+Higher in IK1	GO biological process	translation (GO:0006412)	5/214	7.536976692241162e-5	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	positive regulation of protein insertion into mitochondrial membrane involved in apoptotic signaling pathway (GO:1900740)	3/26	7.558188097251687e-5	YWHAE;YWHAB;YWHAZ
+Higher in IK1	GO biological process	regulation of protein insertion into mitochondrial membrane involved in apoptotic signaling pathway (GO:1900739)	3/26	7.558188097251687e-5	YWHAE;YWHAB;YWHAZ
+Higher in IK1	GO biological process	positive regulation of mitochondrial outer membrane permeabilization involved in apoptotic signaling pathway (GO:1901030)	3/34	1.5975789601841822e-4	YWHAE;YWHAB;YWHAZ
+Higher in IK1	GO biological process	cellular macromolecule biosynthetic process (GO:0034645)	5/314	3.490329367110057e-4	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	positive regulation of intracellular protein transport (GO:0090316)	4/148	3.5107399553483966e-4	YWHAE;YWHAB;RAC2;YWHAZ
+Higher in IK1	GO biological process	rRNA metabolic process (GO:0016072)	4/162	4.69924202909748e-4	RPL10;RPL32;RPL13;RPS2
+Higher in IK1	GO biological process	gene expression (GO:0010467)	5/356	5.263778646748448e-4	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	rRNA processing (GO:0006364)	4/173	5.407191524969346e-4	RPL10;RPL32;RPL13;RPS2
+Higher in IK1	GO biological process	ncRNA processing (GO:0034470)	4/201	9.213205056233839e-4	RPL10;RPL32;RPL13;RPS2
+Higher in IK1	GO biological process	cellular protein metabolic process (GO:0044267)	5/417	9.532949508779506e-4	RPL10;RPL32;RPL13;RPS3A;RPS2
+Higher in IK1	GO biological process	negative regulation of apoptotic process (GO:0043066)	5/485	0.001857251468409401	YWHAE;NPM1;RPL10;RPS3A;YWHAZ
+Higher in IK1	GO biological process	protein localization to cell-cell junction (GO:0150105)	2/15	0.0018625436660500679	DSP;ACTB
+Higher in IK1	GO biological process	positive regulation of protein localization to membrane (GO:1905477)	3/101	0.002409631895883447	YWHAE;YWHAB;YWHAZ
+Higher in IK1	GO biological process	negative regulation of protein dephosphorylation (GO:0035308)	2/22	0.0037404146250732085	YWHAE;YWHAB
+Higher in IK1	GO biological process	hippo signaling (GO:0035329)	2/26	0.005039896584246032	YWHAE;YWHAB
+Higher in IK1	GO biological process	regulation of mRNA stability (GO:0043488)	3/146	0.006315035551631339	NPM1;YWHAB;YWHAZ
+Higher in IK1	GO biological process	negative regulation of programmed cell death (GO:0043069)	4/381	0.0075621587509276935	NPM1;RPL10;RPS3A;YWHAZ
+Higher in IK1	GO biological process	regulation of heart rate by cardiac conduction (GO:0086091)	2/39	0.010180192565949632	DSP;YWHAE
+Higher in IK1	GO biological process	bone development (GO:0060348)	2/40	0.010340278948917375	RPL13;PPIB
+Higher in IK1	GO biological process	gluconeogenesis (GO:0006094)	2/41	0.010501905025796704	TPI1;MDH2
+Higher in IK1	GO biological process	substantia nigra development (GO:0021762)	2/43	0.011178441007354276	YWHAE;ACTB
+Higher in IK1	GO biological process	hexose biosynthetic process (GO:0019319)	2/44	0.011337993314369375	TPI1;MDH2
+Higher in IK1	GO biological process	ribosome assembly (GO:0042255)	2/50	0.014185885711615352	NPM1;RPL10
+Higher in IK1	GO biological process	ribosomal large subunit biogenesis (GO:0042273)	2/57	0.017863549187547966	NPM1;RPL10
+Higher in IK1	GO biological process	nucleosome assembly (GO:0006334)	2/58	0.017962159350008344	NPM1;HMGB2
+Higher in IK1	GO biological process	glucose metabolic process (GO:0006006)	2/62	0.019391144517061615	TPI1;MDH2
+Higher in IK1	GO biological process	regulation of neurogenesis (GO:0050767)	2/62	0.019391144517061615	SNW1;HMGB2
+Higher in IK1	GO biological process	cellular component assembly (GO:0022607)	3/261	0.023151012826854733	RAC2;YWHAZ;ACTB
+Higher in IK1	GO biological process	chromatin assembly (GO:0031497)	2/73	0.025398894932209103	NPM1;HMGB2
+Higher in IK1	GO biological process	regulation of cell cycle G2/M phase transition (GO:1902749)	2/85	0.033399809644788274	YWHAE;NPM1
+Higher in IK1	GO biological process	cellular response to oxygen-containing compound (GO:1901701)	3/323	0.038737308027091404	SNW1;HMGB2;ACTB
+Higher in IK1	GO biological process	nucleosome organization (GO:0034728)	2/94	0.038737308027091404	NPM1;HMGB2
+Higher in IK1	GO biological process	chromatin remodeling (GO:0006338)	2/103	0.04216413159436708	NPM1;ACTB
+Higher in IK1	GO biological process	supramolecular fiber organization (GO:0097435)	3/351	0.04216413159436708	DSP;RAC2;PPIB
+Higher in IK1	GO biological process	regulation of ribonuclease activity (GO:0060700)	1/5	0.04216413159436708	NPM1
+Higher in IK1	GO biological process	regulation of vitamin D receptor signaling pathway (GO:0070562)	1/5	0.04216413159436708	SNW1
+Higher in IK1	GO biological process	rRNA transport (GO:0051029)	1/5	0.04216413159436708	NPM1
+Higher in IK1	GO biological process	constitutive secretory pathway (GO:0045054)	1/5	0.04216413159436708	RAB11B
+Higher in IK1	GO biological process	regulation of apoptotic process (GO:0042981)	4/742	0.04313012388344545	NPM1;RPL10;RPS3A;YWHAZ
+Higher in IK1	GO biological process	bundle of His cell-Purkinje myocyte adhesion involved in cell communication (GO:0086073)	1/6	0.04313012388344545	DSP
+Higher in IK1	GO biological process	regulation of hydrogen peroxide metabolic process (GO:0010310)	1/6	0.04313012388344545	RAC2
+Higher in IK1	GO biological process	ventricular compact myocardium morphogenesis (GO:0003223)	1/6	0.04313012388344545	DSP
+Higher in IK1	GO biological process	regulation of nuclease activity (GO:0032069)	1/6	0.04313012388344545	HMGB2
+Higher in IK1	GO biological process	regulation of cellular response to stress (GO:0080135)	2/118	0.04313012388344545	YWHAE;NPM1
+Higher in IK1	GO biological process	regulation of mRNA catabolic process (GO:0061013)	2/122	0.04313012388344545	YWHAB;YWHAZ
+Higher in IK1	GO biological process	aldehyde biosynthetic process (GO:0046184)	1/7	0.04313012388344545	TPI1
+Higher in IK1	GO biological process	glyceraldehyde-3-phosphate metabolic process (GO:0019682)	1/7	0.04313012388344545	TPI1
+Higher in IK1	GO biological process	cardiac muscle cell-cardiac muscle cell adhesion (GO:0086042)	1/7	0.04313012388344545	DSP
+Higher in IK1	GO biological process	ribosomal large subunit export from nucleus (GO:0000055)	1/7	0.04313012388344545	NPM1
+Higher in IK1	GO biological process	ribosomal small subunit export from nucleus (GO:0000056)	1/7	0.04313012388344545	NPM1
+Higher in IK1	GO biological process	negative regulation of protein kinase activity by regulation of protein phosphorylation (GO:0044387)	1/7	0.04313012388344545	NPM1
+Higher in IK1	GO biological process	insulin secretion involved in cellular response to glucose stimulus (GO:0035773)	1/7	0.04313012388344545	RAB11B
+Higher in IK1	GO biological process	rRNA-containing ribonucleoprotein complex export from nucleus (GO:0071428)	1/7	0.04313012388344545	NPM1
+Higher in IK1	GO biological process	positive regulation of multicellular organism growth (GO:0040018)	1/7	0.04313012388344545	PPIB
+Higher in IK1	GO biological process	malate metabolic process (GO:0006108)	1/7	0.04313012388344545	MDH2
+Higher in IK1	GO biological process	desmosome organization (GO:0002934)	1/7	0.04313012388344545	DSP
+Higher in IK1	GO biological process	establishment of Golgi localization (GO:0051683)	1/8	0.04649252953381677	YWHAZ
+Higher in IK1	GO biological process	regulation of anion transport (GO:0044070)	1/8	0.04649252953381677	RAB11B
+Higher in IK1	GO biological process	regulation of endodeoxyribonuclease activity (GO:0032071)	1/8	0.04649252953381677	NPM1
+Higher in IK1	GO biological process	leukocyte aggregation (GO:0070486)	1/8	0.04649252953381677	RAC2
+Higher in IK1	GO biological process	chromatin organization (GO:0006325)	2/142	0.046985192752853344	NPM1;HMGB2
+Higher in IK1	GO biological process	protein-DNA complex assembly (GO:0065004)	2/143	0.046985192752853344	NPM1;HMGB2
+Higher in IK1	GO biological process	regulation of respiratory burst (GO:0060263)	1/9	0.046985192752853344	RAC2
+Higher in IK1	GO biological process	regulation of transmembrane transporter activity (GO:0022898)	1/9	0.046985192752853344	ACTB
+Higher in IK1	GO biological process	bundle of His cell to Purkinje myocyte communication (GO:0086069)	1/9	0.046985192752853344	DSP
+Higher in IK1	GO biological process	positive regulation of megakaryocyte differentiation (GO:0045654)	1/9	0.046985192752853344	HMGB2
+Higher in IK1	GO biological process	ketone biosynthetic process (GO:0042181)	1/9	0.046985192752853344	TPI1
+Higher in IK1	GO biological process	DNA topological change (GO:0006265)	1/9	0.046985192752853344	HMGB2
+Higher in IK1	GO biological process	adherens junction assembly (GO:0034333)	1/10	0.04770927154718291	ACTB
+Higher in IK1	GO biological process	receptor recycling (GO:0001881)	1/10	0.04770927154718291	RAB11B
+Higher in IK1	GO biological process	apical protein localization (GO:0045176)	1/10	0.04770927154718291	ACTB
+Higher in IK1	GO biological process	retinoic acid receptor signaling pathway (GO:0048384)	1/10	0.04770927154718291	SNW1
+Higher in IK1	GO biological process	cellular response to acidic pH (GO:0071468)	1/10	0.04770927154718291	RAB11B
+Higher in IK1	GO biological process	regulation of neutrophil migration (GO:1902622)	1/10	0.04770927154718291	RAC2
+Higher in IK1	GO biological process	skeletal system development (GO:0001501)	2/158	0.04770927154718291	RPL13;PPIB
+Higher in IK1	GO biological process	negative regulation of calcium ion transmembrane transport (GO:1903170)	1/11	0.04770927154718291	YWHAE
+Higher in IK1	GO biological process	negative regulation of centrosome duplication (GO:0010826)	1/11	0.04770927154718291	NPM1
+Higher in IK1	GO biological process	regulation of synapse maturation (GO:0090128)	1/11	0.04770927154718291	YWHAZ
+Higher in IK1	GO biological process	glycerol metabolic process (GO:0006071)	1/11	0.04770927154718291	TPI1
+Higher in IK1	GO biological process	Golgi inheritance (GO:0048313)	1/11	0.04770927154718291	YWHAZ
+Higher in IK1	GO biological process	cardiac muscle cell membrane repolarization (GO:0099622)	1/11	0.04770927154718291	YWHAE
+Higher in IK1	GO biological process	regulation of endocytic recycling (GO:2001135)	1/11	0.04770927154718291	RAB11B
+Higher in IK1	GO biological process	V(D)J recombination (GO:0033151)	1/11	0.04770927154718291	HMGB2
+Higher in IK1	GO biological process	epithelial cell-cell adhesion (GO:0090136)	1/12	0.049420714036984184	DSP
+Higher in IK1	GO biological process	regulation of ventricular cardiac muscle cell action potential (GO:0098911)	1/12	0.049420714036984184	DSP
+Higher in IK1	GO biological process	Golgi localization (GO:0051645)	1/12	0.049420714036984184	YWHAZ
+Higher in IK1	GO biological process	morphogenesis of a polarized epithelium (GO:0001738)	1/12	0.049420714036984184	ACTB
+Higher in IK1	GO biological process	ribosomal subunit export from nucleus (GO:0000054)	1/13	0.05195507450968992	NPM1
+Higher in IK1	GO biological process	regulation of membrane repolarization (GO:0060306)	1/13	0.05195507450968992	YWHAE
+Higher in IK1	GO biological process	cytoplasmic sequestering of protein (GO:0051220)	1/13	0.05195507450968992	YWHAB
+Higher in IK1	GO biological process	regulation of translation (GO:0006417)	2/178	0.05362246823515405	NPM1;RPL10
+Higher in IK1	GO biological process	regulation of retinoic acid receptor signaling pathway (GO:0048385)	1/14	0.05434231083942917	SNW1
+Higher in IK1	GO biological process	membrane repolarization during action potential (GO:0086011)	1/14	0.05434231083942917	YWHAE
+Higher in IK1	GO biological process	response to acidic pH (GO:0010447)	1/15	0.05507864793396438	RAB11B
+Higher in IK1	GO biological process	positive regulation of histone H3-K4 methylation (GO:0051571)	1/15	0.05507864793396438	SNW1
+Higher in IK1	GO biological process	positive regulation of protein export from nucleus (GO:0046827)	1/15	0.05507864793396438	YWHAE
+Higher in IK1	GO biological process	membrane repolarization during cardiac muscle cell action potential (GO:0086013)	1/15	0.05507864793396438	YWHAE
+Higher in IK1	GO biological process	engulfment of apoptotic cell (GO:0043652)	1/15	0.05507864793396438	RAC2
+Higher in IK1	GO biological process	apoptotic DNA fragmentation (GO:0006309)	1/16	0.05669779203432332	HMGB2
+Higher in IK1	GO biological process	nuclear transport (GO:0051169)	1/16	0.05669779203432332	NPM1
+Higher in IK1	GO biological process	motor neuron axon guidance (GO:0008045)	1/16	0.05669779203432332	RAC2
+Higher in IK1	GO biological process	regulation of stem cell proliferation (GO:0072091)	1/17	0.05775039786920903	HMGB2
+Higher in IK1	GO biological process	regulation of leukocyte migration (GO:0002685)	1/17	0.05775039786920903	RAC2
+Higher in IK1	GO biological process	positive regulation of transcription of Notch receptor target (GO:0007221)	1/17	0.05775039786920903	SNW1
+Higher in IK1	GO biological process	positive regulation of cell cycle phase transition (GO:1901989)	1/18	0.05775039786920903	NPM1
+Higher in IK1	GO biological process	intermediate filament organization (GO:0045109)	1/18	0.05775039786920903	DSP
+Higher in IK1	GO biological process	positive regulation of mRNA splicing, via spliceosome (GO:0048026)	1/18	0.05775039786920903	SNW1
+Higher in IK1	GO biological process	cellular response to dsRNA (GO:0071359)	1/18	0.05775039786920903	NPM1
+Higher in IK1	GO biological process	cellular response to pH (GO:0071467)	1/18	0.05775039786920903	RAB11B
+Higher in IK1	GO biological process	melanosome transport (GO:0032402)	1/18	0.05775039786920903	RAB11B
+Higher in IK1	GO biological process	regulation of multicellular organism growth (GO:0040014)	1/18	0.05775039786920903	PPIB
+Higher in IK1	GO biological process	DNA conformation change (GO:0071103)	1/18	0.05775039786920903	HMGB2
+Higher in IK1	GO biological process	pigment granule transport (GO:0051904)	1/18	0.05775039786920903	RAB11B
+Higher in IK1	GO biological process	establishment of melanosome localization (GO:0032401)	1/19	0.058639273370029395	RAB11B
+Higher in IK1	GO biological process	Rac protein signal transduction (GO:0016601)	1/19	0.058639273370029395	RAC2
+Higher in IK1	GO biological process	regulation of centriole replication (GO:0046599)	1/19	0.058639273370029395	NPM1
+Higher in IK1	GO biological process	positive regulation of neutrophil chemotaxis (GO:0090023)	1/19	0.058639273370029395	RAC2
+Higher in IK1	GO biological process	regulation of histone H3-K4 methylation (GO:0051569)	1/19	0.058639273370029395	SNW1
+Higher in IK1	GO biological process	negative regulation of dephosphorylation (GO:0035305)	1/20	0.060195268245072875	YWHAB
+Higher in IK1	GO biological process	insulin secretion (GO:0030073)	1/20	0.060195268245072875	RAB11B
+Higher in IK1	GO biological process	regulation of protein localization to cell periphery (GO:1904375)	1/20	0.060195268245072875	ACTB
+Higher in IK1	GO biological process	cellular response to lipid (GO:0071396)	2/219	0.060195268245072875	SNW1;HMGB2
+Higher in IK1	GO biological process	aerobic respiration (GO:0009060)	1/21	0.06107665075568836	MDH2
+Higher in IK1	GO biological process	negative regulation of ion transmembrane transporter activity (GO:0032413)	1/21	0.06107665075568836	YWHAE
+Higher in IK1	GO biological process	intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator (GO:0042771)	1/21	0.06107665075568836	SNW1
+Higher in IK1	GO biological process	melanosome localization (GO:0032400)	1/21	0.06107665075568836	RAB11B
+Higher in IK1	GO biological process	positive regulation of granulocyte chemotaxis (GO:0071624)	1/22	0.06176452336560672	RAC2
+Higher in IK1	GO biological process	regulation of centrosome cycle (GO:0046605)	1/22	0.06176452336560672	NPM1
+Higher in IK1	GO biological process	cell projection assembly (GO:0030031)	1/22	0.06176452336560672	RAC2
+Higher in IK1	GO biological process	positive regulation of neutrophil migration (GO:1902624)	1/22	0.06176452336560672	RAC2
+Higher in IK1	GO biological process	protein localization to cell junction (GO:1902414)	1/22	0.06176452336560672	DSP
+Higher in IK1	GO biological process	positive regulation of cell cycle G2/M phase transition (GO:1902751)	1/23	0.06240428586106957	NPM1
+Higher in IK1	GO biological process	negative regulation of G protein-coupled receptor signaling pathway (GO:0045744)	1/23	0.06240428586106957	YWHAB
+Higher in IK1	GO biological process	positive regulation of mRNA processing (GO:0050685)	1/23	0.06240428586106957	SNW1
+Higher in IK1	GO biological process	DNA catabolic process, endonucleolytic (GO:0000737)	1/23	0.06240428586106957	HMGB2
+Higher in IK1	GO biological process	regulation of protein export from nucleus (GO:0046825)	1/23	0.06240428586106957	YWHAE
+Higher in IK1	GO biological process	positive regulation of cellular response to transforming growth factor beta stimulus (GO:1903846)	1/24	0.06259928892184624	SNW1
+Higher in IK1	GO biological process	apoptotic nuclear changes (GO:0030262)	1/24	0.06259928892184624	HMGB2
+Higher in IK1	GO biological process	glucose catabolic process to pyruvate (GO:0061718)	1/24	0.06259928892184624	TPI1
+Higher in IK1	GO biological process	canonical glycolysis (GO:0061621)	1/24	0.06259928892184624	TPI1
+Higher in IK1	GO biological process	positive regulation of lamellipodium assembly (GO:0010592)	1/24	0.06259928892184624	RAC2
+Higher in IK1	GO biological process	positive regulation of transforming growth factor beta receptor signaling pathway (GO:0030511)	1/24	0.06259928892184624	SNW1
+Higher in IK1	GO biological process	regulation of cardiac muscle cell action potential (GO:0098901)	1/25	0.06355741828755271	DSP
+Higher in IK1	GO biological process	glycolytic process through glucose-6-phosphate (GO:0061620)	1/25	0.06355741828755271	TPI1
+Higher in IK1	GO biological process	ribosomal large subunit assembly (GO:0000027)	1/25	0.06355741828755271	RPL10
+Higher in IK1	GO biological process	regulation of neutrophil chemotaxis (GO:0090022)	1/25	0.06355741828755271	RAC2
+Higher in IK1	GO biological process	regulation of synapse organization (GO:0050807)	1/26	0.06446676035696174	YWHAZ
+Higher in IK1	GO biological process	positive regulation of histone methylation (GO:0031062)	1/26	0.06446676035696174	SNW1
+Higher in IK1	GO biological process	DNA geometric change (GO:0032392)	1/26	0.06446676035696174	HMGB2
+Higher in IK1	GO biological process	regulation of potassium ion transmembrane transporter activity (GO:1901016)	1/26	0.06446676035696174	YWHAE
+Higher in IK1	GO biological process	protein peptidyl-prolyl isomerization (GO:0000413)	1/27	0.06571965507121653	PPIB
+Higher in IK1	GO biological process	positive regulation of erythrocyte differentiation (GO:0045648)	1/27	0.06571965507121653	HMGB2
+Higher in IK1	GO biological process	regulation of cardiac muscle cell contraction (GO:0086004)	1/27	0.06571965507121653	DSP
+Higher in IK1	GO biological process	negative regulation of calcium ion transmembrane transporter activity (GO:1901020)	1/28	0.06732002627043374	YWHAE
+Higher in IK1	GO biological process	carbohydrate derivative biosynthetic process (GO:1901137)	1/28	0.06732002627043374	TPI1
+Higher in IK1	GO biological process	regulation of ubiquitin-protein transferase activity (GO:0051438)	1/29	0.06764030689843167	RPS2
+Higher in IK1	GO biological process	regulation of calcium ion transmembrane transporter activity (GO:1901019)	1/29	0.06764030689843167	YWHAE
+Higher in IK1	GO biological process	glycolytic process (GO:0006096)	1/29	0.06764030689843167	TPI1
+Higher in IK1	GO biological process	heterotypic cell-cell adhesion (GO:0034113)	1/30	0.06764030689843167	DSP
+Higher in IK1	GO biological process	cardiac muscle cell action potential (GO:0086001)	1/30	0.06764030689843167	YWHAE
+Higher in IK1	GO biological process	cell projection organization (GO:0030030)	1/30	0.06764030689843167	RAC2
+Higher in IK1	GO biological process	CENP-A containing chromatin organization (GO:0061641)	1/30	0.06764030689843167	NPM1
+Higher in IK1	GO biological process	CENP-A containing nucleosome assembly (GO:0034080)	1/30	0.06764030689843167	NPM1
+Higher in IK1	GO biological process	maintenance of blood-brain barrier (GO:0035633)	1/30	0.06764030689843167	ACTB
+Higher in IK1	GO biological process	morphogenesis of an epithelium (GO:0002009)	1/30	0.06764030689843167	ACTB
+Higher in IK1	GO biological process	regulation of protein localization to membrane (GO:1905475)	1/30	0.06764030689843167	ACTB
+Higher in IK1	GO biological process	positive regulation of protein targeting to mitochondrion (GO:1903955)	1/31	0.06764030689843167	RAC2
+Higher in IK1	GO biological process	positive regulation of RNA splicing (GO:0033120)	1/31	0.06764030689843167	SNW1
+Higher in IK1	GO biological process	positive regulation of ubiquitin-protein transferase activity (GO:0051443)	1/31	0.06764030689843167	RPS2
+Higher in IK1	GO biological process	peptide cross-linking (GO:0018149)	1/31	0.06764030689843167	DSP
+Higher in IK1	GO biological process	DNA metabolic process (GO:0006259)	2/277	0.06764030689843167	NPM1;HMGB2
+Higher in IK1	GO biological process	regulation of cellular amide metabolic process (GO:0034248)	1/32	0.06764030689843167	RPL10
+Higher in IK1	GO biological process	regulation of centrosome duplication (GO:0010824)	1/32	0.06764030689843167	NPM1
+Higher in IK1	GO biological process	positive regulation of lamellipodium organization (GO:1902745)	1/32	0.06764030689843167	RAC2
+Higher in IK1	GO biological process	cellular response to glucose stimulus (GO:0071333)	1/32	0.06764030689843167	RAB11B
+Higher in IK1	GO biological process	chromatin remodeling at centromere (GO:0031055)	1/32	0.06764030689843167	NPM1
+Higher in IK1	GO biological process	modulation by host of symbiont process (GO:0051851)	1/32	0.06764030689843167	SNW1
+Higher in IK1	GO biological process	peptidyl-proline modification (GO:0018208)	1/32	0.06764030689843167	PPIB
+Higher in IK1	GO biological process	apoptotic cell clearance (GO:0043277)	1/33	0.06900597906647497	RAC2
+Higher in IK1	GO biological process	regulation of protein localization to cell surface (GO:2000008)	1/33	0.06900597906647497	RAB11B
+Higher in IK1	GO biological process	regulation of transmembrane transport (GO:0034762)	1/34	0.06963502759827073	ACTB
+Higher in IK1	GO biological process	positive regulation of DNA binding (GO:0043388)	1/34	0.06963502759827073	HMGB2
+Higher in IK1	GO biological process	regulation of lamellipodium assembly (GO:0010591)	1/34	0.06963502759827073	RAC2
+Higher in IK1	GO biological process	ventricular cardiac muscle tissue morphogenesis (GO:0055010)	1/34	0.06963502759827073	DSP
+Higher in IK1	GO biological process	regulation of ion transmembrane transport (GO:0034765)	1/35	0.07129096647454997	YWHAE
+Higher in IK1	GO biological process	retina homeostasis (GO:0001895)	1/36	0.07136822257024729	ACTB
+Higher in IK1	GO biological process	intrinsic apoptotic signaling pathway by p53 class mediator (GO:0072332)	1/36	0.07136822257024729	SNW1
+Higher in IK1	GO biological process	cellular response to heat (GO:0034605)	1/36	0.07136822257024729	YWHAE
+Higher in IK1	GO biological process	transferrin transport (GO:0033572)	1/36	0.07136822257024729	RAB11B
+Higher in IK1	GO biological process	platelet aggregation (GO:0070527)	1/36	0.07136822257024729	ACTB
+Higher in IK1	GO biological process	MAPK cascade (GO:0000165)	2/303	0.07136822257024729	YWHAE;YWHAB
+Higher in IK1	GO biological process	regulation of transport (GO:0051049)	1/37	0.07136822257024729	ACTB
+Higher in IK1	GO biological process	regulation of erythrocyte differentiation (GO:0045646)	1/37	0.07136822257024729	HMGB2
+Higher in IK1	GO biological process	positive regulation of myeloid cell differentiation (GO:0045639)	1/37	0.07136822257024729	HMGB2
+Higher in IK1	GO biological process	centromere complex assembly (GO:0034508)	1/37	0.07136822257024729	NPM1
+Higher in IK1	GO biological process	phagocytosis, engulfment (GO:0006911)	1/37	0.07136822257024729	RAC2
+Higher in IK1	GO biological process	positive regulation of cell development (GO:0010720)	1/38	0.07223539492413121	SNW1
+Higher in IK1	GO biological process	histone exchange (GO:0043486)	1/38	0.07223539492413121	NPM1
+Higher in IK1	GO biological process	ncRNA export from nucleus (GO:0097064)	1/38	0.07223539492413121	NPM1
+Higher in IK1	GO biological process	regulation of protein targeting to mitochondrion (GO:1903214)	1/39	0.07240946878537134	RAC2
+Higher in IK1	GO biological process	regulation of intracellular transport (GO:0032386)	1/39	0.07240946878537134	RAB11B
+Higher in IK1	GO biological process	regulation of ion transmembrane transporter activity (GO:0032412)	1/39	0.07240946878537134	YWHAE
+Higher in IK1	GO biological process	organophosphate biosynthetic process (GO:0090407)	1/39	0.07240946878537134	TPI1
+Higher in IK1	GO biological process	DNA replication-independent nucleosome assembly (GO:0006336)	1/39	0.07240946878537134	NPM1
+Higher in IK1	GO biological process	positive regulation of catalytic activity (GO:0043085)	1/40	0.07322789531078296	YWHAB
+Higher in IK1	GO biological process	ribosomal small subunit biogenesis (GO:0042274)	1/40	0.07322789531078296	NPM1
+Higher in IK1	GO biological process	nucleocytoplasmic transport (GO:0006913)	1/40	0.07322789531078296	NPM1
+Higher in IK1	GO biological process	regulation of cell development (GO:0060284)	1/41	0.07337062616538717	HMGB2
+Higher in IK1	GO biological process	carbohydrate catabolic process (GO:0016052)	1/41	0.07337062616538717	TPI1
+Higher in IK1	GO biological process	keratinocyte differentiation (GO:0030216)	1/41	0.07337062616538717	DSP
+Higher in IK1	GO biological process	cortical cytoskeleton organization (GO:0030865)	1/41	0.07337062616538717	RAC2
+Higher in IK1	GO biological process	regulation of protein dephosphorylation (GO:0035304)	1/41	0.07337062616538717	YWHAB
+Higher in IK1	GO biological process	ATP-dependent chromatin remodeling (GO:0043044)	1/42	0.07414474845098212	ACTB
+Higher in IK1	GO biological process	cellular respiration (GO:0045333)	1/42	0.07414474845098212	MDH2
+Higher in IK1	GO biological process	regulation of nervous system development (GO:0051960)	1/42	0.07414474845098212	HMGB2
+Higher in IK1	GO biological process	regulation of cell-substrate adhesion (GO:0010810)	1/43	0.07522014275577599	RAC2
+Higher in IK1	GO biological process	cellular response to retinoic acid (GO:0071300)	1/43	0.07522014275577599	SNW1
+Higher in IK1	GO biological process	homotypic cell-cell adhesion (GO:0034109)	1/44	0.07660289872899838	ACTB
+Higher in IK1	GO biological process	positive regulation of nervous system development (GO:0051962)	1/45	0.07764042271170929	SNW1
+Higher in IK1	GO biological process	positive regulation of Notch signaling pathway (GO:0045747)	1/45	0.07764042271170929	SNW1
+Higher in IK1	GO biological process	regulation of cellular protein localization (GO:1903827)	1/46	0.0783283414472484	RAB11B
+Higher in IK1	GO biological process	positive regulation of nucleocytoplasmic transport (GO:0046824)	1/46	0.0783283414472484	YWHAE
+Higher in IK1	GO biological process	posttranscriptional regulation of gene expression (GO:0010608)	1/46	0.0783283414472484	RPL10
+Higher in IK1	GO biological process	regulation of DNA binding (GO:0051101)	1/47	0.07965863399139604	HMGB2
+Higher in IK1	GO biological process	adherens junction organization (GO:0034332)	1/49	0.08228140413584646	ACTB
+Higher in IK1	GO biological process	regulation of cellular protein metabolic process (GO:0032268)	1/49	0.08228140413584646	RPL10
+Higher in IK1	GO biological process	iron ion transport (GO:0006826)	1/50	0.08357419707669213	RAB11B
+Higher in IK1	GO biological process	intrinsic apoptotic signaling pathway in response to DNA damage (GO:0008630)	1/51	0.08450703555261344	SNW1
+Higher in IK1	GO biological process	regulation of protein modification process (GO:0031399)	1/51	0.08450703555261344	PPIB
+Higher in IK1	GO biological process	positive regulation of developmental growth (GO:0048639)	1/52	0.08542317760541536	PPIB
+Higher in IK1	GO biological process	endocytic recycling (GO:0032456)	1/52	0.08542317760541536	RAB11B
+Higher in IK1	GO biological process	epidermal cell differentiation (GO:0009913)	1/53	0.08618226462546921	DSP
+Higher in IK1	GO biological process	negative regulation of cysteine-type endopeptidase activity (GO:2000117)	1/53	0.08618226462546921	YWHAE
+Higher in IK1	GO biological process	protein transport (GO:0015031)	2/369	0.08618226462546921	NPM1;RAB11B
+Higher in IK1	GO biological process	regulation of cyclin-dependent protein kinase activity (GO:1904029)	1/54	0.08651486178294548	ACTB
+Higher in IK1	GO biological process	regulation of megakaryocyte differentiation (GO:0045652)	1/54	0.08651486178294548	HMGB2
+Higher in IK1	GO biological process	regulation of potassium ion transmembrane transport (GO:1901379)	1/54	0.08651486178294548	YWHAE
+Higher in IK1	GO biological process	pyruvate metabolic process (GO:0006090)	1/55	0.08738190672553703	TPI1
+Higher in IK1	GO biological process	negative regulation of cysteine-type endopeptidase activity involved in apoptotic process (GO:0043154)	1/55	0.08738190672553703	YWHAE
+Higher in IK1	GO biological process	regulation of reactive oxygen species metabolic process (GO:2000377)	1/57	0.0894178952293996	RAC2
+Higher in IK1	GO biological process	positive regulation of gene expression, epigenetic (GO:0045815)	1/57	0.0894178952293996	ACTB
+Higher in IK1	GO biological process	dicarboxylic acid metabolic process (GO:0043648)	1/57	0.0894178952293996	MDH2
+Higher in IK1	GO biological process	receptor metabolic process (GO:0043112)	1/58	0.09059122239272892	RAB11B
+Higher in IK1	GO biological process	ribonucleoprotein complex biogenesis (GO:0022613)	1/60	0.09290649042806212	NPM1
+Higher in IK1	GO biological process	Notch signaling pathway (GO:0007219)	1/60	0.09290649042806212	SNW1
+Higher in IK1	GO biological process	positive regulation of transcription by RNA polymerase II (GO:0045944)	3/908	0.09481881340867351	NPM1;SNW1;HMGB2
+Higher in IK1	GO biological process	response to retinoic acid (GO:0032526)	1/62	0.09481881340867351	SNW1
+Higher in IK1	GO biological process	double-strand break repair via nonhomologous end joining (GO:0006303)	1/62	0.09481881340867351	HMGB2
+Higher in IK1	GO biological process	cell-cell junction assembly (GO:0007043)	1/66	0.0999856768149486	ACTB
+Higher in IK1	GO biological process	embryonic organ development (GO:0048568)	1/66	0.0999856768149486	RPL10
+Higher in IK1	GO molecular function	RNA binding (GO:0003723)	13/1406	3.1159189338877746e-9	DSP;YWHAE;NPM1;RPL10;RPL32;MDH2;HMGB2;RPS3A;YWHAZ;SNW1;RPL13;RPS2;PPIB
+Higher in IK1	GO molecular function	cadherin binding (GO:0045296)	5/322	4.3984255162101625e-4	YWHAE;YWHAB;RPS2;YWHAZ;RAB11B
+Higher in IK1	GO molecular function	phosphoserine residue binding (GO:0050815)	2/9	7.019974557172102e-4	YWHAE;YWHAB
+Higher in IK1	GO molecular function	Tat protein binding (GO:0030957)	2/10	7.019974557172102e-4	NPM1;ACTB
+Higher in IK1	GO molecular function	protein kinase binding (GO:0019901)	5/506	0.0015181365343012114	DSP;NPM1;RAC2;YWHAZ;ACTB
+Higher in IK1	GO molecular function	kinase inhibitor activity (GO:0019210)	2/33	0.005416056320146513	NPM1;YWHAB
+Higher in IK1	GO molecular function	protein phosphorylated amino acid binding (GO:0045309)	2/42	0.006262701687161682	YWHAE;YWHAB
+Higher in IK1	GO molecular function	protein kinase inhibitor activity (GO:0004860)	2/43	0.006262701687161682	NPM1;YWHAB
+Higher in IK1	GO molecular function	RNA polymerase II-specific DNA-binding transcription factor binding (GO:0061629)	3/190	0.006262701687161682	NPM1;SNW1;ACTB
+Higher in IK1	GO molecular function	kinase binding (GO:0019900)	4/461	0.006644742670343154	NPM1;RAC2;YWHAZ;ACTB
+Higher in IK1	GO molecular function	ubiquitin protein ligase binding (GO:0031625)	3/265	0.013313422769222542	YWHAE;TPI1;YWHAZ
+Higher in IK1	GO molecular function	ubiquitin-like protein ligase binding (GO:0044389)	3/282	0.014558137447925753	YWHAE;TPI1;YWHAZ
+Higher in IK1	GO molecular function	histone deacetylase binding (GO:0042826)	2/93	0.01953883502307676	YWHAE;YWHAB
+Higher in IK1	GO molecular function	protein kinase regulator activity (GO:0019887)	2/98	0.020097521367583544	NPM1;YWHAB
+Higher in IK1	GO molecular function	cell adhesive protein binding involved in bundle of His cell-Purkinje myocyte communication (GO:0086083)	1/5	0.021957939062187303	DSP
+Higher in IK1	GO molecular function	malate dehydrogenase activity (GO:0016615)	1/6	0.02323856454148125	MDH2
+Higher in IK1	GO molecular function	supercoiled DNA binding (GO:0097100)	1/6	0.02323856454148125	HMGB2
+Higher in IK1	GO molecular function	nitric-oxide synthase binding (GO:0050998)	1/7	0.02559331827866288	ACTB
+Higher in IK1	GO molecular function	intramolecular oxidoreductase activity, interconverting aldoses and ketoses (GO:0016861)	1/8	0.027696922628459877	TPI1
+Higher in IK1	GO molecular function	RAGE receptor binding (GO:0050786)	1/9	0.0295870525378475	HMGB2
+Higher in IK1	GO molecular function	protein binding involved in heterotypic cell-cell adhesion (GO:0086080)	1/10	0.03129420681949947	DSP
+Higher in IK1	GO molecular function	ribosomal large subunit binding (GO:0043023)	1/12	0.035812111621003034	NPM1
+Higher in IK1	GO molecular function	vitamin D receptor binding (GO:0042809)	1/14	0.03729520246780712	SNW1
+Higher in IK1	GO molecular function	myosin V binding (GO:0031489)	1/15	0.03729520246780712	RAB11B
+Higher in IK1	GO molecular function	GTP binding (GO:0005525)	2/189	0.03729520246780712	RAC2;RAB11B
+Higher in IK1	GO molecular function	DNA binding, bending (GO:0008301)	1/16	0.03729520246780712	HMGB2
+Higher in IK1	GO molecular function	ribosomal small subunit binding (GO:0043024)	1/17	0.03729520246780712	NPM1
+Higher in IK1	GO molecular function	four-way junction DNA binding (GO:0000400)	1/17	0.03729520246780712	HMGB2
+Higher in IK1	GO molecular function	MHC class II protein complex binding (GO:0023026)	1/17	0.03729520246780712	YWHAE
+Higher in IK1	GO molecular function	RNA polymerase binding (GO:0070063)	1/18	0.03729520246780712	PPIB
+Higher in IK1	GO molecular function	retinoic acid receptor binding (GO:0042974)	1/18	0.03729520246780712	SNW1
+Higher in IK1	GO molecular function	DNA-binding transcription factor binding (GO:0140297)	2/208	0.03729520246780712	NPM1;YWHAZ
+Higher in IK1	GO molecular function	guanyl ribonucleotide binding (GO:0032561)	2/214	0.03768031576930486	RAC2;RAB11B
+Higher in IK1	GO molecular function	GTPase activity (GO:0003924)	2/216	0.03768031576930486	RAC2;RAB11B
+Higher in IK1	GO molecular function	fibroblast growth factor binding (GO:0017134)	1/21	0.03922562539216259	RPS2
+Higher in IK1	GO molecular function	Notch binding (GO:0005112)	1/24	0.04292913340475051	SNW1
+Higher in IK1	GO molecular function	mRNA 5'-UTR binding (GO:0048027)	1/25	0.04292913340475051	RPS3A
+Higher in IK1	GO molecular function	NF-kappaB binding (GO:0051059)	1/25	0.04292913340475051	NPM1
+Higher in IK1	GO molecular function	androgen receptor binding (GO:0050681)	1/27	0.04513189244578527	SNW1
+Higher in IK1	GO molecular function	mRNA binding (GO:0003729)	2/263	0.04606672093200047	RPS3A;RPS2
+Higher in IK1	GO molecular function	kinesin binding (GO:0019894)	1/29	0.04606672093200047	ACTB
+Higher in IK1	GO molecular function	nucleoside-triphosphatase activity (GO:0017111)	2/278	0.04767079713287884	RAC2;RAB11B
+Higher in IK1	GO molecular function	chemoattractant activity (GO:0042056)	1/32	0.04767079713287884	HMGB2
+Higher in IK1	GO molecular function	nucleosomal DNA binding (GO:0031492)	1/33	0.04767079713287884	ACTB
+Higher in IK1	GO molecular function	DNA secondary structure binding (GO:0000217)	1/33	0.04767079713287884	HMGB2
+Higher in IK1	GO molecular function	core promoter sequence-specific DNA binding (GO:0001046)	1/37	0.05107790459005364	NPM1
+Higher in IK1	GO molecular function	calcium channel regulator activity (GO:0005246)	1/37	0.05107790459005364	YWHAE
+Higher in IK1	GO molecular function	tau protein binding (GO:0048156)	1/40	0.05399230686863888	ACTB
+Higher in IK1	GO molecular function	damaged DNA binding (GO:0003684)	1/44	0.05806957392559091	HMGB2
+Higher in IK1	GO molecular function	protein kinase C binding (GO:0005080)	1/45	0.05817405585790392	DSP
+Higher in IK1	GO molecular function	potassium channel regulator activity (GO:0015459)	1/50	0.06322094703556534	YWHAE
+Higher in IK1	GO molecular function	myosin binding (GO:0017022)	1/56	0.0692493804748975	RAB11B
+Higher in IK1	GO molecular function	GDP binding (GO:0019003)	1/67	0.08086816890801082	RAB11B
+Higher in IK1	GO molecular function	purine ribonucleoside triphosphate binding (GO:0035639)	2/460	0.09335744837390673	RAC2;RAB11B
+Higher in IK1	Reactome	Chk1/Chk2(Cds1) Mediated Inactivation Of Cyclin B:Cdk1 Complex R-HSA-75035	3/13	2.4662965434906734e-5	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Activation Of BAD And Translocation To Mitochondria R-HSA-111447	3/15	2.612451821246113e-5	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Activation Of BH3-only Proteins R-HSA-114452	3/30	1.3853890545805492e-4	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Translocation Of SLC2A4 (GLUT4) To Plasma Membrane R-HSA-1445148	3/51	4.447230973532094e-4	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Intrinsic Pathway For Apoptosis R-HSA-109606	3/55	4.447230973532094e-4	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Apoptosis R-HSA-109581	4/178	4.447230973532094e-4	YWHAE;YWHAB;HMGB2;YWHAZ
+Higher in IK1	Reactome	RHO GTPases Activate PKNs R-HSA-5625740	3/62	4.8634176780923096e-4	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Metabolism Of RNA R-HSA-8953854	6/666	5.024146107081886e-4	SNW1;RPL32;YWHAB;RPS3A;RPS2;YWHAZ
+Higher in IK1	Reactome	Programmed Cell Death R-HSA-5357801	4/208	6.539243449602503e-4	YWHAE;YWHAB;HMGB2;YWHAZ
+Higher in IK1	Reactome	G2/M DNA Damage Checkpoint R-HSA-69473	3/77	7.442356746499276e-4	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Regulation Of Localization Of FOXO Transcription Factors R-HSA-9614399	2/12	7.442356746499276e-4	YWHAB;YWHAZ
+Higher in IK1	Reactome	TP53 Regulates Metabolic Genes R-HSA-5628897	3/81	7.828583328537004e-4	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Peptide Chain Elongation R-HSA-156902	3/86	8.387833856730742e-4	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Selenocysteine Synthesis R-HSA-2408557	3/90	8.387833856730742e-4	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Eukaryotic Translation Elongation R-HSA-156842	3/90	8.387833856730742e-4	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Eukaryotic Translation Termination R-HSA-72764	3/90	8.387833856730742e-4	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956	3/92	8.581621608743522e-4	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Rap1 Signaling R-HSA-392517	2/16	9.179451337265565e-4	YWHAB;YWHAZ
+Higher in IK1	Reactome	Formation Of A Pool Of Free 40S Subunits R-HSA-72689	3/98	9.20350714737001e-4	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012	3/98	9.20350714737001e-4	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	RHO GTPase Effectors R-HSA-195258	4/269	9.485700058506825e-4	YWHAE;YWHAB;RAC2;YWHAZ
+Higher in IK1	Reactome	L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827	3/108	0.001098691003451621	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	SRP-dependent Cotranslational Protein Targeting To Membrane R-HSA-1799339	3/108	0.001098691003451621	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706	3/109	0.001098691003451621	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Signaling By Hippo R-HSA-2028269	2/20	0.0011183881587707991	YWHAE;YWHAB
+Higher in IK1	Reactome	Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) R-HSA-975957	3/112	0.0011183881587707991	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Selenoamino Acid Metabolism R-HSA-2408522	3/114	0.001143777638666765	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Cap-dependent Translation Initiation R-HSA-72737	3/116	0.0011696561948164117	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Transcriptional Regulation By TP53 R-HSA-3700989	4/354	0.0020494492255975372	YWHAE;NPM1;YWHAB;YWHAZ
+Higher in IK1	Reactome	G2/M Checkpoints R-HSA-69481	3/148	0.002204734053525755	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Cellular Response To Starvation R-HSA-9711097	3/153	0.0023487374903502682	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Gluconeogenesis R-HSA-70263	2/32	0.0023487374903502682	TPI1;MDH2
+Higher in IK1	Reactome	Regulation Of Expression Of SLITs And ROBOs R-HSA-9010553	3/167	0.0028379719462464413	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226	3/179	0.0033916059112949824	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	rRNA Processing In Nucleus And Cytosol R-HSA-8868773	3/189	0.003794098426143643	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	rRNA Processing R-HSA-72312	3/199	0.004308428705773095	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Signaling By ROBO Receptors R-HSA-376176	3/209	0.004684573024850204	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Formation Of Ternary Complex, And Subsequently, 43S Complex R-HSA-72695	2/50	0.004684573024850204	RPS3A;RPS2
+Higher in IK1	Reactome	Translation Initiation Complex Formation R-HSA-72649	2/57	0.0058394532770889495	RPS3A;RPS2
+Higher in IK1	Reactome	Ribosomal Scanning And Start Codon Recognition R-HSA-72702	2/57	0.0058394532770889495	RPS3A;RPS2
+Higher in IK1	Reactome	mRNA Activation Upon Binding Of Cap-Binding Complex And eIFs, Subsequent Binding To 43S R-HSA-72662	2/58	0.005928146701124549	RPS3A;RPS2
+Higher in IK1	Reactome	FOXO-mediated Transcription R-HSA-9614085	2/65	0.007288141808982851	YWHAB;YWHAZ
+Higher in IK1	Reactome	Cell Cycle Checkpoints R-HSA-69620	3/271	0.00888915576592376	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	Translation R-HSA-72766	3/281	0.009671820324123842	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Signaling By NOTCH4 R-HSA-9013694	2/81	0.010642109755735926	SNW1;YWHAZ
+Higher in IK1	Reactome	Signaling By Rho GTPases R-HSA-194315	4/644	0.012089157401771583	YWHAE;YWHAB;RAC2;YWHAZ
+Higher in IK1	Reactome	Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements R-HSA-450531	2/88	0.012089157401771583	YWHAB;YWHAZ
+Higher in IK1	Reactome	Glucose Metabolism R-HSA-70326	2/89	0.012150188001336517	TPI1;MDH2
+Higher in IK1	Reactome	Cell Cycle R-HSA-1640170	4/654	0.012229257622869546	YWHAE;NPM1;YWHAB;YWHAZ
+Higher in IK1	Reactome	Signaling By Rho GTPases, Miro GTPases And RHOBTB3 R-HSA-9716542	4/660	0.012429110951239098	YWHAE;YWHAB;RAC2;YWHAZ
+Higher in IK1	Reactome	TFAP2A Acts As A Transcriptional Repressor During Retinoic Acid Induced Cell Differentiation R-HSA-8869496	1/5	0.016339668730293338	NPM1
+Higher in IK1	Reactome	Cellular Responses To Stress R-HSA-2262752	4/722	0.0165710522505666	YWHAE;RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Metabolism Of Amino Acids And Derivatives R-HSA-71291	3/364	0.016914102882140434	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Cellular Responses To Stimuli R-HSA-8953897	4/736	0.016929696217613137	YWHAE;RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	NADE Modulates Death Signaling R-HSA-205025	1/6	0.018135749939541337	YWHAE
+Higher in IK1	Reactome	ARMS-mediated Activation R-HSA-170984	1/7	0.020837340684098524	YWHAB
+Higher in IK1	Reactome	Gain-of-function MRAS Complexes Activate RAF Signaling R-HSA-9726842	1/8	0.023457845976717115	YWHAB
+Higher in IK1	Reactome	RNA Polymerase II Transcription R-HSA-73857	5/1312	0.023648723625044065	YWHAE;NPM1;SNW1;YWHAB;YWHAZ
+Higher in IK1	Reactome	GP1b-IX-V Activation Signaling R-HSA-430116	1/9	0.025634535489470946	YWHAZ
+Higher in IK1	Reactome	NOTCH4 Activation And Transmission Of Signal To Nucleus R-HSA-9013700	1/11	0.03086665666221895	YWHAZ
+Higher in IK1	Reactome	ALK Mutants Bind TKIs R-HSA-9700645	1/12	0.032747111076863136	NPM1
+Higher in IK1	Reactome	Frs2-mediated Activation R-HSA-170968	1/12	0.032747111076863136	YWHAB
+Higher in IK1	Reactome	Gene Expression (Transcription) R-HSA-74160	5/1449	0.03322473034777587	YWHAE;NPM1;SNW1;YWHAB;YWHAZ
+Higher in IK1	Reactome	Apoptosis Induced DNA Fragmentation R-HSA-140342	1/13	0.03452608228207178	HMGB2
+Higher in IK1	Reactome	Prolonged ERK Activation Events R-HSA-169893	1/14	0.03621137881341623	YWHAB
+Higher in IK1	Reactome	RUNX3 Regulates NOTCH Signaling R-HSA-8941856	1/14	0.03621137881341623	SNW1
+Higher in IK1	Reactome	Axon Guidance R-HSA-422475	3/519	0.03664127419031729	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Regulation Of Gene Expression In Late Stage (Branching Morphogenesis) Pancreatic Bud Precursor Cells R-HSA-210744	1/16	0.040292478445956334	SNW1
+Higher in IK1	Reactome	Nervous System Development R-HSA-9675108	3/545	0.040292478445956334	RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	Protein Methylation R-HSA-8876725	1/17	0.040292478445956334	RPS2
+Higher in IK1	Reactome	Butyrate Response Factor 1 Binds And Destabilizes mRNA R-HSA-450385	1/17	0.040292478445956334	YWHAB
+Higher in IK1	Reactome	Tristetraprolin (TTP, ZFP36) Binds And Destabilizes mRNA R-HSA-450513	1/17	0.040292478445956334	YWHAB
+Higher in IK1	Reactome	KSRP (KHSRP) Binds And Destabilizes mRNA R-HSA-450604	1/17	0.040292478445956334	YWHAZ
+Higher in IK1	Reactome	Signaling By NOTCH R-HSA-157118	2/203	0.04077211045413585	SNW1;YWHAZ
+Higher in IK1	Reactome	Nuclear Events Stimulated By ALK Signaling In Cancer R-HSA-9725371	1/19	0.043955848234699973	NPM1
+Higher in IK1	Reactome	NOTCH4 Intracellular Domain Regulates Transcription R-HSA-9013695	1/20	0.04551371082765026	SNW1
+Higher in IK1	Reactome	Developmental Biology R-HSA-1266738	4/1073	0.04551371082765026	SNW1;RPL32;RPS3A;RPS2
+Higher in IK1	Reactome	TP53 Regulates Transcription Of Additional Cell Cycle Genes With Uncertain Roles In P53 Pathway R-HSA-6804115	1/21	0.04551371082765026	NPM1
+Higher in IK1	Reactome	Citric Acid Cycle (TCA Cycle) R-HSA-71403	1/21	0.04551371082765026	MDH2
+Higher in IK1	Reactome	Membrane Trafficking R-HSA-199991	3/599	0.04551371082765026	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	RHO GTPases Activate NADPH Oxidases R-HSA-5668599	1/24	0.05019882088436397	RAC2
+Higher in IK1	Reactome	mTORC1-mediated Signaling R-HSA-166208	1/24	0.05019882088436397	YWHAB
+Higher in IK1	Reactome	Defective Intrinsic Pathway For Apoptosis R-HSA-9734009	1/24	0.05019882088436397	YWHAE
+Higher in IK1	Reactome	Vesicle-mediated Transport R-HSA-5653656	3/637	0.05119903139830635	YWHAE;YWHAB;YWHAZ
+Higher in IK1	Reactome	NOTCH3 Intracellular Domain Regulates Transcription R-HSA-9013508	1/25	0.05119903139830635	SNW1
+Higher in IK1	Reactome	Platelet Activation, Signaling And Aggregation R-HSA-76002	2/254	0.053846656458420156	RAC2;YWHAZ
+Higher in IK1	Reactome	Notch-HLH Transcription Pathway R-HSA-350054	1/28	0.05611628276793885	SNW1
+Higher in IK1	Reactome	HSF1 Activation R-HSA-3371511	1/29	0.05751774952250823	YWHAE
+Higher in IK1	Reactome	Downregulation Of SMAD2/3:SMAD4 Transcriptional Activity R-HSA-2173795	1/31	0.06082409413535244	SNW1
+Higher in IK1	Reactome	GPVI-mediated Activation Cascade R-HSA-114604	1/32	0.061549600148031736	RAC2
+Higher in IK1	Reactome	RAF Activation R-HSA-5673000	1/32	0.061549600148031736	YWHAB
+Higher in IK1	Reactome	Metabolism Of Carbohydrates R-HSA-71387	2/285	0.06166422143993886	TPI1;MDH2
+Higher in IK1	Reactome	Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948	1/33	0.06166422143993886	YWHAB
+Higher in IK1	Reactome	Signaling To ERKs R-HSA-187687	1/33	0.06166422143993886	YWHAB
+Higher in IK1	Reactome	Nuclear Import Of Rev Protein R-HSA-180746	1/34	0.06291479267058826	NPM1
+Higher in IK1	Reactome	Signaling By WNT R-HSA-195721	2/294	0.06401993070658483	RAC2;YWHAZ
+Higher in IK1	Reactome	Transcriptional Regulation By AP-2 (TFAP2) Family Of Transcription Factors R-HSA-8864260	1/36	0.06475394608419702	NPM1
+Higher in IK1	Reactome	ROS And RNS Production In Phagocytes R-HSA-1222556	1/36	0.06475394608419702	RAC2
+Higher in IK1	Reactome	Interactions Of Rev With Host Cellular Proteins R-HSA-177243	1/37	0.06534383047649527	NPM1
+Higher in IK1	Reactome	MAP2K And MAPK Activation R-HSA-5674135	1/37	0.06534383047649527	YWHAB
+Higher in IK1	Reactome	Signaling By RAF1 Mutants R-HSA-9656223	1/38	0.06648974545076083	YWHAB
+Higher in IK1	Reactome	Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955	1/41	0.06920887219207415	YWHAB
+Higher in IK1	Reactome	Regulation Of Beta-Cell Development R-HSA-186712	1/41	0.06920887219207415	SNW1
+Higher in IK1	Reactome	MTOR Signaling R-HSA-165159	1/41	0.06920887219207415	YWHAB
+Higher in IK1	Reactome	Negative Regulation Of MAPK Pathway R-HSA-5675221	1/41	0.06920887219207415	YWHAB
+Higher in IK1	Reactome	Deactivation Of Beta-Catenin Transactivating Complex R-HSA-3769402	1/42	0.07026789885877391	YWHAZ
+Higher in IK1	Reactome	SUMOylation Of Transcription Cofactors R-HSA-3899300	1/43	0.07130772631292323	NPM1
+Higher in IK1	Reactome	Interleukin-3, Interleukin-5 And GM-CSF Signaling R-HSA-512988	1/44	0.07232883193561893	YWHAZ
+Higher in IK1	Reactome	NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947	1/48	0.07716918055628434	SNW1
+Higher in IK1	Reactome	Metabolism R-HSA-1430728	5/2049	0.07716918055628434	TPI1;RPL32;MDH2;RPS3A;RPS2
+Higher in IK1	Reactome	TP53 Regulates Transcription Of Cell Cycle Genes R-HSA-6791312	1/49	0.07716918055628434	NPM1
+Higher in IK1	Reactome	RMTs Methylate Histone Arginines R-HSA-3214858	1/49	0.07716918055628434	RPS2
+Higher in IK1	Reactome	Signaling By NOTCH3 R-HSA-9012852	1/49	0.07716918055628434	SNW1
+Higher in IK1	Reactome	Transcriptional Activity Of SMAD2/SMAD3:SMAD4 Heterotrimer R-HSA-2173793	1/51	0.0796112915096057	SNW1
+Higher in IK1	Reactome	Apoptotic Execution Phase R-HSA-75153	1/52	0.0805001253634366	HMGB2
+Higher in IK1	Reactome	Deposition Of New CENPA-containing Nucleosomes At Centromere R-HSA-606279	1/53	0.0807477991178645	NPM1
+Higher in IK1	Reactome	Negative Regulation Of NOTCH4 Signaling R-HSA-9604323	1/53	0.0807477991178645	YWHAZ
+Higher in IK1	Reactome	Pyruvate Metabolism And Citric Acid (TCA) Cycle R-HSA-71406	1/54	0.08160479163197182	MDH2
+Higher in IK1	Reactome	Signaling By ALK Fusions And Activated Point Mutants R-HSA-9725370	1/55	0.08244740657630911	NPM1
+Higher in IK1	Reactome	Constitutive Signaling By NOTCH1 HD+PEST Domain Mutants R-HSA-2894862	1/58	0.08616876760010142	SNW1
+Higher in IK1	Reactome	rRNA Modification In Nucleus And Cytosol R-HSA-6790901	1/60	0.08839145873518493	RPS2
+Higher in IK1	Reactome	Pre-NOTCH Transcription And Translation R-HSA-1912408	1/62	0.0899098044379737	SNW1
+Higher in IK1	Reactome	Signaling By BRAF And RAF1 Fusions R-HSA-6802952	1/62	0.0899098044379737	YWHAB
+Higher in IK1	Reactome	Collagen Biosynthesis And Modifying Enzymes R-HSA-1650814	1/67	0.09622435625760767	PPIB
+Higher in IK1	Reactome	Glycolysis R-HSA-70171	1/69	0.09757888523996838	TPI1
+Higher in IK1	Reactome	Loss Of Nlp From Mitotic Centrosomes R-HSA-380259	1/69	0.09757888523996838	YWHAE
+Higher in IK6	GO molecular function	cadherin binding (GO:0045296)	8/322	9.453283687144643e-5	STK38;EFHD2;TAGLN2;LRRFIP1;EPS15L1;CLINT1;PAK2;PICALM
+Higher in IK6	GO molecular function	protein kinase binding (GO:0019901)	8/506	0.0013043036068940094	SPAG9;NEK9;MAVS;STK38;PKN1;NR3C1;ARHGEF7;PAK2
+Higher in IK6	GO molecular function	RNA binding (GO:0003723)	12/1406	0.003183812843248579	ANKRD17;SNRPD2;SAFB2;MYO18A;ZYX;PDAP1;PRRC2C;TXN;MAP4;LRRFIP1;EIF4B;EIF4G1
+Higher in IK6	GO molecular function	protein serine/threonine kinase activity (GO:0004674)	6/344	0.004383876816774162	STK38;RPS6KA1;BMP2K;PTK2B;PKN1;PAK2
+Higher in IK6	GO molecular function	nucleosomal DNA binding (GO:0031492)	2/33	0.060207410315857336	SMARCC2;CHD4
+Higher in IK6	GO molecular function	kinase binding (GO:0019900)	5/461	0.0852408415674436	NEK9;MAVS;NR3C1;ARHGEF7;PAK2
+Higher in IK6	GO molecular function	small GTPase binding (GO:0031267)	3/175	0.088413909497807	PKN1;PAK2;PICALM
+Higher in IK6	GO molecular function	protein serine/threonine phosphatase activity (GO:0004722)	2/62	0.088413909497807	PPP3CA;ILKAP
+Higher in IK6	GO molecular function	RNA strand annealing activity (GO:0033592)	1/5	0.088413909497807	EIF4B
+Higher in IK6	GO molecular function	oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor (GO:0016668)	1/5	0.088413909497807	TXN
+Higher in IK6	GO molecular function	annealing activity (GO:0097617)	1/5	0.088413909497807	EIF4B
+Higher in IK6	GO molecular function	calmodulin-dependent protein phosphatase activity (GO:0033192)	1/5	0.088413909497807	PPP3CA
+Higher in IK6	GO molecular function	GTPase binding (GO:0051020)	3/201	0.088413909497807	PKN1;PAK2;PICALM
+Higher in IK6	GO molecular function	double-stranded RNA binding (GO:0003725)	2/73	0.088413909497807	LRRFIP1;EIF4B
+Higher in IK6	GO molecular function	dihydropyrimidinase activity (GO:0004157)	1/6	0.088413909497807	DPYSL2
+Higher in IK6	GO molecular function	ribosomal protein S6 kinase activity (GO:0004711)	1/7	0.088413909497807	RPS6KA1
+Higher in IK6	GO molecular function	histone threonine kinase activity (GO:0035184)	1/7	0.088413909497807	PKN1
+Higher in IK6	GO molecular function	JUN kinase binding (GO:0008432)	1/7	0.088413909497807	SPAG9
+Higher in IK6	GO molecular function	calcium-dependent protein serine/threonine phosphatase activity (GO:0004723)	1/7	0.088413909497807	PPP3CA
+Higher in IK6	GO molecular function	NAD(P)H oxidase H2O2-forming activity (GO:0016174)	1/7	0.088413909497807	MICAL1
+Higher in IK6	GO molecular function	NMDA glutamate receptor activity (GO:0004972)	1/8	0.09612003749415113	PTK2B
+Higher in IK6	GO molecular function	histone deacetylase binding (GO:0042826)	2/93	0.09681702480918075	CHD4;PKN1
+Higher in IK6	GO molecular function	clathrin heavy chain binding (GO:0032050)	1/9	0.09681702480918075	PICALM
+Higher in IK6	GO molecular function	co-SMAD binding (GO:0070410)	1/10	0.09681702480918075	TRIM33
+Higher in IK6	GO molecular function	hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amides (GO:0016812)	1/10	0.09681702480918075	DPYSL2
+Higher in IK6	GO molecular function	eukaryotic initiation factor 4E binding (GO:0008190)	1/10	0.09681702480918075	EIF4G1
+Higher in IK6	GO molecular function	MAP-kinase scaffold activity (GO:0005078)	1/11	0.09877587810094451	SPAG9
+Higher in IK6	GO molecular function	mitogen-activated protein kinase kinase kinase binding (GO:0031435)	1/11	0.09877587810094451	STK38
+Higher in IK6	Reactome	RHOU GTPase Cycle R-HSA-9013420	3/39	0.022075272343540075	PTK2B;PKN1;ARHGEF7
+Higher in IK6	Reactome	Innate Immune System R-HSA-168249	10/1035	0.022075272343540075	PPP3CA;MAVS;RPS6KA1;PSMD3;CHAMP1;PDAP1;LRRFIP1;PKN1;ARHGEF7;SNAP29
+Higher in IK6	Reactome	C-type Lectin Receptors (CLRs) R-HSA-5621481	4/141	0.022075272343540075	PPP3CA;PSMD3;PKN1;ARHGEF7
+Higher in IK6	Reactome	Activation Of RAC1 R-HSA-428540	2/12	0.022075272343540075	PKN1;ARHGEF7
+Higher in IK6	Reactome	CD28 Dependent Vav1 Pathway R-HSA-389359	2/12	0.022075272343540075	PKN1;ARHGEF7
+Higher in IK6	Reactome	Signal Transduction R-HSA-162582	15/2465	0.022075272343540075	CHD4;EPS15L1;NR3C1;PPP3CA;STK38;RPS6KA1;PSMD3;EFHD2;PTK2B;PKN1;ARHGEF7;EIF4B;TRIM33;PICALM;EIF4G1
+Higher in IK6	Reactome	Semaphorin Interactions R-HSA-373755	3/64	0.022075272343540075	DPYSL2;PKN1;ARHGEF7
+Higher in IK6	Reactome	Immune System R-HSA-168256	13/1943	0.022075272343540075	PDAP1;PPP3CA;MAVS;RPS6KA1;PSMD3;CHAMP1;PTK2B;LRRFIP1;PKN1;ARHGEF7;SNAP29;KPNA3;EIF4G1
+Higher in IK6	Reactome	RHO GTPase Cycle R-HSA-9012999	6/441	0.023781741109802662	STK38;EFHD2;PTK2B;PKN1;ARHGEF7;PICALM
+Higher in IK6	Reactome	Sema3A PAK Dependent Axon Repulsion R-HSA-399954	2/16	0.023781741109802662	PKN1;ARHGEF7
+Higher in IK6	Reactome	Signaling By Cytosolic FGFR1 Fusion Mutants R-HSA-1839117	2/17	0.024464927824020082	MYO18A;LRRFIP1
+Higher in IK6	Reactome	Ephrin Signaling R-HSA-3928664	2/18	0.025190877228952416	PKN1;ARHGEF7
+Higher in IK6	Reactome	CD209 (DC-SIGN) Signaling R-HSA-5621575	2/20	0.027360409543013695	PKN1;ARHGEF7
+Higher in IK6	Reactome	Signaling By Receptor Tyrosine Kinases R-HSA-9006934	6/496	0.027360409543013695	RPS6KA1;PTK2B;CHD4;EPS15L1;PKN1;ARHGEF7
+Higher in IK6	Reactome	RHO GTPases Activate PAKs R-HSA-5627123	2/21	0.027360409543013695	PKN1;ARHGEF7
+Higher in IK6	Reactome	MAPK6/MAPK4 Signaling R-HSA-5687128	3/90	0.027360409543013695	PSMD3;PKN1;ARHGEF7
+Higher in IK6	Reactome	Axon Guidance R-HSA-422475	6/519	0.027360409543013695	DPYSL2;RPS6KA1;PSMD3;PKN1;ARHGEF7;EIF4G1
+Higher in IK6	Reactome	VEGFA-VEGFR2 Pathway R-HSA-4420097	3/93	0.027360409543013695	PTK2B;PKN1;ARHGEF7
+Higher in IK6	Reactome	mTORC1-mediated Signaling R-HSA-166208	2/24	0.027360409543013695	EIF4B;EIF4G1
+Higher in IK6	Reactome	Signaling By ROBO Receptors R-HSA-376176	4/209	0.027360409543013695	PSMD3;PKN1;ARHGEF7;EIF4G1
+Higher in IK6	Reactome	Deadenylation Of mRNA R-HSA-429947	2/25	0.027360409543013695	EIF4B;EIF4G1
+Higher in IK6	Reactome	L1CAM Interactions R-HSA-373760	3/99	0.027360409543013695	DPYSL2;RPS6KA1;PKN1
+Higher in IK6	Reactome	Nervous System Development R-HSA-9675108	6/545	0.027360409543013695	DPYSL2;RPS6KA1;PSMD3;PKN1;ARHGEF7;EIF4G1
+Higher in IK6	Reactome	Signaling By VEGF R-HSA-194138	3/102	0.027360409543013695	PTK2B;PKN1;ARHGEF7
+Higher in IK6	Reactome	VEGFR2 Mediated Vascular Permeability R-HSA-5218920	2/27	0.027360409543013695	PKN1;ARHGEF7
+Higher in IK6	Reactome	Recycling Pathway Of L1 R-HSA-437239	2/28	0.028288519379271338	DPYSL2;RPS6KA1
+Higher in IK6	Reactome	FGFR1 Mutant Receptor Activation R-HSA-1839124	2/30	0.031252884331536245	MYO18A;LRRFIP1
+Higher in IK6	Reactome	EGFR Downregulation R-HSA-182971	2/31	0.032165929240740604	EPS15L1;ARHGEF7
+Higher in IK6	Reactome	Generation Of Second Messenger Molecules R-HSA-202433	2/32	0.032538562920682086	PKN1;ARHGEF7
+Higher in IK6	Reactome	TCR Signaling R-HSA-202403	3/116	0.032538562920682086	PSMD3;PKN1;ARHGEF7
+Higher in IK6	Reactome	CD28 Co-Stimulation R-HSA-389356	2/34	0.03489093790961119	PKN1;ARHGEF7
+Higher in IK6	Reactome	RHOV GTPase Cycle R-HSA-9013424	2/37	0.038455469189516416	PKN1;ARHGEF7
+Higher in IK6	Reactome	Developmental Biology R-HSA-1266738	8/1073	0.038455469189516416	SPAG9;DPYSL2;RPS6KA1;PSMD3;PKN1;ARHGEF7;TRIM33;EIF4G1
+Higher in IK6	Reactome	Fc Epsilon Receptor (FCERI) Signaling R-HSA-2454202	3/130	0.038455469189516416	PPP3CA;PSMD3;PKN1
+Higher in IK6	Reactome	Signaling By Rho GTPases R-HSA-194315	6/644	0.042201014638944524	STK38;EFHD2;PTK2B;PKN1;ARHGEF7;PICALM
+Higher in IK6	Reactome	MTOR Signaling R-HSA-165159	2/41	0.04227508178596915	EIF4B;EIF4G1
+Higher in IK6	Reactome	Signaling By Rho GTPases, Miro GTPases And RHOBTB3 R-HSA-9716542	6/660	0.0450314983268975	STK38;EFHD2;PTK2B;PKN1;ARHGEF7;PICALM
+Higher in IK6	Reactome	Signaling By EGFR R-HSA-177929	2/49	0.056822359605299196	EPS15L1;ARHGEF7
+Higher in IK6	Reactome	AUF1 (hnRNP D0) Binds And Destabilizes mRNA R-HSA-450408	2/54	0.06527183469705908	PSMD3;EIF4G1
+Higher in IK6	Reactome	RHOJ GTPase Cycle R-HSA-9013409	2/54	0.06527183469705908	PKN1;ARHGEF7
+Higher in IK6	Reactome	Golgi Associated Vesicle Biogenesis R-HSA-432722	2/55	0.06602162619031625	CLINT1;PICALM
+Higher in IK6	Reactome	Deadenylation-dependent mRNA Decay R-HSA-429914	2/56	0.06602490153432884	EIF4B;EIF4G1
+Higher in IK6	Reactome	Translation Initiation Complex Formation R-HSA-72649	2/57	0.06602490153432884	EIF4B;EIF4G1
+Higher in IK6	Reactome	Ribosomal Scanning And Start Codon Recognition R-HSA-72702	2/57	0.06602490153432884	EIF4B;EIF4G1
+Higher in IK6	Reactome	mRNA Activation Upon Binding Of Cap-Binding Complex And eIFs, Subsequent Binding To 43S R-HSA-72662	2/58	0.06679465870649694	EIF4B;EIF4G1
+Higher in IK6	Reactome	RHOQ GTPase Cycle R-HSA-9013406	2/59	0.06756445749254263	PKN1;ARHGEF7
+Higher in IK6	Reactome	Post NMDA Receptor Activation Events R-HSA-438064	2/61	0.06772147375998785	RPS6KA1;ARHGEF7
+Higher in IK6	Reactome	Nuclear Events (Kinase And Transcription Factor Activation) R-HSA-198725	2/61	0.06772147375998785	RPS6KA1;CHD4
+Higher in IK6	Reactome	Costimulation By CD28 Family R-HSA-388841	2/68	0.07940290759231171	PKN1;ARHGEF7
+Higher in IK6	Reactome	PTK6 Expression R-HSA-8849473	1/5	0.07940290759231171	NR3C1
+Higher in IK6	Reactome	LRR FLII-interacting Protein 1 (LRRFIP1) Activates Type I IFN Production R-HSA-3134973	1/5	0.07940290759231171	LRRFIP1
+Higher in IK6	Reactome	trans-Golgi Network Vesicle Budding R-HSA-199992	2/71	0.08234006550327722	CLINT1;PICALM
+Higher in IK6	Reactome	Regulation Of RUNX2 Expression And Activity R-HSA-8939902	2/72	0.08305410988734797	PSMD3;NR3C1
+Higher in IK6	Reactome	Activation Of NMDA Receptors And Postsynaptic Events R-HSA-442755	2/74	0.08596466106857677	RPS6KA1;ARHGEF7
+Higher in IK6	Reactome	Downstream Signaling Events Of B Cell Receptor (BCR) R-HSA-1168372	2/79	0.09401920611675804	PPP3CA;PSMD3
+Higher in IK6	Reactome	Activation Of NIMA Kinases NEK9, NEK6, NEK7 R-HSA-2980767	1/7	0.09506017822615369	NEK9
+Higher in IK6	Reactome	Activation Of RAC1 Downstream Of NMDARs R-HSA-9619229	1/7	0.09506017822615369	ARHGEF7
+Higher in IK6	Reactome	CREB Phosphorylation R-HSA-199920	1/7	0.09506017822615369	RPS6KA1
+Higher in IK6	Reactome	RSK Activation R-HSA-444257	1/7	0.09506017822615369	RPS6KA1
