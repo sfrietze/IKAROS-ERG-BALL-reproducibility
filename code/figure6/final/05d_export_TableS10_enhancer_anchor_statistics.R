@@ -75,7 +75,8 @@ out[
     c(
       "ATAC-seq",
       "IKAROS",
-      "ERG"
+      "ERG",
+      "CTCF"
     )
   )
 ]
