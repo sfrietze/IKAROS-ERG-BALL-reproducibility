@@ -54,3 +54,11 @@ output/figure6/source_data/Figure6H_CCDC26_matched_contact_pairs.tsv.gz
 output/figure6/source_data/Figure6H_matched_HiChIP_pairs.tsv.gz
 data/atac/corrected_bigwigs/*.TOBIAS_backup
 data/figure4/STRINGdb/9606.protein.links.v12.0.txt.gz
+
+# Figure 7 processed RNA-seq matrices
+data/figure7/D2MR73_ERG_rescue/D2MR73-expression-matrix.tsv
+data/figure7/M72NNN_ERG_CRISPRi/M72NNN-expression-matrix.tsv
+
+output/figure7/rebuttal/
+
+data/figure7/ERG_CRISPRi_validation/reference/

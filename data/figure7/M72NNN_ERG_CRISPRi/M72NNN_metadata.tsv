@@ -1,0 +1,17 @@
+sample_id	sample_number	original_name	cell_line	experiment_code	condition	guide	control_class	replicate	qc_flag_vendor	primary_analysis
+M72NNN_1	1	control_P_NT1_rep_1	PDX2	P	control	NT1	non_targeting	1	pass	yes
+M72NNN_2	2	control_P_NT2_rep_1	PDX2	P	control	NT2	non_targeting	1	pass	yes
+M72NNN_3	3	Exp_P_ERG_g1_rep_1	PDX2	P	ERG_CRISPRi	ERG_g1	ERG_targeting	1	pass	yes
+M72NNN_4	4	Exp_P_ERG_g2_rep_1	PDX2	P	ERG_CRISPRi	ERG_g2	ERG_targeting	1	pass	yes
+M72NNN_5	5	control_P_NT1_rep_2	PDX2	P	control	NT1	non_targeting	2	pass	yes
+M72NNN_6	6	control_P_NT2_rep_2	PDX2	P	control	NT2	non_targeting	2	pass	yes
+M72NNN_7	7	Exp_P_ERG_g1_rep_2	PDX2	P	ERG_CRISPRi	ERG_g1	ERG_targeting	2	pass	yes
+M72NNN_8	8	Exp_P_ERG_g2_rep_2	PDX2	P	ERG_CRISPRi	ERG_g2	ERG_targeting	2	pass	yes
+M72NNN_9	9	control_P_CD19_rep_1	PDX2	P	control	CD19	CD19	1	pass	no
+M72NNN_10	10	control_P_NT2_rep_3	PDX2	P	control	NT2	non_targeting	3	low_reads	no
+M72NNN_11	11	Exp_P_ERG_g1_rep_3	PDX2	P	ERG_CRISPRi	ERG_g1	ERG_targeting	3	very_low_reads	no
+M72NNN_12	12	Exp_P_ERG_g2_rep_3	PDX2	P	ERG_CRISPRi	ERG_g2	ERG_targeting	3	pass	no
+M72NNN_13	13	control_T_CD19_rep_1	TOM1	T	control	CD19	CD19	1	pass	no
+M72NNN_14	14	control_T_NT2_rep_1	TOM1	T	control	NT2	non_targeting	1	pass	no
+M72NNN_15	15	Exp_T_ERG_g1_rep_1	TOM1	T	ERG_CRISPRi	ERG_g1	ERG_targeting	1	low_reads	no
+M72NNN_16	16	Exp_T_ERG_g2_rep_1	TOM1	T	ERG_CRISPRi	ERG_g2	ERG_targeting	1	pass	no
