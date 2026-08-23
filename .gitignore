@@ -62,3 +62,8 @@ data/figure7/M72NNN_ERG_CRISPRi/M72NNN-expression-matrix.tsv
 output/figure7/rebuttal/
 
 data/figure7/ERG_CRISPRi_validation/reference/
+
+output/figure7/derived/
+output/figure7/figures/
+output/figure7/mechanism/
+output/figure7/source_data/
