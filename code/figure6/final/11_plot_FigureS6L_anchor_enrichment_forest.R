@@ -6,7 +6,7 @@ suppressPackageStartupMessages({
 })
 
 infile <- "output/supplemental_tables/Table_S10_enhancer_anchor_statistics.tsv"
-outdir <- "output/supplemental_figures/figure6"
+outdir <- "output/supplemental_figure6"
 dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
 
 stopifnot(file.exists(infile))
