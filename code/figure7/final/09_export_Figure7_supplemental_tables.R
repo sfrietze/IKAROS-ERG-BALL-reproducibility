@@ -19,26 +19,73 @@ copy_table <- function(infile, outfile) {
   cat("Wrote:", file.path(outdir, outfile), "\n")
 }
 
-# ERG CRISPRi differential expression
+# S Table 11A: ERG CRISPRi differential expression
 copy_table(
   "output/figure7/source_data/Figure7_ERG_CRISPRi_DESeq2_primary.tsv.gz",
-  "Table_S11_ERG_CRISPRi_DEGs.tsv.gz"
+  "Table_S11A_ERG_CRISPRi_DEGs.tsv.gz"
 )
 
-# ERG CRISPRi pathway analysis
+# S Table 11B: ERG CRISPRi GSEA
 copy_table(
   "output/figure7/source_data/Figure7_ERG_CRISPRi_GSEA_primary.tsv.gz",
-  "Table_S11_ERG_CRISPRi_pathways.tsv.gz"
+  "Table_S11B_ERG_CRISPRi_pathways.tsv.gz"
 )
 
-# ERG-ERT2 rescue differential expression
+# S Table 11C: ERG-ERT2 differential expression
 copy_table(
   "output/figure7/source_data/Figure7_ERG_rescue_DESeq2_all_contrasts.tsv.gz",
-  "Table_S12_ERG_rescue_DEGs.tsv.gz"
+  "Table_S11C_ERG_ERT2_DEGs.tsv.gz"
+)
+
+# S Table 11D: IK1 / ERG CRISPRi / ERG-ERT2 gene classification
+d <- fread(
+  "output/figure7/final/source_data/Figure7_IK1_ERG_gene_classification.tsv.gz"
+)
+
+keep <- c(
+  "gene_name",
+  "IK1_log2FC",
+  "IK1_padj",
+  "ERG_log2FC",
+  "ERG_padj",
+  "IK1_direction",
+  "ERG_direction",
+  "IK1_ERG_class",
+  "rescue_low_log2FC",
+  "rescue_low_padj",
+  "rescue_high_log2FC",
+  "rescue_high_padj",
+  "rescue_low_expected",
+  "rescue_high_expected",
+  "rescue_class",
+  "mechanistic_class"
+)
+
+stopifnot(all(keep %in% names(d)))
+
+fwrite(
+  d[, ..keep],
+  file.path(
+    outdir,
+    "Table_S11D_IK1_ERG_gene_classification.tsv.gz"
+  ),
+  sep = "\t",
+  compress = "gzip"
 )
 
 cat(
-  "
-Figure 7 supplemental tables exported successfully.
-"
+  "Wrote:",
+  file.path(
+    outdir,
+    "Table_S11D_IK1_ERG_gene_classification.tsv.gz"
+  ),
+  "\n"
 )
+
+# S Table 11E: IK1 / ERG-ERT2 pathway reversal
+copy_table(
+  "output/figure7/source_data/Figure7_ERG_rescue_GSEA_pathway_reversal.tsv.gz",
+  "Table_S11E_IK1_ERG_ERT2_pathways.tsv.gz"
+)
+
+cat("\nS Table 11 exports completed successfully.\n")
