@@ -38,9 +38,19 @@ copy_table(
 )
 
 # S Table 11D: IK1 / ERG CRISPRi / ERG-ERT2 gene classification
-d <- fread(
-  "output/figure7/final/source_data/Figure7_IK1_ERG_gene_classification.tsv.gz"
-)
+class_file <- "output/figure7/final/source_data/Figure7_IK1_ERG_gene_classification.tsv.gz"
+
+if (!file.exists(class_file)) {
+  status <- system2(
+    "Rscript",
+    "code/figure7/final/03c_classify_Figure7_IK1_ERG_gene_classes.R"
+  )
+  if (status != 0L || !file.exists(class_file)) {
+    stop("Failed to generate IK1/ERG gene classification table.")
+  }
+}
+
+d <- fread(class_file)
 
 keep <- c(
   "gene_name",
