@@ -130,12 +130,16 @@ res_dt[
     abs(log2FoldChange) > 1
 ]
 
+res_dt[, abs_log2FoldChange := abs(log2FoldChange)]
+
 setorder(
   res_dt,
   padj,
-  -abs(log2FoldChange),
+  -abs_log2FoldChange,
   na.last = TRUE
 )
+
+res_dt[, abs_log2FoldChange := NULL]
 
 fwrite(
   res_dt,
