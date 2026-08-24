@@ -1,0 +1,11 @@
+metric	n	total	percent
+ERG CON rep1	1	2	50
+ERG CON rep2	1	2	50
+ERG CON >=1 replicate	1	2	50
+ERG CON 2/2 replicates	1	2	50
+ERG IK1 rep1	0	2	0
+ERG IK1 rep2	0	2	0
+ERG IK1 >=1 replicate	0	2	0
+ERG IK1 2/2 replicates	0	2	0
+ERG any condition >=1 replicate	1	2	50
+ERG reproducible in either condition	1	2	50

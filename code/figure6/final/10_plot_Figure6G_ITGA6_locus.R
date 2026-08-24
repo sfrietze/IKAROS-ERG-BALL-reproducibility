@@ -8,10 +8,14 @@ suppressPackageStartupMessages({
   library(IKdata)
 })
 
-target_gene <- "IL7R"
-wide_flank_bp <- 360000L
-zoom_start <- 35760000L
-zoom_end <- 36100000L
+target_gene <- "ITGA6"
+wide_flank_bp <- 300000L
+
+# ITGA6 zoom is defined from significant loss loops that contact
+# the ITGA6 promoter/TSS. These can be adjusted after QC.
+promoter_flank_bp <- 10000L
+zoom_padding_bp <- 35000L
+
 bin_width <- 250L
 
 loop_file <- "output/figure6/source_data/Figure6G_significant_loops_FDR005.tsv"
@@ -31,6 +35,11 @@ bw <- list(
   ERG_CON_2 = "data/supplemental_figure3/bigwig/ERG_CON_rep2.FE.bw",
   ERG_IK1_1 = "data/supplemental_figure3/bigwig/ERG_IK1_rep1.FE.bw",
   ERG_IK1_2 = "data/supplemental_figure3/bigwig/ERG_IK1_rep2.FE.bw",
+  CTCF_CON_1 = "data/figure6/tracks/CTCF_CON_rep1.FE.bw",
+  CTCF_CON_2 = "data/figure6/tracks/CTCF_CON_rep2.FE.bw",
+  CTCF_IK1_1 = "data/figure6/tracks/CTCF_IK1_rep1.FE.bw",
+  CTCF_IK1_2 = "data/figure6/tracks/CTCF_IK1_rep2.FE.bw",
+
   ATAC_CON = "data/figure3/bigwig/MXP5_GFP_ATAC_merged.rpkm.bw",
   ATAC_IK1 = "data/figure3/bigwig/MXP5_IK1_ATAC_merged.rpkm.bw"
 )
@@ -58,8 +67,13 @@ region_chr <- as.character(seqnames(target_range))[1]
 wide_start <- max(1L, start(target_range) - wide_flank_bp)
 wide_end <- end(target_range) + wide_flank_bp
 
-wide_gr <- GRanges(region_chr, IRanges(wide_start, wide_end))
-zoom_gr <- GRanges(region_chr, IRanges(zoom_start, zoom_end))
+wide_gr <- GRanges(
+  region_chr,
+  IRanges(
+    wide_start,
+    wide_end
+  )
+)
 
 wide_genes <- unique(
   mcols(
@@ -67,24 +81,18 @@ wide_genes <- unique(
   )$gene_name
 )
 
-zoom_genes <- unique(
-  mcols(
-    subsetByOverlaps(ex_all, zoom_gr)
-  )$gene_name
-)
-
-wide_genes <- sort(wide_genes[!is.na(wide_genes)])
-zoom_genes <- sort(zoom_genes[!is.na(zoom_genes)])
-
-cat(
-  "Genes in wide IL7R interval:\n",
-  paste(wide_genes, collapse = ", "),
-  "\n\n"
+wide_genes <- sort(
+  wide_genes[
+    !is.na(wide_genes)
+  ]
 )
 
 cat(
-  "Genes in zoomed IL7R interval:\n",
-  paste(zoom_genes, collapse = ", "),
+  "Genes in wide ITGA6 interval:\n",
+  paste(
+    wide_genes,
+    collapse = ", "
+  ),
   "\n"
 )
 
@@ -111,10 +119,142 @@ mat_diff@hic_2d <- matched[, .(i, j, val)]
 
 
 loops <- fread(loop_file)
+
 loops[, `:=`(
   x1 = (start1 + end1) / 2,
   x2 = (start2 + end2) / 2
 )]
+
+# ------------------------------------------------------------
+# ITGA6 promoter / TSS
+# ------------------------------------------------------------
+
+target_strand <- as.character(
+  unique(
+    strand(target_gr)
+  )
+)[1]
+
+target_tss <- if (
+  target_strand == "-"
+) {
+  end(target_range)
+} else {
+  start(target_range)
+}
+
+promoter_start <- max(
+  1L,
+  target_tss -
+    promoter_flank_bp
+)
+
+promoter_end <-
+  target_tss +
+  promoter_flank_bp
+
+cat(
+  "\n===== ITGA6 LOCUS =====\n",
+  "Chromosome: ", region_chr, "\n",
+  "Gene: ", start(target_range), "-", end(target_range), "\n",
+  "Strand: ", target_strand, "\n",
+  "TSS: ", target_tss, "\n",
+  "Promoter window: ",
+  promoter_start, "-", promoter_end, "\n",
+  sep = ""
+)
+
+# ------------------------------------------------------------
+# Find significant LOSS loops whose first or second anchor
+# overlaps the ITGA6 promoter window.
+# ------------------------------------------------------------
+
+itga6_loss_loops <- loops[
+  direction == "Loss" &
+    chr1 == region_chr &
+    chr2 == region_chr &
+    (
+      (
+        end1 >= promoter_start &
+        start1 <= promoter_end
+      ) |
+      (
+        end2 >= promoter_start &
+        start2 <= promoter_end
+      )
+    )
+]
+
+cat(
+  "Loss loops contacting ITGA6 promoter: ",
+  nrow(itga6_loss_loops),
+  "\n",
+  sep = ""
+)
+
+# ------------------------------------------------------------
+# Final publication zoom after visual QC.
+# Extend upstream to capture the full loss-loop/enhancer cluster
+# while retaining the current downstream boundary.
+# ------------------------------------------------------------
+
+zoom_start <- 172230000L
+zoom_end   <- 172525000L
+
+cat(
+  "
+Using fixed ITGA6 publication zoom: ",
+  region_chr, ":",
+  zoom_start, "-",
+  zoom_end,
+  " (",
+  sprintf("%.3f", zoom_start / 1e6),
+  "-",
+  sprintf("%.3f", zoom_end / 1e6),
+  " Mb)
+",
+  sep = ""
+)
+
+zoom_gr <- GRanges(
+  region_chr,
+  IRanges(
+    zoom_start,
+    zoom_end
+  )
+)
+
+zoom_genes <- unique(
+  mcols(
+    subsetByOverlaps(
+      ex_all,
+      zoom_gr
+    )
+  )$gene_name
+)
+
+zoom_genes <- sort(
+  zoom_genes[
+    !is.na(zoom_genes)
+  ]
+)
+
+cat(
+  "\nAuto ITGA6 zoom: ",
+  region_chr, ":",
+  zoom_start, "-",
+  zoom_end, "\n",
+  "Width: ",
+  zoom_end - zoom_start + 1,
+  " bp\n",
+  "Genes in zoom: ",
+  paste(
+    zoom_genes,
+    collapse = ", "
+  ),
+  "\n\n",
+  sep = ""
+)
 
 make_arc_data <- function(dt, start_bp, end_bp) {
   x <- dt[
@@ -196,6 +336,141 @@ make_loop_plot <- function(arc_dt, start_bp, end_bp, label) {
 }
 
 
+make_itga6_tss_plot <- function(
+  start_bp,
+  end_bp
+) {
+
+  gene_start <- max(
+    start(target_range),
+    start_bp
+  )
+
+  gene_end <- min(
+    end(target_range),
+    end_bp
+  )
+
+  if (
+    gene_start > gene_end
+  ) {
+    return(
+      ggplot() +
+        make_xscale(
+          start_bp,
+          end_bp
+        ) +
+        theme_void()
+    )
+  }
+
+  x_arrow_start <- if (
+    target_strand == "-"
+  ) {
+    gene_end
+  } else {
+    gene_start
+  }
+
+  x_arrow_end <- if (
+    target_strand == "-"
+  ) {
+    gene_start
+  } else {
+    gene_end
+  }
+
+  ggplot() +
+
+    geom_segment(
+      aes(
+        x = x_arrow_start,
+        xend = x_arrow_end,
+        y = 0.50,
+        yend = 0.50
+      ),
+      linewidth = 0.65,
+      colour = "black",
+      arrow = grid::arrow(
+        length = grid::unit(
+          0.045,
+          "in"
+        ),
+        type = "closed"
+      )
+    ) +
+
+    geom_vline(
+      xintercept = target_tss,
+      linewidth = 0.55,
+      colour = "black",
+      linetype = "dashed"
+    ) +
+
+    annotate(
+      "text",
+      x = (
+        gene_start +
+          gene_end
+      ) / 2,
+      y = 0.80,
+      label = "ITGA6",
+      fontface = "bold.italic",
+      size = 3.0
+    ) +
+
+    annotate(
+      "text",
+      x = target_tss,
+      y = 0.18,
+      label = "TSS",
+      size = 2.2,
+      hjust = ifelse(
+        target_strand == "-",
+        0,
+        1
+      )
+    ) +
+
+    make_xscale(
+      start_bp,
+      end_bp
+    ) +
+
+    scale_y_continuous(
+      limits = c(
+        0,
+        1
+      )
+    ) +
+
+    labs(
+      x = NULL,
+      y = "ITGA6"
+    ) +
+
+    theme_classic(
+      base_size = 8
+    ) +
+
+    theme(
+      axis.title.y = element_text(
+        size = 7,
+        face = "bold"
+      ),
+      axis.text = element_blank(),
+      axis.ticks = element_blank(),
+      axis.line = element_blank(),
+      plot.margin = margin(
+        0,
+        4,
+        0,
+        4
+      )
+    )
+}
+
+
 make_locus_plot <- function(
   region_gr,
   start_bp,
@@ -257,6 +532,12 @@ make_locus_plot <- function(
     start_bp,
     end_bp,
     "Differential\nloops"
+  )
+
+  # Dedicated ITGA6 gene/TSS row directly below the loop arcs.
+  p_itga6 <- make_itga6_tss_plot(
+    start_bp,
+    end_bp
   )
 
   read_h3_region <- function(path, feature) {
@@ -593,6 +874,17 @@ make_locus_plot <- function(
     bw$ERG_IK1_2
   )
 
+  # Replicate-averaged CTCF profiles
+  ctcf_con <- average_bw_region(
+    bw$CTCF_CON_1,
+    bw$CTCF_CON_2
+  )
+
+  ctcf_ik1 <- average_bw_region(
+    bw$CTCF_IK1_1,
+    bw$CTCF_IK1_2
+  )
+
   atac_con <- bin_bw_region(
     bw$ATAC_CON
   )
@@ -637,13 +929,33 @@ make_locus_plot <- function(
     "#cb181d"
   )
 
+  # Plot IK1 first and CON second so the CON accessibility
+  # profile is not obscured by the darker IK1 signal.
+  # CTCF architectural track.
+  #
+  # IK1 is passed first and CON second so the CON profile
+  # is drawn last/on top and remains visible.
+  p_ctcf <- overlay_signal_plot_region(
+    ctcf_ik1,
+    ctcf_con,
+    "CTCF",
+    safe_ymax(
+      ctcf_con$score,
+      ctcf_ik1$score
+    ),
+    "grey70",
+    "grey20"
+  )
+
+  # ATAC: draw IK1 underneath and CON on top so the
+  # baseline accessibility profile remains visible.
   p_atac <- overlay_signal_plot_region(
-    atac_con,
     atac_ik1,
+    atac_con,
     "ATAC-seq",
     150,
-    "#bcbddc",
-    "#54278f"
+    "#54278f",
+    "#bcbddc"
   )
 
   ex_local <- ex_all[
@@ -812,23 +1124,27 @@ make_locus_plot <- function(
   p <- (
     p_heat /
       p_loops /
+      p_itga6 /
       p_h3_diff /
       p_h3 /
       p_ikaros /
       p_erg /
+      p_ctcf /
       p_atac /
       p_gene
   ) +
     plot_layout(
       heights = c(
-        4.2,
-        1.0,
-        0.55,
-        0.8,
-        0.8,
-        0.8,
-        0.8,
-        1.6
+        3.3,   # differential contact map
+        1.15,  # differential loops
+        0.50,  # ITGA6 gene/TSS
+        0.52,  # differential H3K27ac regions
+        0.88,  # H3K27ac signal
+        0.88,  # IKAROS signal
+        0.88,  # ERG signal
+        0.78,  # CTCF signal
+        0.88,  # ATAC signal
+        1.15   # local gene models
       )
     )
 
@@ -839,7 +1155,7 @@ make_locus_plot <- function(
     ),
     p,
     width = 8.5,
-    height = 9.2,
+    height = 10.2,
     device = cairo_pdf
   )
 
@@ -850,7 +1166,7 @@ make_locus_plot <- function(
     ),
     p,
     width = 8.5,
-    height = 9.2,
+    height = 10.2,
     dpi = 300,
     bg = "white"
   )
@@ -905,10 +1221,10 @@ make_locus_plot(
   wide_gr,
   wide_start,
   wide_end,
-  "IL7R locus — wide",
+  "ITGA6 locus — wide",
   file.path(
     out_dir,
-    "Figure6G_IL7R_wide"
+    "Figure6G_ITGA6_wide"
   )
 )
 
@@ -916,9 +1232,9 @@ make_locus_plot(
   zoom_gr,
   zoom_start,
   zoom_end,
-  "IL7R locus — zoom",
+  "ITGA6 locus — promoter-linked enhancer cluster",
   file.path(
     out_dir,
-    "Figure6G_IL7R_zoom"
+    "Figure6G_ITGA6_zoom"
   )
 )
