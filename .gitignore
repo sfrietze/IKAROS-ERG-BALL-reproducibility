@@ -67,3 +67,8 @@ output/figure7/derived/
 output/figure7/figures/
 output/figure7/mechanism/
 output/figure7/source_data/
+
+# Large sequencing-derived signal files distributed via Zenodo
+data/supplemental_figure1/rna_bigwig/*.bw
+data/rna/bam/
+output/supplemental_figure1/rna_merged_bam/
