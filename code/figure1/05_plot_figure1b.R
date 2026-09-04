@@ -427,6 +427,22 @@ rna_labels <- rbind(
   fill = TRUE
 )
 
+ikzf1_label <- rna_res[
+  toupper(trimws(as.character(get(gene_col)))) == "IKZF1"
+][
+  order(padj)
+][
+  1
+]
+
+if (nrow(ikzf1_label) != 1) {
+  stop("IKZF1 was not uniquely identified in the RNA-seq results.")
+}
+
+rna_labels <- rna_labels[
+  toupper(trimws(as.character(get(gene_col)))) != "IKZF1"
+]
+
 p_rna_volcano <- ggplot(
   rna_res,
   aes(
@@ -451,6 +467,18 @@ p_rna_volcano <- ggplot(
     linetype = "dashed",
     linewidth = 0.45,
     color = "grey40"
+  ) +
+  geom_text_repel(
+    data = ikzf1_label,
+    aes(label = .data[[gene_col]]),
+    size = 3,
+    fontface = "italic",
+    box.padding = 0.3,
+    point.padding = 0.15,
+    min.segment.length = 0,
+    max.overlaps = Inf,
+    seed = 1,
+    show.legend = FALSE
   ) +
   geom_text_repel(
     data = rna_labels,
