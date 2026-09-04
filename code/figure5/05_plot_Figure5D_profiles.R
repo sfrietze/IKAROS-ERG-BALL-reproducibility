@@ -43,10 +43,7 @@ df_fixed <- df_fixed %>%
     ~ c(
       "sample",
       "region_group",
-      paste0(
-        "bin",
-        seq_len(ncol(df_fixed) - 2)
-      )
+      paste0("bin", seq_len(ncol(df_fixed) - 2))
     )
   )
 
@@ -57,15 +54,14 @@ df_long <- df_fixed %>%
     values_to = "signal"
   ) %>%
   mutate(
-    bin = as.integer(
-      str_remove(bin, "bin")
-    ),
+    bin = as.integer(str_remove(bin, "bin")),
     condition = case_when(
       str_detect(sample, "CON") ~ "CON",
       str_detect(sample, "IK1") ~ "IK1",
       TRUE ~ NA_character_
     ),
     mark = case_when(
+      str_detect(sample, regex("ATAC", ignore_case = TRUE)) ~ "ATAC",
       str_detect(sample, "H3K27ac") ~ "H3K27ac",
       str_detect(sample, "H3K27me3") ~ "H3K27me3",
       str_detect(sample, "H3K9me3") ~ "H3K9me3",
@@ -75,21 +71,19 @@ df_long <- df_fixed %>%
     ),
     region_group = region_group %>%
       str_remove("_centered\\.bed$") %>%
-      str_replace("_", " "),
+      str_replace_all("_", " "),
     distance_kb = -2.5 +
-      (bin - 1) *
-      5 / (max(bin) - 1)
+      (bin - 1) * 5 / (max(bin) - 1)
   ) %>%
   filter(
     !is.na(mark),
     !is.na(condition)
-  )
-
-df_long <- df_long %>%
+  ) %>%
   mutate(
     mark = factor(
       mark,
       levels = c(
+        "ATAC",
         "H3K27ac",
         "H3K27me3",
         "H3K9me3",
@@ -108,14 +102,12 @@ df_long <- df_long %>%
         "H3K9me3 down"
       )
     ),
-    sample_group = paste(
-      mark,
-      condition,
-      sep = "_"
-    )
+    sample_group = paste(mark, condition, sep = "_")
   )
 
 custom_colors <- c(
+  "ATAC_CON" = "#74C476",
+  "ATAC_IK1" = "#238B45",
   "H3K27ac_CON" = "grey65",
   "H3K27ac_IK1" = "grey20",
   "H3K27me3_CON" = "grey65",
@@ -136,72 +128,45 @@ p <- ggplot(
     color = sample_group
   )
 ) +
-  geom_line(
-    linewidth = 0.75
-  ) +
+  geom_line(linewidth = 0.75) +
   facet_grid(
     region_group ~ mark,
     scales = "free_y"
   ) +
-  scale_color_manual(
-    values = custom_colors
-  ) +
+  scale_color_manual(values = custom_colors) +
   scale_x_continuous(
-    breaks = c(
-      -2.5,
-      0,
-      2.5
-    ),
-    labels = c(
-      "-2.5",
-      "0",
-      "2.5"
-    )
+    breaks = c(-2.5, 0, 2.5),
+    labels = c("-2.5", "0", "2.5")
   ) +
   labs(
     x = "Distance to peak center (kb)",
     y = "Mean normalized signal"
   ) +
-  theme_bw(
-    base_size = 9
-  ) +
+  theme_bw(base_size = 9) +
   theme(
     panel.grid = element_blank(),
     strip.background = element_blank(),
-    strip.text.x = element_text(
-      size = 9
-    ),
-    strip.text.y = element_text(
-      size = 9
-    ),
-    axis.title = element_text(
-      size = 10
-    ),
-    axis.text = element_text(
-      size = 8
-    ),
+    strip.text.x = element_text(size = 9),
+    strip.text.y = element_text(size = 9),
+    axis.title = element_text(size = 10),
+    axis.text = element_text(size = 8),
     legend.position = "none",
-    panel.spacing = unit(
-      0.15,
-      "lines"
-    )
+    panel.spacing = unit(0.15, "lines")
   )
 
 ggsave(
   filename = out_file,
   plot = p,
-  width = 7.2,
+  width = 8.4,
   height = 8.2,
   units = "in",
   device = cairo_pdf
 )
 
-write_tsv(
-  df_long,
-  source_file
-)
+write_tsv(df_long, source_file)
 
+message("Figure written to: ", out_file)
 message(
-  "Figure written to: ",
-  out_file
+  "H3K9me3 values reflect the documented 100-fold display scaling ",
+  "applied during derived BigWig generation."
 )
