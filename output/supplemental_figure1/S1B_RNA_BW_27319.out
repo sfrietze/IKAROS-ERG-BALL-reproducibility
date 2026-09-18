@@ -1,0 +1,13 @@
+Host: t620
+Started: Mon 24 Aug 2026 10:38:33 PM EDT
+/usr/local/bin/samtools
+/slipstream_old/home/sethandy/miniconda3/envs/deepToolsEnv2/bin/bamCoverage
+Merging MXP5 CON
+Creating data/supplemental_figure1/rna_bigwig/MXP5_CON.RNA.reverse.rpkm.bw
+Due to filtering, 36.32075147877962% of the aforementioned alignments will be used 53170378.490690514
+Merging MXP5 IK1
+Creating data/supplemental_figure1/rna_bigwig/MXP5_IK1.RNA.reverse.rpkm.bw
+Due to filtering, 34.21387678294554% of the aforementioned alignments will be used 40126453.468890354
+Merging PDX2 CON
+Creating data/supplemental_figure1/rna_bigwig/PDX2_CON.RNA.reverse.rpkm.bw
+Due to filtering, 31.995574411273697% of the aforementioned alignments will be used 17302529.615262274

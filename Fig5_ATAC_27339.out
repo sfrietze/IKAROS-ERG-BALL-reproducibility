@@ -1,0 +1,29 @@
+/slipstream_old/home/sethandy/miniconda3/envs/deepToolsEnv2/bin/computeMatrix
+/slipstream_old/home/sethandy/miniconda3/envs/deepToolsEnv2/bin/computeMatrixOperations
+/slipstream_old/home/sethandy/miniconda3/envs/deepToolsEnv2/bin/plotHeatmap
+/slipstream_old/home/sethandy/miniconda3/envs/deepToolsEnv2/bin/plotProfile
+Computing ATAC signal matrix...
+Combining original and ATAC matrices...
+Reordering samples...
+Matrix information:
+Groups:
+	H3K27ac_up_centered.bed
+	H3K27ac_down_centered.bed
+	H3K27me3_up_centered.bed
+	H3K27me3_down_centered.bed
+	H3K9me3_up_centered.bed
+	H3K9me3_down_centered.bed
+Samples:
+	H3K27ac_CON
+	H3K27ac_IK1
+	ATAC_CON
+	ATAC_IK1
+	H3K27me3_CON
+	H3K27me3_IK1
+	H3K9me3_CON
+	H3K9me3_IK1
+	IKZF1_CON
+	IKZF1_IK1
+	ERG_CON
+	ERG_IK1
+Generating aggregate-profile source data...

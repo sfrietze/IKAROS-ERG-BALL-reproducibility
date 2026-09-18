@@ -11,7 +11,7 @@ srcdir <- file.path(outdir, "source_data")
 
 dat <- fread(infile)
 
-keep <- c("NT-1", "ERG-g3", "ERG-g4", "ERG-g5", "ERG-g6")
+keep <- c("NT-1", "ERG-g3", "ERG-g4", "ERG-g5", "ERG-g6", "ERG-g7")
 
 d <- dat[
   cell_line == "PDX2" &
@@ -84,20 +84,12 @@ stats <- rbindlist(
 
 stats[
   ,
-  p_adj_holm := p.adjust(
-    p_value,
-    method = "holm"
-  )
-]
-
-stats[
-  ,
   label := fifelse(
-    p_adj_holm < 0.001, "***",
+    p_value < 0.001, "***",
     fifelse(
-      p_adj_holm < 0.01, "**",
+      p_value < 0.01, "**",
       fifelse(
-        p_adj_holm < 0.05, "*", "ns"
+        p_value < 0.05, "*", "ns"
       )
     )
   )
@@ -126,7 +118,7 @@ stats[
 
 stats[
   ,
-  y := c(123, 133, 143, 153)
+  y := c(123, 133, 143, 153, 163)
 ]
 
 cols <- c(
@@ -134,7 +126,8 @@ cols <- c(
   "ERG-g3" = "#C7C6E2",
   "ERG-g4" = "#B1AED4",
   "ERG-g5" = "#9995C8",
-  "ERG-g6" = "#79A7A3"
+  "ERG-g6" = "#79A7A3",
+  "ERG-g7" = "#5F8F8B"
 )
 
 xlabels <- c(
@@ -142,7 +135,8 @@ xlabels <- c(
   "ERG-g3" = "ERG-g3\nintron 3",
   "ERG-g4" = "ERG-g4\nintron 3",
   "ERG-g5" = "ERG-g5\nintron 3",
-  "ERG-g6" = "ERG-g6\nintron 1"
+  "ERG-g6" = "ERG-g6\nintron 1",
+  "ERG-g7" = "ERG-g7\nintron 1"
 )
 
 p <- ggplot(
@@ -231,7 +225,7 @@ p <- ggplot(
     labels = xlabels
   ) +
   scale_y_continuous(
-    limits = c(0, 165),
+    limits = c(0, 177),
     breaks = c(0, 50, 100, 150),
     expand = expansion(
       mult = c(0, 0.02)

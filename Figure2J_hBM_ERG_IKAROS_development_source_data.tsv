@@ -1,0 +1,33 @@
+donor	stage	protein	MFI	stage_number
+Donor 1	pre-B I	ERG	3290	1
+Donor 1	pre-B I	IKAROS	2660	1
+Donor 1	pre-B II large	ERG	547	2
+Donor 1	pre-B II large	IKAROS	1935	2
+Donor 1	pre-B II small	ERG	468	3
+Donor 1	pre-B II small	IKAROS	1636	3
+Donor 1	Immature B	ERG	873	4
+Donor 1	Immature B	IKAROS	3195	4
+Donor 2	pre-B I	ERG	2472	1
+Donor 2	pre-B I	IKAROS	3568	1
+Donor 2	pre-B II large	ERG	376	2
+Donor 2	pre-B II large	IKAROS	2804	2
+Donor 2	pre-B II small	ERG	300	3
+Donor 2	pre-B II small	IKAROS	2103	3
+Donor 2	Immature B	ERG	648	4
+Donor 2	Immature B	IKAROS	4986	4
+Donor 3	pre-B I	ERG	1620	1
+Donor 3	pre-B I	IKAROS	1884	1
+Donor 3	pre-B II large	ERG	376	2
+Donor 3	pre-B II large	IKAROS	1758	2
+Donor 3	pre-B II small	ERG	263	3
+Donor 3	pre-B II small	IKAROS	1032	3
+Donor 3	Immature B	ERG	575	4
+Donor 3	Immature B	IKAROS	3058	4
+Donor 4	pre-B I	ERG	3041	1
+Donor 4	pre-B I	IKAROS	2969	1
+Donor 4	pre-B II large	ERG	425	2
+Donor 4	pre-B II large	IKAROS	3010	2
+Donor 4	pre-B II small	ERG	273	3
+Donor 4	pre-B II small	IKAROS	1881	3
+Donor 4	Immature B	ERG	726	4
+Donor 4	Immature B	IKAROS	5191	4

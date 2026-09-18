@@ -1,0 +1,3 @@
+protein	test	n_donors	statistic	df	p_value
+ERG	Friedman test	4	12	3	0.007383160505359771
+IKAROS	Friedman test	4	11.1	3	0.011197246715144023

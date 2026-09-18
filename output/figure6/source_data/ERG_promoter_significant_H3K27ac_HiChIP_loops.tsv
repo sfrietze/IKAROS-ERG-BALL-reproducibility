@@ -1,0 +1,1 @@
+chr1	start1	end1	chr2	start2	end2	CTRL_rep1_RawCC	CTRL_rep1_QVal	CTRL_rep2_RawCC	CTRL_rep2_QVal	IK1_rep1_RawCC	IK1_rep1_QVal	IK1_rep2_RawCC	IK1_rep2_QVal	logFC	logCPM	PValue	FDR	CTRL_SigRepl	IK1_SigRepl	loop_id	direction	span_bp	x1	x2

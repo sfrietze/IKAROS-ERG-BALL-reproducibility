@@ -1,0 +1,44 @@
+Values used
+    sample CD34_pos CD34_neg
+1 Sample_1      570      100
+2 Sample_2      897      138
+3 Sample_3      542      100
+4 Sample_4      875       72
+5 Sample_5      338      100
+6 Sample_6      487      107
+7 Sample_7      343       95
+8 Sample_8      583      100
+
+Paired differences: CD34+ minus CD34-
+[1] 470 759 442 803 238 380 248 483
+
+Shapiro-Wilk test of paired differences
+
+	Shapiro-Wilk normality test
+
+data:  differences
+W = 0.89404, p-value = 0.255
+
+
+Two-sided paired t-test
+
+	Paired t-test
+
+data:  dat$CD34_pos and dat$CD34_neg
+t = 6.4639, df = 7, p-value = 0.0003457
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ 303.0587 652.6913
+sample estimates:
+mean difference 
+        477.875 
+
+
+Two-sided paired Wilcoxon signed-rank test
+
+	Wilcoxon signed rank test with continuity correction
+
+data:  dat$CD34_pos and dat$CD34_neg
+V = 36, p-value = 0.01427
+alternative hypothesis: true location shift is not equal to 0
+

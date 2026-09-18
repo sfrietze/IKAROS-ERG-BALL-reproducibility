@@ -22,19 +22,19 @@ copy_table <- function(infile, outfile) {
 # S Table 11A: ERG CRISPRi differential expression
 copy_table(
   "output/figure7/source_data/Figure7_ERG_CRISPRi_DESeq2_primary.tsv.gz",
-  "Table_S11A_ERG_CRISPRi_DEGs.tsv.gz"
+  "Table_S11_ERG_CRISPRi_DEGs.tsv.gz"
 )
 
 # S Table 11B: ERG CRISPRi GSEA
 copy_table(
   "output/figure7/source_data/Figure7_ERG_CRISPRi_GSEA_primary.tsv.gz",
-  "Table_S11B_ERG_CRISPRi_pathways.tsv.gz"
+  "Table_S12_ERG_CRISPRi_pathways.tsv.gz"
 )
 
 # S Table 11C: ERG-ERT2 differential expression
 copy_table(
   "output/figure7/source_data/Figure7_ERG_rescue_DESeq2_all_contrasts.tsv.gz",
-  "Table_S11C_ERG_ERT2_DEGs.tsv.gz"
+  "Table_S14_ERG_ERT2_DEGs.tsv.gz"
 )
 
 # S Table 11D: IK1 / ERG CRISPRi / ERG-ERT2 gene classification
@@ -77,7 +77,7 @@ fwrite(
   d[, ..keep],
   file.path(
     outdir,
-    "Table_S11D_IK1_ERG_gene_classification.tsv.gz"
+    "Table_S13_IK1_ERG_gene_classification.tsv.gz"
   ),
   sep = "\t",
   compress = "gzip"
@@ -87,7 +87,7 @@ cat(
   "Wrote:",
   file.path(
     outdir,
-    "Table_S11D_IK1_ERG_gene_classification.tsv.gz"
+    "Table_S13_IK1_ERG_gene_classification.tsv.gz"
   ),
   "\n"
 )
@@ -95,7 +95,7 @@ cat(
 # S Table 11E: IK1 / ERG-ERT2 pathway reversal
 copy_table(
   "output/figure7/source_data/Figure7_ERG_rescue_GSEA_pathway_reversal.tsv.gz",
-  "Table_S11E_IK1_ERG_ERT2_pathways.tsv.gz"
+  "Table_S15_IK1_ERG_ERT2_pathways.tsv.gz"
 )
 
 cat("\nS Table 11 exports completed successfully.\n")

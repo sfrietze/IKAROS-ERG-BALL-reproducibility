@@ -147,6 +147,27 @@ lymph_dat[
   )
 ]
 
+
+dat[
+  ,
+  model_highlight := ifelse(
+    subtype_disease ==
+      "Acute Lymphoblastic Leukemia (ALL), B-cell",
+    "B-ALL",
+    "Other"
+  )
+]
+
+lymph_dat[
+  ,
+  group_highlight := ifelse(
+    as.character(lymphoid_group) ==
+      "B-cell acute lymphoblastic leukemia",
+    "B-ALL",
+    "Other"
+  )
+]
+
 p1 <- ggplot(
   dat,
   aes(
@@ -157,25 +178,47 @@ p1 <- ggplot(
   geom_vline(
     xintercept = -0.5,
     linetype = 2,
-    linewidth = 0.7
-  ) +
-  geom_jitter(
-    height = 0.12,
-    width = 0,
-    size = 1.1,
-    alpha = 0.55
+    linewidth = 0.4,
+    color = "grey35"
   ) +
   geom_boxplot(
-    width = 0.55,
+    width = 0.48,
     outlier.shape = NA,
-    fill = NA,
-    linewidth = 0.65
+    fill = "white",
+    color = "grey30",
+    linewidth = 0.30
+  ) +
+  geom_jitter(
+    aes(color = model_highlight),
+    height = 0.11,
+    width = 0,
+    size = 0.85,
+    alpha = 0.65
+  ) +
+  scale_color_manual(
+    values = c(
+      "Other" = "grey60",
+      "B-ALL" = "#B2182B"
+    ),
+    breaks = "B-ALL",
+    labels = "B-ALL models",
+    name = NULL
+  ) +
+  scale_y_discrete(
+    labels = function(x) gsub("_", " ", x)
   ) +
   labs(
     x = "ERG dependency score (Chronos)",
     y = "Cancer lineage"
   ) +
-  theme_classic(base_size = 11)
+  theme_classic(base_size = 12) +
+  theme(
+    axis.line = element_line(linewidth = 0.4),
+    axis.ticks = element_line(linewidth = 0.35),
+    axis.text.y = element_text(size = 9),
+    legend.position = "top",
+    legend.justification = "left"
+  )
 
 p2 <- ggplot(
   lymph_dat,
@@ -187,25 +230,47 @@ p2 <- ggplot(
   geom_vline(
     xintercept = -0.5,
     linetype = 2,
-    linewidth = 0.7
-  ) +
-  geom_jitter(
-    height = 0.12,
-    width = 0,
-    size = 1.2,
-    alpha = 0.6
+    linewidth = 0.4,
+    color = "grey35"
   ) +
   geom_boxplot(
-    width = 0.55,
+    aes(fill = group_highlight),
+    width = 0.48,
     outlier.shape = NA,
-    fill = NA,
-    linewidth = 0.65
+    color = "grey25",
+    linewidth = 0.35
+  ) +
+  geom_jitter(
+    aes(color = group_highlight),
+    height = 0.11,
+    width = 0,
+    size = 1.15,
+    alpha = 0.75
+  ) +
+  scale_fill_manual(
+    values = c(
+      "Other" = "white",
+      "B-ALL" = "#F4A582"
+    ),
+    guide = "none"
+  ) +
+  scale_color_manual(
+    values = c(
+      "Other" = "grey45",
+      "B-ALL" = "#B2182B"
+    ),
+    guide = "none"
   ) +
   labs(
     x = "ERG dependency score (Chronos)",
     y = NULL
   ) +
-  theme_classic(base_size = 11)
+  theme_classic(base_size = 12) +
+  theme(
+    axis.line = element_line(linewidth = 0.4),
+    axis.ticks = element_line(linewidth = 0.35),
+    axis.text.y = element_text(size = 9.5)
+  )
 
 p <- p1 / p2 +
   plot_layout(
@@ -237,6 +302,28 @@ fwrite(
     "FigureS9I_DepMap_ERG_dependency_lymphoid_summary.tsv"
   ),
   sep = "\t"
+)
+
+ggsave(
+  file.path(
+    outdir,
+    "FigureS9I_DepMap_ERG_dependency_lineages_slide.pdf"
+  ),
+  p1,
+  width = 7,
+  height = 7.5,
+  device = cairo_pdf
+)
+
+ggsave(
+  file.path(
+    outdir,
+    "FigureS9I_DepMap_ERG_dependency_lineages_slide.png"
+  ),
+  p1,
+  width = 7,
+  height = 7.5,
+  dpi = 300
 )
 
 ggsave(

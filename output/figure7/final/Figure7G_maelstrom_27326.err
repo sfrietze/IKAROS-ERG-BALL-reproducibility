@@ -1,0 +1,26 @@
+2026-08-25 13:47:22,834 - INFO - Starting maelstrom
+2026-08-25 13:47:24,055 - INFO - motif scanning (counts)
+2026-08-25 13:47:24,055 - INFO - reading table
+2026-08-25 13:47:33,315 - INFO - using 14000 sequences
+2026-08-25 13:50:38,610 - INFO - setting threshold
+2026-08-25 13:58:45,136 - INFO - creating count table
+2026-08-25 13:59:05,181 - INFO - done
+2026-08-25 13:59:05,182 - INFO - creating dataframe
+2026-08-25 13:59:05,501 - INFO - motif scanning (scores)
+2026-08-25 13:59:05,502 - INFO - reading table
+2026-08-25 13:59:22,059 - INFO - creating score table (z-score, GC%)
+2026-08-25 14:09:58,547 - INFO - done
+2026-08-25 14:09:58,548 - INFO - creating dataframe
+2026-08-25 14:10:01,989 - INFO - Selecting non-redundant motifs
+2026-08-25 14:10:13,039 - INFO - Selected 536 motifs
+2026-08-25 14:10:13,039 - INFO - Motifs: output/figure7/final/maelstrom_ERG_Opposite_vs_Concordant/nonredundant.motifs.pfm
+2026-08-25 14:10:13,040 - INFO - Factor mappings: output/figure7/final/maelstrom_ERG_Opposite_vs_Concordant/nonredundant.motifs.motif2factors.txt
+2026-08-25 14:10:13,120 - INFO - Fitting MWU
+2026-08-25 14:10:16,953 - INFO - Done
+2026-08-25 14:10:17,017 - INFO - Fitting Hypergeom
+2026-08-25 14:10:17,386 - INFO - Done
+2026-08-25 14:10:17,477 - INFO - Fitting RF
+2026-08-25 14:10:18,212 - INFO - Done
+2026-08-25 14:10:18,237 - INFO - Rank aggregation
+2026-08-25 14:10:19,641 - INFO - html report
+2026-08-25 14:10:37,778 - INFO - output/figure7/final/maelstrom_ERG_Opposite_vs_Concordant/gimme.maelstrom.report.html

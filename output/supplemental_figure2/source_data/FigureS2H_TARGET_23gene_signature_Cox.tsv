@@ -1,0 +1,2 @@
+signature	n_genes	n_patients	n_events	hazard_ratio_per_1SD	CI95_low	CI95_high	P_value
+23-gene IK1-ERG concordant-down	23	530	138	1.84110571593025	1.55237065020079	2.18354441111897	2.3329405903332e-12

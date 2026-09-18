@@ -42,6 +42,19 @@ x[
 
 x[
   ,
+  direction_order := fifelse(
+    IK1_NES < 0 & rescue_high_NES > 0,
+    1L,
+    fifelse(
+      IK1_NES > 0 & rescue_high_NES < 0,
+      2L,
+      3L
+    )
+  )
+]
+
+x[
+  ,
   rescue_group_order := fifelse(
     rescue_group == "Both-dose rescue",
     1L,
@@ -51,6 +64,7 @@ x[
 
 setorder(
   x,
+  direction_order,
   rescue_group_order,
   -reversal_strength
 )

@@ -1,0 +1,27 @@
+
+===== REGIONS =====
+Opposite: 25 
+Concordant: 109 
+
+===== ERG PEAK-CENTERED MOTIF CONTEXT =====
+   family opposite_with_family opposite_total concordant_with_family
+   <char>                <int>          <int>                  <int>
+1:   NFkB                    2             25                      1
+2:   STAT                    1             25                      2
+3:  IKZF1                    1             25                      8
+4:   RUNX                    1             25                      6
+5:    IRF                    0             25                      0
+6:    AP1                    1             25                      5
+7: KLF/SP                    3             25                     14
+   concordant_total log2_odds_ratio     pvalue      padj
+              <int>           <num>      <num>     <num>
+1:              109       3.1952199 0.08926659 0.6248661
+2:              109       1.1458151 0.46456882 1.0000000
+3:              109      -0.9209563 1.00000000 1.0000000
+4:              109      -0.4801417 1.00000000 1.0000000
+5:              109            -Inf 1.00000000 1.0000000
+6:              109      -0.2049720 1.00000000 1.0000000
+7:              109      -0.1111474 1.00000000 1.0000000
+
+FDR < 0.05: 0 
+Wrote: output/figure7/final/source_data/Figure7G_Opposite_vs_Concordant_ERG_peak_summit_motif_context.tsv 

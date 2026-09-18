@@ -1,0 +1,5 @@
+cell_line	comparison	treatment	n	p_value	p_label
+ICN1	Len 10 µM vs DMSO	Len 10 µM	4	0.1842198485868987	P = 0.184
+ICN1	Pom 10 µM vs DMSO	Pom 10 µM	4	0.0982984672149348	P = 0.098
+M2	Len 10 µM vs DMSO	Len 10 µM	2	0.007543922097146324	P = 0.008
+M2	Pom 10 µM vs DMSO	Pom 10 µM	2	0.03633874812744775	P = 0.036

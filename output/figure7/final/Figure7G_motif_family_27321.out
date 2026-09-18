@@ -1,0 +1,32 @@
+
+===== REGIONS =====
+Opposite: 25 
+Concordant: 109 
+
+===== MOTIFS PER FAMILY =====
+
+   ETS   IKZF    IRF   STAT   RUNX   CEBP   NFkB    AP1 KLF/SP 
+     5      0      9      6      3      0      4     15     21 
+
+===== MOTIF FAMILY ENRICHMENT =====
+   family n_JASPAR_motifs opposite_with_family opposite_total
+   <char>           <int>                <int>          <int>
+1:   NFkB               4                    2             25
+2:   STAT               6                    1             25
+3:    ETS               5                    0             25
+4:    IRF               9                    0             25
+5:   RUNX               3                    1             25
+6:    AP1              15                    1             25
+7: KLF/SP              21                    3             25
+   concordant_with_family concordant_total log2_odds_ratio     pvalue      padj
+                    <int>            <int>           <num>      <num>     <num>
+1:                      1              109       3.1952199 0.08926659 0.6248661
+2:                      3              109       0.5533477 0.56675034 1.0000000
+3:                      3              109            -Inf 1.00000000 1.0000000
+4:                      0              109            -Inf 1.00000000 1.0000000
+5:                      6              109      -0.4801417 1.00000000 1.0000000
+6:                      4              109       0.1283168 1.00000000 1.0000000
+7:                     14              109      -0.1111474 1.00000000 1.0000000
+
+FDR < 0.05: 0 
+Wrote: output/figure7/final/source_data/Figure7G_Opposite_vs_Concordant_ERG_motif_family_enrichment.tsv 

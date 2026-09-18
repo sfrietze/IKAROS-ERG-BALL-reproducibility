@@ -520,6 +520,19 @@ profile_summary[
   )
 ]
 
+profile_summary[
+  ,
+  arm := fifelse(
+    condition %chin% c(
+      "Ctrl",
+      "OHT-L",
+      "OHT-H"
+    ),
+    "no_DOX",
+    "DOX"
+  )
+]
+
 cat("\n===== CLUSTER PROFILE SUMMARY =====\n")
 print(profile_summary)
 
@@ -540,7 +553,7 @@ p_profile <- ggplot(
   aes(
     x = condition,
     y = mean_row_z,
-    group = 1
+    group = arm
   )
 ) +
 
@@ -558,6 +571,11 @@ p_profile <- ggplot(
     colour = "grey75"
   ) +
 
+
+  geom_line(
+    linewidth = 0.65,
+    colour = "black"
+  ) +
 
   geom_point(
     aes(

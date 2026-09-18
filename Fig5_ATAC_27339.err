@@ -1,0 +1,3 @@
+usage: plotProfile -m matrix.gz
+help: plotProfile -h / plotProfile --help
+plotProfile: error: argument --outFileName/-out/-o: /dev/null file can't be opened for writing

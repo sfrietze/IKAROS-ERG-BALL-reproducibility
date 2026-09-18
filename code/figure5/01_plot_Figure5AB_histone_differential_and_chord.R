@@ -99,14 +99,17 @@ panelA_dt[
 pA <- ggplot(
   panelA_dt,
   aes(
-    x = mark,
-    y = N,
+    x = N,
+    y = mark,
     fill = direction
   )
 ) +
   geom_col(
     position = "stack",
-    width = 0.75
+    width = 0.72
+  ) +
+  scale_y_discrete(
+    limits = rev(mark_levels)
   ) +
   scale_fill_manual(
     values = c(
@@ -119,19 +122,18 @@ pA <- ggplot(
     )
   ) +
   labs(
-    x = NULL,
-    y = "# Differential Regions",
+    x = "# Differential Regions",
+    y = NULL,
     fill = NULL
   ) +
   theme_classic(
     base_size = 12
   ) +
   theme(
-    axis.text.x = element_text(
-      angle = 45,
+    legend.position = "bottom",
+    axis.text.y = element_text(
       hjust = 1
-    ),
-    legend.position = "bottom"
+    )
   )
 
 ggsave(
@@ -302,9 +304,9 @@ sector_colors <- c(
   "H3K4me3 up" = "#f46d43",
   "H3K4me3 down" = "#fdae61",
 
-  "ERG only" = "#fc8d59",
-  "IKAROS only" = "#91bfdb",
-  "ERG+IKAROS" = "#ffffbf",
+  "ERG only" = "#d73027",
+  "IKAROS only" = "#4575b4",
+  "ERG+IKAROS" = "#7b3294",
   "Unbound" = "lightgrey"
 )
 
@@ -325,7 +327,7 @@ for (i in rownames(chord_mat)) {
 
     } else {
 
-      link_colors[i, j] <- sector_colors[i]
+      link_colors[i, j] <- sector_colors[j]
     }
   }
 }

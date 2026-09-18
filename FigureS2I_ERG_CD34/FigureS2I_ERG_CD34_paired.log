@@ -1,0 +1,41 @@
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+
+	Shapiro-Wilk normality test
+
+data:  differences
+W = 0.89404, p-value = 0.255
+
+
+	Paired t-test
+
+data:  dat$CD34_pos and dat$CD34_neg
+t = 6.4639, df = 7, p-value = 0.0003457
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ 303.0587 652.6913
+sample estimates:
+mean difference 
+        477.875 
+
+
+	Wilcoxon signed rank test with continuity correction
+
+data:  dat$CD34_pos and dat$CD34_neg
+V = 36, p-value = 0.01427
+alternative hypothesis: true location shift is not equal to 0
+
+
+Created:
+FigureS2I_ERG_CD34/FigureS2I_ERG_CD34_paired.pdf 
+FigureS2I_ERG_CD34/FigureS2I_ERG_CD34_paired.png 
+FigureS2I_ERG_CD34/FigureS2I_ERG_CD34_statistics.txt 

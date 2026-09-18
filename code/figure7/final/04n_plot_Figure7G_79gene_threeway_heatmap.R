@@ -6,12 +6,17 @@ suppressPackageStartupMessages({
 })
 
 infile <- "output/figure7/final/source_data/Figure7_IK1_ERG_gene_classification.tsv.gz"
+annfile <- "output/figure7/final/source_data/Figure7G_79gene_regulatory_annotations.tsv"
 outdir <- "output/figure7/final"
 srcdir <- "output/figure7/final/source_data"
 
-stopifnot(file.exists(infile))
+stopifnot(
+  file.exists(infile),
+  file.exists(annfile)
+)
 
 x <- fread(infile)
+ann <- fread(annfile)
 
 keep_classes <- c(
   "IK1 down / ERG loss down / ERG rescue up",
@@ -75,7 +80,7 @@ plot_dt[
     labels = c(
       "IK1",
       "ERG CRISPRi",
-      "ERG rescue high"
+      "ERG-ERT2 OHT high"
     )
   )
 ]
@@ -97,15 +102,88 @@ plot_dt[
   )
 ]
 
+## Regulatory annotations
+ann_long <- melt(
+  ann,
+  id.vars = "gene_name",
+  measure.vars = c(
+    "ERG_peak",
+    "IKAROS_peak",
+    "DAR",
+    "differential_HiChIP_loop"
+  ),
+  variable.name = "annotation",
+  value.name = "present"
+)
+
+ann_long[
+  ,
+  annotation := factor(
+    annotation,
+    levels = c(
+      "ERG_peak",
+      "IKAROS_peak",
+      "DAR",
+      "differential_HiChIP_loop"
+    ),
+    labels = c(
+      "ERG",
+      "IKAROS",
+      "DAR",
+      "HiChIP loop"
+    )
+  )
+]
+
+ann_long[
+  ,
+  gene_name := factor(
+    gene_name,
+    levels = rev(gene_order)
+  )
+]
+
+ann_long <- merge(
+  ann_long,
+  unique(d[, .(gene_name, class_label)]),
+  by = "gene_name",
+  all.x = TRUE
+)
+
 p <- ggplot(
   plot_dt,
   aes(
-    x = comparison,
+    x = as.numeric(comparison),
     y = gene_name,
     fill = log2FC
   )
 ) +
-  geom_tile() +
+  geom_tile(
+    width = 0.95
+  ) +
+
+  ## Narrow regulatory annotation tracks:
+  ## light gray = absent; black = present
+  geom_tile(
+    data = ann_long,
+    aes(
+      x = 4 + (as.numeric(annotation) - 1) * 0.30,
+      y = gene_name
+    ),
+    inherit.aes = FALSE,
+    width = 0.22,
+    fill = "grey92"
+  ) +
+  geom_tile(
+    data = ann_long[present == TRUE],
+    aes(
+      x = 4 + (as.numeric(annotation) - 1) * 0.30,
+      y = gene_name
+    ),
+    inherit.aes = FALSE,
+    width = 0.22,
+    fill = "black"
+  ) +
   facet_grid(
     class_label ~ .,
     scales = "free_y",
@@ -120,6 +198,23 @@ p <- ggplot(
     limits = c(-5, 5),
     oob = scales::squish,
     name = "log2FC"
+  ) +
+  scale_x_continuous(
+    breaks = c(
+      1, 2, 3,
+      4.00, 4.30, 4.60, 4.90
+    ),
+    labels = c(
+      "IK1",
+      "ERG CRISPRi",
+      "ERG-ERT2 OHT high",
+      "ERG",
+      "IKAROS",
+      "DAR",
+      "HiChIP"
+    ),
+    limits = c(0.5, 5.05),
+    expand = expansion(mult = c(0, 0))
   ) +
   labs(
     x = NULL,
@@ -154,7 +249,7 @@ ggsave(
     "Figure7G_79gene_IK1_ERG_threeway_heatmap.pdf"
   ),
   p,
-  width = 4.1,
+  width = 4.4,
   height = 8.8,
   device = cairo_pdf
 )
@@ -165,7 +260,7 @@ ggsave(
     "Figure7G_79gene_IK1_ERG_threeway_heatmap.png"
   ),
   p,
-  width = 4.1,
+  width = 4.4,
   height = 8.8,
   dpi = 400,
   bg = "white"
