@@ -1,0 +1,3 @@
+protein	test	n_biological_replicates	p_value	p_label
+ERG	Paired two-sided t-test	4	0.006236971946326161	P = 0.006
+IKAROS	Paired two-sided t-test	4	0.621889426559355	P = 0.622

@@ -1,2 +1,0 @@
-gene_id	gene_symbol	comparison	expression_unit	test	alternative	exact	n_IKZF1_del	n_WT	one_sided_p	two_sided_p
-ENSG00000157554	ERG	IKZF1 one-copy loss greater than WT	CPM	One-sided Wilcoxon rank-sum test	IKZF1-del > WT	FALSE	33	11	0.04140170354612	0.0828034070922401

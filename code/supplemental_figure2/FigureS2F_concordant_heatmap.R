@@ -63,8 +63,8 @@ healthy_stage <- factor(
 ik_group <- factor(
   c(
     "MXP5_CON", "MXP5_CON",
-    "MXP5_IK1", "MXP5_IK1",
     "PDX2_CON", "PDX2_CON",
+    "MXP5_IK1", "MXP5_IK1",
     "PDX2_IK1", "PDX2_IK1"
   ),
   levels = c(
