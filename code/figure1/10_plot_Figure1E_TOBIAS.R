@@ -9,9 +9,10 @@ suppressPackageStartupMessages({
 
 input_file <- "output/supplemental_tables/TableS5_TOBIAS_footprinting_results.tsv.gz"
 output_dir <- "output/figure1"
+figure_dir <- file.path(output_dir, "figures")
 source_dir <- file.path(output_dir, "source_data")
 
-dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
+dir.create(figure_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(source_dir, recursive = TRUE, showWarnings = FALSE)
 
 tfs <- c(
@@ -69,14 +70,14 @@ p <- ggplot(plot_dt, aes(x = score, y = TF, fill = direction)) +
   )
 
 ggsave(
-  file.path(output_dir, "Figure1E_TOBIAS.pdf"),
+  file.path(figure_dir, "Figure1E_TOBIAS.pdf"),
   p,
   width = 6,
   height = 4
 )
 
 ggsave(
-  file.path(output_dir, "Figure1E_TOBIAS.png"),
+  file.path(figure_dir, "Figure1E_TOBIAS.png"),
   p,
   width = 6,
   height = 4,

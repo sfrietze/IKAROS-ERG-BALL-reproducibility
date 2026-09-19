@@ -8,6 +8,8 @@ suppressPackageStartupMessages({
 })
 
 outdir <- "output/figure1"
+figure_dir <- file.path(outdir, "figures")
+dir.create(figure_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
 
 rna_vst_file <- "data/rna/vst_expression.tsv.gz"
@@ -280,7 +282,7 @@ make_pca_plot <- function(pca_result, title) {
 
 save_square_plot <- function(plot, filename) {
   ggsave(
-    file.path(outdir, filename),
+    file.path(figure_dir, filename),
     plot,
     width = 4.25,
     height = 4.25,
@@ -707,7 +709,7 @@ combined <- (
 
 ggsave(
   file.path(
-    outdir,
+    figure_dir,
     "Figure1B_RNA_ATAC_2x2.pdf"
   ),
   combined,
@@ -719,7 +721,7 @@ ggsave(
 
 ggsave(
   file.path(
-    outdir,
+    figure_dir,
     "Figure1B_RNA_ATAC_2x2.png"
   ),
   combined,

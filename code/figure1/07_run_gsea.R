@@ -10,10 +10,12 @@ suppressPackageStartupMessages({
 rna_file <- "data/rna/deseq2_results.tsv.gz"
 geneset_file <- "data/gsea/sel_gene_sets.rds"
 
-figure_dir <- "output/figure1"
-source_dir <- file.path(figure_dir, "source_data")
+output_dir <- "output/figure1"
+figure_dir <- file.path(output_dir, "figures")
+source_dir <- file.path(output_dir, "source_data")
 table_dir <- "output/supplemental_tables"
 
+dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(figure_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(source_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(table_dir, recursive = TRUE, showWarnings = FALSE)
@@ -93,7 +95,7 @@ gsea_export[, leadingEdge := vapply(
 
 fwrite(
   gsea_export,
-  file.path(figure_dir, "GSEA_results_all.tsv"),
+  file.path(output_dir, "GSEA_results_all.tsv"),
   sep = "\t"
 )
 

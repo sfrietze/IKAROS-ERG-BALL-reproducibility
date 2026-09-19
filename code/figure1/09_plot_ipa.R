@@ -8,7 +8,7 @@ suppressPackageStartupMessages({
 
 input_file <- "data/ipa/ipa_upstream_regulators_tf.csv"
 selected_file <- "data/ipa/figure1d_selected_regulators.csv"
-output_dir <- "output/figure1"
+output_dir <- "output/figure1/figures"
 
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 

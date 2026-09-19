@@ -1,0 +1,52 @@
+name	target_degree	label	network	degree_cutoff
+TBX21	555	TBX21	Shared	81
+SPI1	513	SPI1	Shared	81
+PAX5	506	PAX5	Shared	81
+ERG	497	ERG	Shared	81
+SPIB	491	SPIB	Shared	81
+ZIC2	448	ZIC2	Shared	81
+EGR2	404	EGR2	Shared	81
+EGR3	367	EGR3	Shared	81
+NFE2	364	NFE2	Shared	81
+POU2F2	343	POU2F2	Shared	81
+RUNX3	340	RUNX3	Shared	81
+SOX11	331		Shared	81
+IRF8	319	IRF8	Shared	81
+IRF4	305	IRF4	Shared	81
+TFAP2A	302		Shared	81
+WT1	299		Shared	81
+IKZF1	294	IKZF1	Shared	81
+POU3F3	278		Shared	81
+HEY2	277		Shared	81
+FLI1	274	FLI1	Shared	81
+SHOX2	269		Shared	81
+MYB	251	MYB	Shared	81
+E2F2	245		Shared	81
+FOXO6	242		Shared	81
+NR3C2	221		Shared	81
+HMX3	212		Shared	81
+TBX1	209		Shared	81
+CEBPA	205	CEBPA	Shared	81
+EBF1	203	EBF1	Shared	81
+DLX1	202		Shared	81
+GFI1	196		Shared	81
+MAFA	191		Shared	81
+HOXC4	187		Shared	81
+SOX7	177		Shared	81
+SP2	175		Shared	81
+HMX2	170		Shared	81
+LYL1	154		Shared	81
+RUNX2	143	RUNX2	Shared	81
+MAF	137		Shared	81
+SP4	137		Shared	81
+ETV4	130		Shared	81
+FOXO4	121		Shared	81
+AR	117		Shared	81
+FOXO1	108	FOXO1	Shared	81
+TP73	99		Shared	81
+IRF5	96		Shared	81
+HIC1	94		Shared	81
+PRDM1	93		Shared	81
+LMO2	85		Shared	81
+LEF1	83	LEF1	Shared	81
+MYBL1	82		Shared	81

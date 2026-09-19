@@ -10,7 +10,7 @@ suppressPackageStartupMessages({
 })
 
 degree_file <- "output/figure1/source_data/Figure1H_mean_target_degree.tsv"
-edge_file <- "output/supplemental_figure1/source_data/FigureS1F_classified_TF_target_edges.tsv.gz"
+edge_file <- "output/supplemental_figure1/source_data/FigureS1H_classified_TF_target_edges.tsv.gz"
 
 figure_dir <- "output/figure1/figures"
 source_dir <- "output/figure1/source_data"

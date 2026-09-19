@@ -1,0 +1,3 @@
+parameter	value
+specific_edge_score_cutoff	0.000188
+shared_edge_score_filter	none
