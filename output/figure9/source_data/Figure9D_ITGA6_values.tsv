@@ -1,0 +1,13 @@
+experiment	experiment_day	sample	construct	relative_MFI	OHT	pair_id
+Exp4	Exp 4, d5	#2	Control	101.73410404624276	No 4-OHT	Exp 4, d5_#2_No 4-OHT
+Exp4	Exp 4, d5	#2	ERG	222.27074235807865	No 4-OHT	Exp 4, d5_#2_No 4-OHT
+Exp3	Exp 3, d14	#2	Control	105.90717299578058	No 4-OHT	Exp 3, d14_#2_No 4-OHT
+Exp3	Exp 3, d14	#2	ERG	274.364406779661	No 4-OHT	Exp 3, d14_#2_No 4-OHT
+Exp2	Exp 2, d17	#2	Control	98.96907216494846	No 4-OHT	Exp 2, d17_#2_No 4-OHT
+Exp2	Exp 2, d17	#2	ERG	204.8411497730711	No 4-OHT	Exp 2, d17_#2_No 4-OHT
+Exp4	Exp 4, d5	#2	Control	99.42196531791907	Low 4-OHT	Exp 4, d5_#2_Low 4-OHT
+Exp4	Exp 4, d5	#2	ERG	283.6244541484716	Low 4-OHT	Exp 4, d5_#2_Low 4-OHT
+Exp3	Exp 3, d14	#2	Control	97.46835443037976	Low 4-OHT	Exp 3, d14_#2_Low 4-OHT
+Exp3	Exp 3, d14	#2	ERG	251.05932203389833	Low 4-OHT	Exp 3, d14_#2_Low 4-OHT
+Exp2	Exp 2, d17	#2	Control	78.8659793814433	Low 4-OHT	Exp 2, d17_#2_Low 4-OHT
+Exp2	Exp 2, d17	#2	ERG	134.19062027231467	Low 4-OHT	Exp 2, d17_#2_Low 4-OHT
