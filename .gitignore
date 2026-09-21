@@ -74,3 +74,49 @@ data/figure4_chromatin/rna_bigwig/
 data/figure7/hichip/
 data/figure7/tracks/
 data/supplemental_figure4/bigwig/
+
+# Reproducible figure intermediates
+output/figure4_chromatin/archive/
+output/figure4_chromatin/derived/
+output/figure4_chromatin/figure4b_peak_groups/
+output/figure4_chromatin/motif_accessibility/
+output/figure4_chromatin/motifs/*.log
+output/figure4_chromatin/motifs/*.rds
+output/figure4_chromatin/peak_groups/
+output/figure4_chromatin/signal/
+output/figure4_chromatin/figures/*_sorted_regions.bed
+output/figure4_chromatin/source_data/*.tsv.gz
+
+output/figure6/matrix/
+output/figure6/source_data/*_sorted_regions.bed
+
+output/figure7/*.pdf
+output/figure7/*.png
+output/figure7/final/profiles/
+output/figure7/final/signal/*.gz
+output/figure7/final/signal/*.bed
+
+output/figure8/derived/
+output/figure8/final/*.err
+output/figure8/final/*.out
+output/figure8/final/*.tsv.gz
+output/figure8/final/maelstrom_*/
+output/figure8/final/source_data/*.rds
+output/figure8/final/source_data/*.tsv.gz
+output/figure8/source_data/*.tsv.gz
+
+output/supplemental_figure5/*.rds
+
+# Local output archives from figure renumbering
+output/archive/
+output/supplemental_figure8_from_oldS7/
+output/supplemental_figure9_from_oldS6/
+output/supplemental_figure9_from_oldS8/
+
+# External reference databases
+data/figure4_chromatin/annotation/gencode.v36.annotation.gtf
+data/figure5/STRINGdb/
+
+# Local visual/reference material
+data/figure8/ERG_CRISPRi_validation/reference/
+data/supplemental_figure6/csaw_validation/original_panels/
