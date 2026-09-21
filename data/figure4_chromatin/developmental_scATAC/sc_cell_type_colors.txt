@@ -1,0 +1,7 @@
+Stage,Color,Hex,Notes,cell_type
+HSC,Pale green,#C7E9C0,stem cells,HSC
+CLP,Light teal,#74C9E3,common lymphoid,CLP
+Pro B,Light blue,#ADD8E6,"CON-like, early B",Pro_B
+Pre B I,Dark blue,#00008B,"IK1-like, more committed",Pre_Bl
+Pre B II,Medium purple,#9E91C3,Transitioning,Pre_Bs
+Immature B,Deep orchid,#BA55D3,Late/terminal B stage,Immature_B
