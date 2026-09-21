@@ -1,8 +1,0 @@
-family	opposite_with_comotif	opposite_total	concordant_with_comotif	concordant_total	opposite_fraction	concordant_fraction	odds_ratio	pvalue	padj	log2_odds_ratio
-IKZF1	1	25	6	109	0.04	0.055045871559633	0.716907197902794	1	1	-0.480141717648634
-RUNX	0	25	0	109	0	0	0	1	1	-Inf
-IRF	0	25	0	109	0	0	0	1	1	-Inf
-STAT	0	25	0	109	0	0	0	1	1	-Inf
-AP1	0	25	0	109	0	0	0	1	1	-Inf
-NFkB	0	25	0	109	0	0	0	1	1	-Inf
-KLF/SP	0	25	3	109	0	0.0275229357798165	0	1	1	-Inf

@@ -1,2 +1,0 @@
-Protein	Annotation	IK1_mean	IK6_mean	IK1_minus_IK6	Nominal_P_value	Adjusted_P_value	Nominal_class	FDR_significant
-ERG	TF	23.43086557346672	23.78425524444009	-0.35338967097337104	0.4668842179887702	0.9866523667816904	Not nominally differential	FALSE

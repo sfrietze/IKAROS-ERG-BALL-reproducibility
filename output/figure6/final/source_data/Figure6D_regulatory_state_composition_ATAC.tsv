@@ -1,7 +1,0 @@
-anchor_direction	total	state	n	percent	label
-Gain	152	Closed	0	0	""
-Loss	610	Closed	70	11.4754098360656	11.5%
-Gain	152	Open	8	5.26315789473684	5.3%
-Loss	610	Open	5	0.819672131147541	""
-Gain	152	No DAR	144	94.7368421052632	""
-Loss	610	No DAR	535	87.7049180327869	""

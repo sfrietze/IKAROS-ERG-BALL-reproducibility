@@ -1,4 +1,0 @@
-direction_class	domains	median_loops	median_frac_H3K27ac_down	median_frac_H3K27ac_up	median_frac_IKAROS	median_frac_ERG	domains_H3K27ac_down	domains_H3K27ac_up	domains_IKAROS	domains_ERG
-Gain	345	1	0	0.5	0	0	19	227	128	77
-Loss	576	1	0.428571428571429	0	0.142857142857143	0	370	69	296	198
-Mixed	126	3	0	0.142857142857143	0.25	0.1	61	73	99	65

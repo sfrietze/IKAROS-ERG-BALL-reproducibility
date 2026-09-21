@@ -1,5 +1,0 @@
-direction_class	feature	N	median_fraction	mean_fraction
-Loss	H3K27ac down	576	0.428571428571429	0.371308605426615
-Gain	H3K27ac down	345	0	0.0250724637681159
-Loss	H3K27ac up	576	0	0.054142898478836
-Gain	H3K27ac up	345	0.5	0.380821256038647

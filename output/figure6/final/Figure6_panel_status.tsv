@@ -1,7 +1,0 @@
-panelstatuscontentscript
-6AapprovedDifferential H3K27ac HiChIP loopscode/figure6/02_plot_Figure6B_differential_loops.R
-6BapprovedRNA-seq integration with differential loopscode/figure6/03_plot_Figure6C_RNA_loop_MA.R
-6CapprovedRanked differential interaction regionscode/figure6/11_plot_Figure6G_differential_regions.R
-6DrefiningCCND2 chromatin locuscode/figure6/final/04_plot_Figure6D_CCND2_locus.R
-6EpendingCCND2 RNA expressionTBD
-6FpendingCCND2 protein time courseTBD

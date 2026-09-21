@@ -1,5 +1,0 @@
-maxgap_bp	n_domains	n_multiloop_domains	n_domains_ge5	n_domains_ge10	largest_domain_loops
-0	1097	398	69	19	22
-10000	1067	404	70	20	22
-20000	1047	411	73	20	22
-50000	994	419	78	20	23
