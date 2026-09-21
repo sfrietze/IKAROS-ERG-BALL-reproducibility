@@ -72,3 +72,12 @@ output/figure7/source_data/
 data/supplemental_figure1/rna_bigwig/*.bw
 data/rna/bam/
 output/supplemental_figure1/rna_merged_bam/
+
+# Large reproducibility data deposited on Zenodo
+data/derived/figure7/*.Rds
+data/figure4_chromatin/bigwig/
+data/figure4_chromatin/developmental_scATAC/*.bw
+data/figure4_chromatin/rna_bigwig/
+data/figure7/hichip/
+data/figure7/tracks/
+data/supplemental_figure4/bigwig/
