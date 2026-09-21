@@ -9,7 +9,7 @@ suppressPackageStartupMessages({
   library(cowplot)
 })
 
-hic_file <- "data/derived/figure6/hic_mats_pool.50kb.z.Rds"
+hic_file <- "data/derived/figure7/hic_mats_pool.50kb.z.Rds"
 rna_file <- "data/rna/induction_normalized_counts.tsv.gz"
 
 outdir <- "output/supplemental_figure7"

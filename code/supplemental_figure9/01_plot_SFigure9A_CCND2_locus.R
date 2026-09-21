@@ -28,7 +28,7 @@ membership_file <- paste0(
 h3_down_file <- "data/figure6/regions/H3K27ac_down_centered.bed"
 h3_up_file <- "data/figure6/regions/H3K27ac_up_centered.bed"
 
-hic_file <- "data/derived/figure6/hic_mats_pooled.10kb.Rds"
+hic_file <- "data/derived/figure7/hic_mats_pooled.10kb.Rds"
 
 bw <- list(
   H3K27ac_CON = "data/figure7/tracks/H3K27ac_CON.rpkm.bw",
