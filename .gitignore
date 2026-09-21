@@ -13,10 +13,6 @@ data/PECA/*
 !data/PECA/config/
 !data/PECA/config/**
 data/atac/corrected_bigwigs/
-code/figure2.before_VACC_import_*/
-output/figure2.before_VACC_import_*/
-data/figure2/healthy_bcell/IK1_concordant_clusters_final.rds
-data/figure2/healthy_bcell/concordant_gene_heatmap_matrices.rds
 data/figure2/healthy_bcell/IK1_concordant_clusters_final.rds
 data/figure2/healthy_bcell/concordant_gene_heatmap_matrices.rds
 
@@ -27,9 +23,6 @@ slurm-*.out
 *.bak*
 *.wrong_version
 *.TOBIAS_backup
-NR==1
-RSCRIPT
-}
 
 # Large genomic tracks / matrices not stored in Git
 data/atac/bigwig/
