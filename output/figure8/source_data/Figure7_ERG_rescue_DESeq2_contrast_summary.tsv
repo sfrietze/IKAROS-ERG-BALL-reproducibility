@@ -1,0 +1,7 @@
+contrast	genes_tested	significant	up	down
+DOX_vs_control	15474	919	293	626
+OHT_low_vs_control	15474	53	39	14
+OHT_high_vs_control	15474	196	125	71
+DOX_OHT_low_vs_DOX	15474	97	62	35
+DOX_OHT_high_vs_DOX	15474	242	142	100
+DOX_OHT_high_vs_low	15474	0	0	0

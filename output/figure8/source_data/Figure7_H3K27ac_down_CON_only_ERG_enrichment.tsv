@@ -1,0 +1,2 @@
+comparison	down_CON_only	down_not_CON_only	up_CON_only	up_not_CON_only	odds_ratio	conf_low	conf_high	pvalue
+H3K27ac_down_vs_up_for_CON_only_ERG	243	615	30	489	0.155453893192995	0.108058149479826	Inf	1

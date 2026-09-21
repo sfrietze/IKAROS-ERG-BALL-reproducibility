@@ -1,0 +1,13 @@
+feature	high_rescue_direction	N	feature_N	feature_percent
+loss_domain	Positive	56	13	23.2142857142857
+loss_domain	Not_positive	29	9	31.0344827586207
+H3K27ac_down_domain	Positive	56	14	25
+H3K27ac_down_domain	Not_positive	29	6	20.6896551724138
+IKAROS_CON_domain	Positive	56	9	16.0714285714286
+IKAROS_CON_domain	Not_positive	29	4	13.7931034482759
+ERG_CON_domain	Positive	56	11	19.6428571428571
+ERG_CON_domain	Not_positive	29	3	10.3448275862069
+joint_IKAROS_ERG_domain	Positive	56	7	12.5
+joint_IKAROS_ERG_domain	Not_positive	29	3	10.3448275862069
+joint_IKAROS_ERG_H3K27ac_down_domain	Positive	56	6	10.7142857142857
+joint_IKAROS_ERG_H3K27ac_down_domain	Not_positive	29	3	10.3448275862069

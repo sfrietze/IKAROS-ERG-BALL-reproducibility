@@ -1,0 +1,5 @@
+comparison	group1	group2	group1_feature	group1_no_feature	group2_feature	group2_no_feature	group1_fraction	group2_fraction	odds_ratio	conf_low	conf_high	pvalue	FDR
+Loss_vs_Gain_for_joint_anchor	Loss	Gain	71	505	0	345	0.123263888888889	0	Inf	15.7102108172084	Inf	5.96089671240516e-16	2.38435868496206e-15
+Loss_domains_IK1_down_vs_other_for_joint_anchor	IK1_down	No_IK1_down	28	90	43	415	0.23728813559322	0.0938864628820961	2.99555581107786	1.85097411685595	Inf	6.66052740925601e-05	8.50232908309324e-05
+Loss_domains_ERG_CRISPRi_down_vs_other_for_joint_anchor	ERG_CRISPRi_down	No_ERG_CRISPRi_down	13	22	58	483	0.371428571428571	0.10720887245841	4.89923573877433	2.43418655490634	Inf	8.50232908309324e-05	8.50232908309324e-05
+Loss_domains_both_down_vs_other_for_joint_anchor	Both_down	No_both_down	12	12	59	493	0.5	0.106884057971015	8.29881285309608	3.7333366681494	Inf	4.09746149109789e-06	8.19492298219578e-06

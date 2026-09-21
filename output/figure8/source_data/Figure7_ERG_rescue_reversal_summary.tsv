@@ -1,0 +1,13 @@
+metric	value
+IK1_DEGs	919
+IK1_up	293
+IK1_down	626
+reversed_low	508
+reversed_high	513
+reversed_both	434
+rescue_significant_low	0
+rescue_significant_high	0
+reversed_significant_low	0
+reversed_significant_high	0
+interaction_supported_low	7
+interaction_supported_high	15

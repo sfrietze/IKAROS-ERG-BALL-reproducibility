@@ -1,0 +1,446 @@
+from	to	STRING_score	from_group	to_group	edge_type
+PFN1	TPI1	538	Chromatin and DNA maintenance	Metabolism	Between modules
+USP5	TPI1	672	Signaling	Metabolism	Between modules
+MSH2	MSH6	999	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PFN1	TARDBP	666	Chromatin and DNA maintenance	RNA binding	Between modules
+NR3C1	YWHAH	652	Transcription factors	Signaling	Between modules
+TPI1	TOP2B	419	Metabolism	Chromatin and DNA maintenance	Between modules
+MSH2	TOP2B	500	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH6	TOP2B	512	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PFN1	YWHAE	745	Chromatin and DNA maintenance	Signaling	Between modules
+TPI1	YWHAE	475	Metabolism	Signaling	Between modules
+YWHAH	YWHAE	948	Signaling	Signaling	Within module
+TPI1	CAD	457	Metabolism	Metabolism	Within module
+MSH6	CAD	463	Chromatin and DNA maintenance	Metabolism	Between modules
+YWHAE	CAD	428	Signaling	Metabolism	Between modules
+TARDBP	PRPF6	438	RNA binding	RNA binding	Within module
+TARDBP	CPSF6	820	RNA binding	RNA binding	Within module
+PFN1	IQGAP1	413	Chromatin and DNA maintenance	Signaling	Between modules
+PFN1	NPM1	487	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TOP2B	NPM1	561	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+YWHAE	NPM1	676	Signaling	Chromatin and DNA maintenance	Between modules
+CPSF6	NPM1	482	RNA binding	Chromatin and DNA maintenance	Between modules
+NPM1	FABP5	460	Chromatin and DNA maintenance	Metabolism	Between modules
+MSH2	HPRT1	501	Chromatin and DNA maintenance	Metabolism	Between modules
+MSH2	PDS5A	416	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH6	PDS5A	416	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TARDBP	PDS5A	426	RNA binding	Chromatin and DNA maintenance	Between modules
+TOP2B	PDS5A	617	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+CPSF6	PDS5A	477	RNA binding	Chromatin and DNA maintenance	Between modules
+TPI1	FASN	647	Metabolism	Metabolism	Within module
+TOP2B	FASN	482	Chromatin and DNA maintenance	Metabolism	Between modules
+CAD	FASN	452	Metabolism	Metabolism	Within module
+FABP5	FASN	602	Metabolism	Metabolism	Within module
+TARDBP	SF3B3	524	RNA binding	RNA binding	Within module
+WDR70	SF3B3	405	Chromatin and DNA maintenance	RNA binding	Between modules
+PRPF6	SF3B3	999	RNA binding	RNA binding	Within module
+USP5	RBM14	472	Signaling	Chromatin and DNA maintenance	Between modules
+NR3C1	RBM14	559	Transcription factors	Chromatin and DNA maintenance	Between modules
+TARDBP	RBM14	766	RNA binding	Chromatin and DNA maintenance	Between modules
+CPSF6	RBM14	759	RNA binding	Chromatin and DNA maintenance	Between modules
+CTBP1	RBM14	404	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH2	PRKDC	957	Chromatin and DNA maintenance	Signaling	Between modules
+MSH6	PRKDC	967	Chromatin and DNA maintenance	Signaling	Between modules
+IQGAP1	PRKDC	445	Signaling	Signaling	Within module
+NPM1	PRKDC	421	Chromatin and DNA maintenance	Signaling	Between modules
+GCN1L1	PRKDC	527	Chromatin and DNA maintenance	Signaling	Between modules
+RBM14	PRKDC	497	Chromatin and DNA maintenance	Signaling	Between modules
+IQGAP1	PAK2	513	Signaling	Signaling	Within module
+TARDBP	HNRNPA0	819	RNA binding	RNA binding	Within module
+CPSF6	HNRNPA0	542	RNA binding	RNA binding	Within module
+RBM14	HNRNPA0	835	Chromatin and DNA maintenance	RNA binding	Between modules
+USP5	USP9X	722	Signaling	Signaling	Within module
+YWHAH	USP9X	485	Signaling	Signaling	Within module
+IQGAP1	USP9X	416	Signaling	Signaling	Within module
+PDS5A	USP9X	423	Chromatin and DNA maintenance	Signaling	Between modules
+PAK2	USP9X	471	Signaling	Signaling	Within module
+TARDBP	SNRNP200	748	RNA binding	RNA binding	Within module
+WDR70	SNRNP200	803	Chromatin and DNA maintenance	RNA binding	Between modules
+PRPF6	SNRNP200	999	RNA binding	RNA binding	Within module
+CPSF6	SNRNP200	408	RNA binding	RNA binding	Within module
+GCN1L1	SNRNP200	620	Chromatin and DNA maintenance	RNA binding	Between modules
+SF3B3	SNRNP200	999	RNA binding	RNA binding	Within module
+PRKDC	SNRNP200	524	Signaling	RNA binding	Between modules
+HNRNPA0	SNRNP200	431	RNA binding	RNA binding	Within module
+PDS5A	CNOT1	490	Chromatin and DNA maintenance	RNA binding	Between modules
+SNRNP200	CNOT1	748	RNA binding	RNA binding	Within module
+MSH2	SMC1A	636	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH6	SMC1A	767	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TOP2B	SMC1A	479	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+NPM1	SMC1A	513	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PDS5A	SMC1A	998	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SF3B3	SMC1A	608	RNA binding	Chromatin and DNA maintenance	Between modules
+PRKDC	SMC1A	616	Signaling	Chromatin and DNA maintenance	Between modules
+USP5	TRIM25	413	Signaling	Signaling	Within module
+YWHAE	TRIM25	865	Signaling	Signaling	Within module
+USP9X	TRIM25	501	Signaling	Signaling	Within module
+YWHAH	PPP2R1A	584	Signaling	Signaling	Within module
+YWHAE	PPP2R1A	542	Signaling	Signaling	Within module
+IQGAP1	PPP2R1A	747	Signaling	Signaling	Within module
+USP9X	PPP2R1A	456	Signaling	Signaling	Within module
+TPI1	MDH2	856	Metabolism	Metabolism	Within module
+PPP2R1A	MDH2	493	Signaling	Metabolism	Between modules
+CTBP1	IKZF1	927	Chromatin and DNA maintenance	Transcription factors	Between modules
+NPM1	IKZF1	436	Chromatin and DNA maintenance	Transcription factors	Between modules
+FASN	MTA1	401	Metabolism	Chromatin and DNA maintenance	Between modules
+TRIM25	MTA1	583	Signaling	Chromatin and DNA maintenance	Between modules
+IKZF1	MTA1	563	Transcription factors	Chromatin and DNA maintenance	Between modules
+NPM1	LARP1	457	Chromatin and DNA maintenance	RNA binding	Between modules
+MSH6	SMC4	488	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TOP2B	SMC4	681	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+GCN1L1	SMC4	401	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PDS5A	SMC4	737	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SMC1A	SMC4	810	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PFN1	HNRNPA1	599	Chromatin and DNA maintenance	RNA binding	Between modules
+USP5	HNRNPA1	429	Signaling	RNA binding	Between modules
+TPI1	HNRNPA1	458	Metabolism	RNA binding	Between modules
+TARDBP	HNRNPA1	997	RNA binding	RNA binding	Within module
+SAFB2	HNRNPA1	538	Transcription factors	RNA binding	Between modules
+YWHAE	HNRNPA1	507	Signaling	RNA binding	Between modules
+PRPF6	HNRNPA1	420	RNA binding	RNA binding	Within module
+CPSF6	HNRNPA1	810	RNA binding	RNA binding	Within module
+NPM1	HNRNPA1	923	Chromatin and DNA maintenance	RNA binding	Between modules
+FASN	HNRNPA1	415	Metabolism	RNA binding	Between modules
+SF3B3	HNRNPA1	562	RNA binding	RNA binding	Within module
+RBM14	HNRNPA1	883	Chromatin and DNA maintenance	RNA binding	Between modules
+PRKDC	HNRNPA1	462	Signaling	RNA binding	Between modules
+HNRNPA0	HNRNPA1	908	RNA binding	RNA binding	Within module
+SNRNP200	HNRNPA1	741	RNA binding	RNA binding	Within module
+TARDBP	SNRPD2	746	RNA binding	RNA binding	Within module
+WDR70	SNRPD2	803	Chromatin and DNA maintenance	RNA binding	Between modules
+PRPF6	SNRPD2	999	RNA binding	RNA binding	Within module
+CPSF6	SNRPD2	706	RNA binding	RNA binding	Within module
+NPM1	SNRPD2	616	Chromatin and DNA maintenance	RNA binding	Between modules
+PDS5A	SNRPD2	417	Chromatin and DNA maintenance	RNA binding	Between modules
+SF3B3	SNRPD2	998	RNA binding	RNA binding	Within module
+RBM14	SNRPD2	779	Chromatin and DNA maintenance	RNA binding	Between modules
+HNRNPA0	SNRPD2	765	RNA binding	RNA binding	Within module
+SNRNP200	SNRPD2	999	RNA binding	RNA binding	Within module
+CNOT1	SNRPD2	435	RNA binding	RNA binding	Within module
+HNRNPA1	SNRPD2	868	RNA binding	RNA binding	Within module
+YWHAH	PKN1	532	Signaling	Chromatin and DNA maintenance	Between modules
+YWHAE	PKN1	848	Signaling	Chromatin and DNA maintenance	Between modules
+IQGAP1	PKN1	493	Signaling	Chromatin and DNA maintenance	Between modules
+NR3C1	SMARCA4	924	Transcription factors	Chromatin and DNA maintenance	Between modules
+MSH2	SMARCA4	488	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH6	SMARCA4	520	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+YWHAH	SMARCA4	464	Signaling	Chromatin and DNA maintenance	Between modules
+TOP2B	SMARCA4	719	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+NPM1	SMARCA4	664	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+RBM14	SMARCA4	716	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+USP9X	SMARCA4	464	Signaling	Chromatin and DNA maintenance	Between modules
+IKZF1	SMARCA4	715	Transcription factors	Chromatin and DNA maintenance	Between modules
+IKZF1	IKZF3	918	Transcription factors	Transcription factors	Within module
+NR3C1	HMGB1	451	Transcription factors	Chromatin and DNA maintenance	Between modules
+MSH2	HMGB1	705	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH6	HMGB1	536	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+HMGB2	HMGB1	981	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+NPM1	HMGB1	495	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+HNRNPA1	HMGB1	433	RNA binding	Chromatin and DNA maintenance	Between modules
+PFN1	HNRNPA2B1	440	Chromatin and DNA maintenance	RNA binding	Between modules
+TARDBP	HNRNPA2B1	998	RNA binding	RNA binding	Within module
+CPSF6	HNRNPA2B1	770	RNA binding	RNA binding	Within module
+NPM1	HNRNPA2B1	802	Chromatin and DNA maintenance	RNA binding	Between modules
+SF3B3	HNRNPA2B1	519	RNA binding	RNA binding	Within module
+RBM14	HNRNPA2B1	780	Chromatin and DNA maintenance	RNA binding	Between modules
+HNRNPA0	HNRNPA2B1	800	RNA binding	RNA binding	Within module
+SNRNP200	HNRNPA2B1	549	RNA binding	RNA binding	Within module
+HNRNPA1	HNRNPA2B1	998	RNA binding	RNA binding	Within module
+SNRPD2	HNRNPA2B1	779	RNA binding	RNA binding	Within module
+HMGB1	HNRNPA2B1	810	Chromatin and DNA maintenance	RNA binding	Between modules
+NPM1	SND1	429	Chromatin and DNA maintenance	RNA binding	Between modules
+IKZF1	SASH3	589	Transcription factors	Signaling	Between modules
+USP9X	TRIM33	418	Signaling	Chromatin and DNA maintenance	Between modules
+SMARCA4	TRIM33	466	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+NR3C1	DNMT1	622	Transcription factors	Transcription factors	Within module
+MSH2	DNMT1	718	Chromatin and DNA maintenance	Transcription factors	Between modules
+MSH6	DNMT1	781	Chromatin and DNA maintenance	Transcription factors	Between modules
+CTBP1	DNMT1	420	Chromatin and DNA maintenance	Transcription factors	Between modules
+PRKDC	DNMT1	404	Signaling	Transcription factors	Between modules
+SMC1A	DNMT1	496	Chromatin and DNA maintenance	Transcription factors	Between modules
+MTA1	DNMT1	785	Chromatin and DNA maintenance	Transcription factors	Between modules
+SMC4	DNMT1	415	Chromatin and DNA maintenance	Transcription factors	Between modules
+SMARCA4	DNMT1	759	Chromatin and DNA maintenance	Transcription factors	Between modules
+NPM1	MKI67	557	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SMC4	MKI67	648	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+CTBP1	GATAD2B	449	Chromatin and DNA maintenance	Transcription factors	Between modules
+IKZF1	GATAD2B	425	Transcription factors	Transcription factors	Within module
+MTA1	GATAD2B	997	Chromatin and DNA maintenance	Transcription factors	Between modules
+SMARCA4	GATAD2B	601	Chromatin and DNA maintenance	Transcription factors	Between modules
+USP5	BRCC3	542	Signaling	Chromatin and DNA maintenance	Between modules
+CTBP1	ZNF217	997	Chromatin and DNA maintenance	Transcription factors	Between modules
+SMARCA4	ADNP	640	Chromatin and DNA maintenance	Transcription factors	Between modules
+GATAD2B	ADNP	480	Transcription factors	Transcription factors	Within module
+TARDBP	STAU1	796	RNA binding	RNA binding	Within module
+CAD	STAU1	403	Metabolism	RNA binding	Between modules
+IQGAP1	STAU1	779	Signaling	RNA binding	Between modules
+NPM1	STAU1	549	Chromatin and DNA maintenance	RNA binding	Between modules
+GCN1L1	STAU1	413	Chromatin and DNA maintenance	RNA binding	Between modules
+HNRNPA0	STAU1	430	RNA binding	RNA binding	Within module
+LARP1	STAU1	575	RNA binding	RNA binding	Within module
+HNRNPA1	STAU1	499	RNA binding	RNA binding	Within module
+HNRNPA2B1	STAU1	568	RNA binding	RNA binding	Within module
+TPI1	YWHAB	418	Metabolism	Signaling	Between modules
+YWHAH	YWHAB	970	Signaling	Signaling	Within module
+YWHAE	YWHAB	979	Signaling	Signaling	Within module
+IQGAP1	YWHAB	625	Signaling	Signaling	Within module
+SMC1A	YWHAB	458	Chromatin and DNA maintenance	Signaling	Between modules
+PPP2R1A	YWHAB	813	Signaling	Signaling	Within module
+PKN1	YWHAB	523	Chromatin and DNA maintenance	Signaling	Between modules
+SND1	YWHAB	545	RNA binding	Signaling	Between modules
+TPI1	GLO1	617	Metabolism	Metabolism	Within module
+MDH2	GLO1	437	Metabolism	Metabolism	Within module
+NR3C1	HDAC1	929	Transcription factors	Chromatin and DNA maintenance	Between modules
+MSH2	HDAC1	574	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TARDBP	HDAC1	469	RNA binding	Chromatin and DNA maintenance	Between modules
+TOP2B	HDAC1	682	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+CPSF6	HDAC1	469	RNA binding	Chromatin and DNA maintenance	Between modules
+CTBP1	HDAC1	999	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+NPM1	HDAC1	541	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PDS5A	HDAC1	457	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PRKDC	HDAC1	417	Signaling	Chromatin and DNA maintenance	Between modules
+SMC1A	HDAC1	462	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+IKZF1	HDAC1	987	Transcription factors	Chromatin and DNA maintenance	Between modules
+MTA1	HDAC1	999	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SMC4	HDAC1	444	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+HNRNPA1	HDAC1	402	RNA binding	Chromatin and DNA maintenance	Between modules
+SMARCA4	HDAC1	989	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+IKZF3	HDAC1	664	Transcription factors	Chromatin and DNA maintenance	Between modules
+HMGB1	HDAC1	553	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+DNMT1	HDAC1	999	Transcription factors	Chromatin and DNA maintenance	Between modules
+GATAD2B	HDAC1	999	Transcription factors	Chromatin and DNA maintenance	Between modules
+ZNF217	HDAC1	987	Transcription factors	Chromatin and DNA maintenance	Between modules
+PRPF6	DDX50	411	RNA binding	RNA binding	Within module
+STAU1	DDX50	423	RNA binding	RNA binding	Within module
+PFN1	TXN	402	Chromatin and DNA maintenance	Metabolism	Between modules
+TPI1	TXN	629	Metabolism	Metabolism	Within module
+NR3C1	TXN	626	Transcription factors	Metabolism	Between modules
+YWHAE	TXN	475	Signaling	Metabolism	Between modules
+NPM1	TXN	440	Chromatin and DNA maintenance	Metabolism	Between modules
+HMGB1	TXN	603	Chromatin and DNA maintenance	Metabolism	Between modules
+GLO1	TXN	446	Metabolism	Metabolism	Within module
+TOP2B	TDP2	820	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PRKDC	TDP2	607	Signaling	Chromatin and DNA maintenance	Between modules
+SMARCA4	TDP2	491	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+GLO1	TDP2	500	Metabolism	Chromatin and DNA maintenance	Between modules
+HDAC1	TDP2	462	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH2	DUT	416	Chromatin and DNA maintenance	Metabolism	Between modules
+CAD	DUT	506	Metabolism	Metabolism	Within module
+SMC4	DUT	568	Chromatin and DNA maintenance	Metabolism	Between modules
+SNRPD2	DUT	433	RNA binding	Metabolism	Between modules
+PRKDC	HDLBP	410	Signaling	Metabolism	Between modules
+SND1	HDLBP	610	RNA binding	Metabolism	Between modules
+TARDBP	HNRNPA3	919	RNA binding	RNA binding	Within module
+CPSF6	HNRNPA3	428	RNA binding	RNA binding	Within module
+SF3B3	HNRNPA3	671	RNA binding	RNA binding	Within module
+RBM14	HNRNPA3	593	Chromatin and DNA maintenance	RNA binding	Between modules
+HNRNPA0	HNRNPA3	507	RNA binding	RNA binding	Within module
+SNRNP200	HNRNPA3	703	RNA binding	RNA binding	Within module
+LARP1	HNRNPA3	512	RNA binding	RNA binding	Within module
+HNRNPA1	HNRNPA3	949	RNA binding	RNA binding	Within module
+SNRPD2	HNRNPA3	653	RNA binding	RNA binding	Within module
+HNRNPA2B1	HNRNPA3	968	RNA binding	RNA binding	Within module
+STAU1	HNRNPA3	668	RNA binding	RNA binding	Within module
+NPM1	NUMA1	858	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PRKDC	NUMA1	570	Signaling	Chromatin and DNA maintenance	Between modules
+SMC1A	NUMA1	451	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SMARCA4	NUMA1	404	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+BRCC3	NUMA1	418	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+CTBP1	SIN3A	698	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+IKZF1	SIN3A	971	Transcription factors	Chromatin and DNA maintenance	Between modules
+MTA1	SIN3A	762	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SMARCA4	SIN3A	948	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+IKZF3	SIN3A	460	Transcription factors	Chromatin and DNA maintenance	Between modules
+DNMT1	SIN3A	918	Transcription factors	Chromatin and DNA maintenance	Between modules
+GATAD2B	SIN3A	720	Transcription factors	Chromatin and DNA maintenance	Between modules
+ADNP	SIN3A	446	Transcription factors	Chromatin and DNA maintenance	Between modules
+HDAC1	SIN3A	999	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TDP2	SIN3A	403	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PFN1	YWHAZ	640	Chromatin and DNA maintenance	Signaling	Between modules
+TPI1	YWHAZ	536	Metabolism	Signaling	Between modules
+YWHAH	YWHAZ	972	Signaling	Signaling	Within module
+TOP2B	YWHAZ	410	Chromatin and DNA maintenance	Signaling	Between modules
+YWHAE	YWHAZ	998	Signaling	Signaling	Within module
+NPM1	YWHAZ	745	Chromatin and DNA maintenance	Signaling	Between modules
+HPRT1	YWHAZ	629	Metabolism	Signaling	Between modules
+USP9X	YWHAZ	485	Signaling	Signaling	Within module
+SMC1A	YWHAZ	512	Chromatin and DNA maintenance	Signaling	Between modules
+PPP2R1A	YWHAZ	593	Signaling	Signaling	Within module
+HNRNPA1	YWHAZ	436	RNA binding	Signaling	Between modules
+PKN1	YWHAZ	522	Chromatin and DNA maintenance	Signaling	Between modules
+SMARCA4	YWHAZ	634	Chromatin and DNA maintenance	Signaling	Between modules
+HNRNPA2B1	YWHAZ	704	RNA binding	Signaling	Between modules
+YWHAB	YWHAZ	992	Signaling	Signaling	Within module
+TXN	YWHAZ	618	Metabolism	Signaling	Between modules
+HNRNPA3	YWHAZ	528	RNA binding	Signaling	Between modules
+IQGAP1	PTK2B	502	Signaling	Signaling	Within module
+PAK2	PTK2B	436	Signaling	Signaling	Within module
+TPI1	GSTP1	427	Metabolism	Metabolism	Within module
+TOP2B	GSTP1	485	Chromatin and DNA maintenance	Metabolism	Between modules
+DNMT1	GSTP1	542	Transcription factors	Metabolism	Between modules
+TXN	GSTP1	575	Metabolism	Metabolism	Within module
+IKZF1	GATAD2A	484	Transcription factors	Transcription factors	Within module
+MTA1	GATAD2A	999	Chromatin and DNA maintenance	Transcription factors	Between modules
+SMARCA4	GATAD2A	450	Chromatin and DNA maintenance	Transcription factors	Between modules
+GATAD2B	GATAD2A	989	Transcription factors	Transcription factors	Within module
+ADNP	GATAD2A	455	Transcription factors	Transcription factors	Within module
+HDAC1	GATAD2A	999	Chromatin and DNA maintenance	Transcription factors	Between modules
+SIN3A	GATAD2A	630	Chromatin and DNA maintenance	Transcription factors	Between modules
+HDAC1	TCF12	705	Chromatin and DNA maintenance	Transcription factors	Between modules
+YWHAE	MAVS	435	Signaling	Signaling	Within module
+TRIM25	MAVS	982	Signaling	Signaling	Within module
+LONP1	MAVS	440	Metabolism	Signaling	Between modules
+TRIM22	MAVS	460	Signaling	Signaling	Within module
+PTK2B	INPP5D	596	Signaling	Metabolism	Between modules
+TPI1	TOP2A	462	Metabolism	Chromatin and DNA maintenance	Between modules
+MSH2	TOP2A	623	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+MSH6	TOP2A	585	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TOP2B	TOP2A	973	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+YWHAE	TOP2A	414	Signaling	Chromatin and DNA maintenance	Between modules
+HMGB2	TOP2A	512	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+NPM1	TOP2A	529	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PDS5A	TOP2A	744	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PRKDC	TOP2A	793	Signaling	Chromatin and DNA maintenance	Between modules
+SMC1A	TOP2A	519	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SMC4	TOP2A	903	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SMARCA4	TOP2A	562	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+DNMT1	TOP2A	447	Transcription factors	Chromatin and DNA maintenance	Between modules
+MKI67	TOP2A	993	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+HDAC1	TOP2A	809	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+TDP2	TOP2A	866	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+GSTP1	TOP2A	477	Metabolism	Chromatin and DNA maintenance	Between modules
+TARDBP	SNRPB	434	RNA binding	Chromatin and DNA maintenance	Between modules
+WDR70	SNRPB	804	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PRPF6	SNRPB	998	RNA binding	Chromatin and DNA maintenance	Between modules
+CPSF6	SNRPB	583	RNA binding	Chromatin and DNA maintenance	Between modules
+PDS5A	SNRPB	414	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SF3B3	SNRPB	995	RNA binding	Chromatin and DNA maintenance	Between modules
+HNRNPA0	SNRPB	402	RNA binding	Chromatin and DNA maintenance	Between modules
+SNRNP200	SNRPB	999	RNA binding	Chromatin and DNA maintenance	Between modules
+HNRNPA1	SNRPB	716	RNA binding	Chromatin and DNA maintenance	Between modules
+SNRPD2	SNRPB	999	RNA binding	Chromatin and DNA maintenance	Between modules
+HNRNPA2B1	SNRPB	557	RNA binding	Chromatin and DNA maintenance	Between modules
+HNRNPA3	SNRPB	497	RNA binding	Chromatin and DNA maintenance	Between modules
+IKZF1	IKZF2	798	Transcription factors	Transcription factors	Within module
+HDAC1	IKZF2	500	Chromatin and DNA maintenance	Transcription factors	Between modules
+USP9X	ERG	571	Signaling	Transcription factors	Between modules
+DUT	NUDT5	539	Metabolism	Chromatin and DNA maintenance	Between modules
+HMGB2	TCEA1	489	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SF3B3	TCEA1	445	RNA binding	Chromatin and DNA maintenance	Between modules
+TOP2B	CHD4	662	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PRPF6	CHD4	400	RNA binding	Chromatin and DNA maintenance	Between modules
+CTBP1	CHD4	621	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+NPM1	CHD4	454	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SF3B3	CHD4	453	RNA binding	Chromatin and DNA maintenance	Between modules
+RBM14	CHD4	511	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PRKDC	CHD4	478	Signaling	Chromatin and DNA maintenance	Between modules
+HNRNPA0	CHD4	544	RNA binding	Chromatin and DNA maintenance	Between modules
+SNRNP200	CHD4	478	RNA binding	Chromatin and DNA maintenance	Between modules
+SMC1A	CHD4	554	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+PPP2R1A	CHD4	423	Signaling	Chromatin and DNA maintenance	Between modules
+IKZF1	CHD4	969	Transcription factors	Chromatin and DNA maintenance	Between modules
+MTA1	CHD4	999	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+LARP1	CHD4	417	RNA binding	Chromatin and DNA maintenance	Between modules
+HNRNPA1	CHD4	500	RNA binding	Chromatin and DNA maintenance	Between modules
+SNRPD2	CHD4	456	RNA binding	Chromatin and DNA maintenance	Between modules
+PRRC2C	CHD4	423	RNA binding	Chromatin and DNA maintenance	Between modules
+SMARCA4	CHD4	966	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+IKZF3	CHD4	666	Transcription factors	Chromatin and DNA maintenance	Between modules
+HNRNPA2B1	CHD4	481	RNA binding	Chromatin and DNA maintenance	Between modules
+TRIM33	CHD4	638	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+DNMT1	CHD4	831	Transcription factors	Chromatin and DNA maintenance	Between modules
+MKI67	CHD4	542	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+GATAD2B	CHD4	998	Transcription factors	Chromatin and DNA maintenance	Between modules
+ADNP	CHD4	991	Transcription factors	Chromatin and DNA maintenance	Between modules
+HDAC1	CHD4	999	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+DDX50	CHD4	618	RNA binding	Chromatin and DNA maintenance	Between modules
+HNRNPA3	CHD4	488	RNA binding	Chromatin and DNA maintenance	Between modules
+NUMA1	CHD4	713	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SIN3A	CHD4	884	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+GATAD2A	CHD4	999	Transcription factors	Chromatin and DNA maintenance	Between modules
+TOP2A	CHD4	715	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+IKZF2	CHD4	406	Transcription factors	Chromatin and DNA maintenance	Between modules
+USP5	PRPF8	400	Signaling	RNA binding	Between modules
+TARDBP	PRPF8	522	RNA binding	RNA binding	Within module
+WDR70	PRPF8	920	Chromatin and DNA maintenance	RNA binding	Between modules
+PRPF6	PRPF8	999	RNA binding	RNA binding	Within module
+IQGAP1	PRPF8	525	Signaling	RNA binding	Between modules
+NPM1	PRPF8	415	Chromatin and DNA maintenance	RNA binding	Between modules
+GCN1L1	PRPF8	461	Chromatin and DNA maintenance	RNA binding	Between modules
+SF3B3	PRPF8	999	RNA binding	RNA binding	Within module
+PRKDC	PRPF8	664	Signaling	RNA binding	Between modules
+HNRNPA0	PRPF8	481	RNA binding	RNA binding	Within module
+SNRNP200	PRPF8	999	RNA binding	RNA binding	Within module
+SMC1A	PRPF8	419	Chromatin and DNA maintenance	RNA binding	Between modules
+HNRNPA1	PRPF8	726	RNA binding	RNA binding	Within module
+SNRPD2	PRPF8	999	RNA binding	RNA binding	Within module
+HNRNPA2B1	PRPF8	600	RNA binding	RNA binding	Within module
+SND1	PRPF8	478	RNA binding	RNA binding	Within module
+HNRNPA3	PRPF8	465	RNA binding	RNA binding	Within module
+SNRPB	PRPF8	999	Chromatin and DNA maintenance	RNA binding	Between modules
+NUDT5	PRPF8	440	Chromatin and DNA maintenance	RNA binding	Between modules
+CHD4	PRPF8	460	Chromatin and DNA maintenance	RNA binding	Between modules
+WDR70	DDX42	440	Chromatin and DNA maintenance	RNA binding	Between modules
+PRPF6	DDX42	746	RNA binding	RNA binding	Within module
+CPSF6	DDX42	538	RNA binding	RNA binding	Within module
+SF3B3	DDX42	995	RNA binding	RNA binding	Within module
+SNRNP200	DDX42	450	RNA binding	RNA binding	Within module
+SNRPD2	DDX42	650	RNA binding	RNA binding	Within module
+SNRPB	DDX42	645	Chromatin and DNA maintenance	RNA binding	Between modules
+CHD4	DDX42	443	Chromatin and DNA maintenance	RNA binding	Between modules
+TPI1	ACLY	651	Metabolism	Metabolism	Within module
+FABP5	ACLY	500	Metabolism	Metabolism	Within module
+FASN	ACLY	994	Metabolism	Metabolism	Within module
+PPP2R1A	ACLY	586	Signaling	Metabolism	Between modules
+MDH2	ACLY	981	Metabolism	Metabolism	Within module
+TARDBP	SAFB	608	RNA binding	Transcription factors	Between modules
+SAFB2	SAFB	754	Transcription factors	Transcription factors	Within module
+CPSF6	SAFB	698	RNA binding	Transcription factors	Between modules
+RBM14	SAFB	638	Chromatin and DNA maintenance	Transcription factors	Between modules
+HNRNPA0	SAFB	493	RNA binding	Transcription factors	Between modules
+HNRNPA1	SAFB	869	RNA binding	Transcription factors	Between modules
+SNRPD2	SAFB	551	RNA binding	Transcription factors	Between modules
+HNRNPA2B1	SAFB	636	RNA binding	Transcription factors	Between modules
+HDAC1	SAFB	466	Chromatin and DNA maintenance	Transcription factors	Between modules
+CHD4	SAFB	546	Chromatin and DNA maintenance	Transcription factors	Between modules
+TPI1	MTHFD1L	426	Metabolism	Metabolism	Within module
+ACLY	MTHFD1L	614	Metabolism	Metabolism	Within module
+TPI1	PHB	414	Metabolism	Chromatin and DNA maintenance	Between modules
+NPM1	PHB	632	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+SF3B3	PHB	535	RNA binding	Chromatin and DNA maintenance	Between modules
+PRKDC	PHB	439	Signaling	Chromatin and DNA maintenance	Between modules
+HNRNPA1	PHB	427	RNA binding	Chromatin and DNA maintenance	Between modules
+SNRPD2	PHB	415	RNA binding	Chromatin and DNA maintenance	Between modules
+SMARCA4	PHB	636	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+HNRNPA2B1	PHB	469	RNA binding	Chromatin and DNA maintenance	Between modules
+LONP1	PHB	522	Metabolism	Chromatin and DNA maintenance	Between modules
+STAU1	PHB	537	RNA binding	Chromatin and DNA maintenance	Between modules
+YWHAB	PHB	685	Signaling	Chromatin and DNA maintenance	Between modules
+HDAC1	PHB	923	Chromatin and DNA maintenance	Chromatin and DNA maintenance	Within module
+YWHAZ	PHB	537	Signaling	Chromatin and DNA maintenance	Between modules
+MAVS	PHB	505	Signaling	Chromatin and DNA maintenance	Between modules
+PRPF8	PHB	489	RNA binding	Chromatin and DNA maintenance	Between modules
+PAK2	PLCG2	516	Signaling	Signaling	Within module
+IKZF1	PLCG2	577	Transcription factors	Signaling	Between modules
+PTK2B	PLCG2	610	Signaling	Signaling	Within module
+INPP5D	PLCG2	820	Metabolism	Signaling	Between modules
+CAD	ACACA	489	Metabolism	Metabolism	Within module
+FABP5	ACACA	450	Metabolism	Metabolism	Within module
+FASN	ACACA	998	Metabolism	Metabolism	Within module
+MDH2	ACACA	480	Metabolism	Metabolism	Within module
+ACLY	ACACA	986	Metabolism	Metabolism	Within module
+ADNP	CHAMP1	534	Transcription factors	Transcription factors	Within module
+CHD4	CHAMP1	498	Chromatin and DNA maintenance	Transcription factors	Between modules
+YWHAH	EDC3	607	Signaling	RNA binding	Between modules
+YWHAE	EDC3	438	Signaling	RNA binding	Between modules
+CNOT1	EDC3	741	RNA binding	RNA binding	Within module
+LARP1	EDC3	503	RNA binding	RNA binding	Within module
+STAU1	EDC3	522	RNA binding	RNA binding	Within module
+DDX50	EDC3	483	RNA binding	RNA binding	Within module
+TPI1	PC	626	Metabolism	Metabolism	Within module
+FASN	PC	630	Metabolism	Metabolism	Within module
+MDH2	PC	986	Metabolism	Metabolism	Within module
+ACLY	PC	974	Metabolism	Metabolism	Within module
+MTHFD1L	PC	477	Metabolism	Metabolism	Within module
+PHB	PC	423	Chromatin and DNA maintenance	Metabolism	Between modules
+ACACA	PC	775	Metabolism	Metabolism	Within module

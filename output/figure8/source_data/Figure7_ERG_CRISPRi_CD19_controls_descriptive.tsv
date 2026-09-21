@@ -1,0 +1,3 @@
+sample_id	sample_number	original_name	cell_line	experiment_code	condition	guide	control_class	replicate	qc_flag_vendor	primary_analysis	ERG_count	ERG_CPM
+M72NNN_9	9	control_P_CD19_rep_1	PDX2	P	control	CD19	CD19	1	pass	no	973	90.4170311698098
+M72NNN_13	13	control_T_CD19_rep_1	TOM1	T	control	CD19	CD19	1	pass	no	1290	101.125806559149

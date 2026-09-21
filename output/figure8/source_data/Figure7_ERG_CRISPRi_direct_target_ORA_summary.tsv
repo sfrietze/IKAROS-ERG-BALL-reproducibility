@@ -1,0 +1,5 @@
+analysis	genes_in_test_set	pathways_tested	pathways_FDR_0.05	pathways_FDR_0.10
+ERG_bound_DEGs	23	2573	0	0
+ERG_bound_up_DEGs	12	2573	0	0
+ERG_bound_down_DEGs	11	2573	0	0
+CON_specific_bound_DEGs	12	2573	0	0

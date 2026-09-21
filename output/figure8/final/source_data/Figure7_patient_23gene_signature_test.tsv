@@ -1,0 +1,2 @@
+signature	n_genes_total	n_genes_scored	n_IKZF1_del	n_WT	two_sided_wilcox_p	one_sided_wilcox_p
+23-gene IK1-down / ERG-loss-down / ERG-rescue-up	23	23	33	11	0.0368884257070499	0.0184442128535249

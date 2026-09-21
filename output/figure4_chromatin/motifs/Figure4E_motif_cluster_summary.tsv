@@ -1,0 +1,7 @@
+group	region_file	regions_before_sequence_filtering	sequences_used_for_motif_analysis
+IKAROS_CON_only	data/figure4_chromatin/motifs/regions/IKAROS_CON_only.bed	1207	1206
+IKAROS_IK1_only	data/figure4_chromatin/motifs/regions/IKAROS_IK1_only.bed	2211	2211
+IKAROS_shared	data/figure4_chromatin/motifs/regions/IKAROS_shared.bed	901	901
+ERG_CON_only	data/figure4_chromatin/motifs/regions/ERG_CON_only.bed	996	996
+ERG_IK1_only	data/figure4_chromatin/motifs/regions/ERG_IK1_only.bed	155	155
+ERG_shared	data/figure4_chromatin/motifs/regions/ERG_shared.bed	1098	1098

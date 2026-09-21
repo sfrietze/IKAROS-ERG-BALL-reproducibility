@@ -1,0 +1,8 @@
+factor	category	count
+ERG	CON_total	2094
+ERG	IK1_total	1256
+ERG	CON_specific	996
+ERG	shared_overlap_instances	1107
+ERG	shared_unique_CON_members	1098
+ERG	shared_unique_IK1_members	1101
+ERG	IK1_specific	155

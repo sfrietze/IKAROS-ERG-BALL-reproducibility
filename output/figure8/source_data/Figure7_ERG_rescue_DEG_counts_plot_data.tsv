@@ -1,0 +1,13 @@
+contrast	direction	n
+DOX_vs_control	Up	293
+OHT_low_vs_control	Up	39
+OHT_high_vs_control	Up	125
+DOX_OHT_low_vs_DOX	Up	62
+DOX_OHT_high_vs_DOX	Up	142
+DOX_OHT_high_vs_low	Up	0
+DOX_vs_control	Down	626
+OHT_low_vs_control	Down	14
+OHT_high_vs_control	Down	71
+DOX_OHT_low_vs_DOX	Down	35
+DOX_OHT_high_vs_DOX	Down	100
+DOX_OHT_high_vs_low	Down	0

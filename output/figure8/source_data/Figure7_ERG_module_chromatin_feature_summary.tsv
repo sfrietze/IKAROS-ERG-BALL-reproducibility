@@ -1,0 +1,13 @@
+feature	module_12h	N	feature_N	feature_percent
+loss_domain	Other IK1-down	623	79	12.6805778491172
+loss_domain	ERG-dependent IK1-down	85	22	25.8823529411765
+H3K27ac_down_domain	Other IK1-down	623	81	13.0016051364366
+H3K27ac_down_domain	ERG-dependent IK1-down	85	20	23.5294117647059
+IKAROS_CON_domain	Other IK1-down	623	31	4.97592295345104
+IKAROS_CON_domain	ERG-dependent IK1-down	85	13	15.2941176470588
+ERG_CON_domain	Other IK1-down	623	58	9.30979133226324
+ERG_CON_domain	ERG-dependent IK1-down	85	14	16.4705882352941
+joint_IKAROS_ERG_domain	Other IK1-down	623	14	2.24719101123596
+joint_IKAROS_ERG_domain	ERG-dependent IK1-down	85	10	11.7647058823529
+joint_IKAROS_ERG_H3K27ac_down_domain	Other IK1-down	623	13	2.08667736757624
+joint_IKAROS_ERG_H3K27ac_down_domain	ERG-dependent IK1-down	85	9	10.5882352941176

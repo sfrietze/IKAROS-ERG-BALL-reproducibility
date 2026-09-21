@@ -1,0 +1,7 @@
+comparison	feature	group1	group2	group1_feature	group1_total	group1_fraction	group2_feature	group2_total	group2_fraction	odds_ratio	conf_low	conf_high	pvalue	FDR
+94gene_high_rescue_significant_vs_other	loss_domain	Significant_positive	Other	4	23	0.173913043478261	18	62	0.290322580645161	0.518359100771471	0.143366267723543	Inf	0.917963828156777	0.917963828156777
+94gene_high_rescue_significant_vs_other	H3K27ac_down_domain	Significant_positive	Other	5	23	0.217391304347826	15	62	0.241935483870968	0.871742724770981	0.267632659934402	Inf	0.693302154521869	0.914226124770848
+94gene_high_rescue_significant_vs_other	IKAROS_CON_domain	Significant_positive	Other	4	23	0.173913043478261	9	62	0.145161290322581	1.23648332491606	0.318617253788316	Inf	0.489712180588597	0.914226124770848
+94gene_high_rescue_significant_vs_other	ERG_CON_domain	Significant_positive	Other	4	23	0.173913043478261	10	62	0.161290322580645	1.09355098619081	0.285803879187846	Inf	0.561305798325133	0.914226124770848
+94gene_high_rescue_significant_vs_other	joint_IKAROS_ERG_domain	Significant_positive	Other	3	23	0.130434782608696	7	62	0.112903225806452	1.17620533240424	0.240800066118871	Inf	0.543159428134886	0.914226124770848
+94gene_high_rescue_significant_vs_other	joint_IKAROS_ERG_H3K27ac_down_domain	Significant_positive	Other	2	23	0.0869565217391304	7	62	0.112903225806452	0.750693361726438	0.104728828379904	Inf	0.761855103975707	0.914226124770848

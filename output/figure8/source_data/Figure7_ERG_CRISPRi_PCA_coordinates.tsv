@@ -1,0 +1,9 @@
+sample_id	PC1	PC2	sample_number	original_name	cell_line	experiment_code	condition	guide	control_class	replicate	qc_flag_vendor	primary_analysis
+M72NNN_1	-20.0362125819269	9.50713628121769	1	control_P_NT1_rep_1	PDX2	P	control	NT1	non_targeting	1	pass	yes
+M72NNN_2	-19.7398847189916	10.0007016984933	2	control_P_NT2_rep_1	PDX2	P	control	NT2	non_targeting	1	pass	yes
+M72NNN_3	-11.1191221773131	-9.24054476329256	3	Exp_P_ERG_g1_rep_1	PDX2	P	ERG_CRISPRi	ERG_g1	ERG_targeting	1	pass	yes
+M72NNN_4	-11.3158323022627	-8.74062342596429	4	Exp_P_ERG_g2_rep_1	PDX2	P	ERG_CRISPRi	ERG_g2	ERG_targeting	1	pass	yes
+M72NNN_5	18.6312398245896	14.8463369902623	5	control_P_NT1_rep_2	PDX2	P	control	NT1	non_targeting	2	pass	yes
+M72NNN_6	17.9561979882899	14.1668298994382	6	control_P_NT2_rep_2	PDX2	P	control	NT2	non_targeting	2	pass	yes
+M72NNN_7	7.19698388223945	-19.4132325280913	7	Exp_P_ERG_g1_rep_2	PDX2	P	ERG_CRISPRi	ERG_g1	ERG_targeting	2	pass	yes
+M72NNN_8	18.4266300853748	-11.1266041520635	8	Exp_P_ERG_g2_rep_2	PDX2	P	ERG_CRISPRi	ERG_g2	ERG_targeting	2	pass	yes

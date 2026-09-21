@@ -1,0 +1,4 @@
+direction_class	n_domains	n_with_joint_anchor	n_with_IK1_down	n_with_ERG_CRISPRi_down	n_with_both_down
+Loss	576	71	118	35	24
+Mixed	126	15	20	4	1
+Gain	345	0	14	5	0

@@ -1,0 +1,2 @@
+top20_loss_domain_DEGs	top20_loss_domain_down	top20_loss_domain_up	background_DEGs	background_down	background_up	background_down_fraction	fisher_OR	fisher_p	binomial_p
+15	15	0	3078	1850	1228	0.601039636127355	Inf	0.000495148640296396	0.000482554859647664

@@ -1,0 +1,14 @@
+anchor	anchor_degree	H3K27ac_state	IKAROS_state	ERG_CON_rep1	ERG_CON_rep2	ERG_IK1_rep1	ERG_IK1_rep2	ERG_replicate_state	joint_state
+chr2:172280000-172290000	1	Down	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172310000-172320000	4	Down	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172320000-172330000	1	Down	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172330000-172340000	4	Neither	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172340000-172350000	1	Down	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172350000-172360000	5	Down	CON_specific	TRUE	FALSE	FALSE	FALSE	Not_reproducible	CON_specific__Not_reproducible
+chr2:172370000-172380000	5	Down	CON_specific	TRUE	FALSE	FALSE	FALSE	Not_reproducible	CON_specific__Not_reproducible
+chr2:172380000-172390000	1	Down	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172390000-172400000	7	Down	CON_specific	TRUE	TRUE	FALSE	FALSE	CON_only	CON_specific__CON_only
+chr2:172460000-172470000	2	Neither	None	TRUE	TRUE	FALSE	TRUE	CON_only	None__CON_only
+chr2:172400000-172410000	1	Neither	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172420000-172430000	1	Neither	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible
+chr2:172430000-172440000	1	Neither	None	FALSE	FALSE	FALSE	FALSE	Not_reproducible	None__Not_reproducible

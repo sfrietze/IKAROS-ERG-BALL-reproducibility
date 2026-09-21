@@ -1,0 +1,2 @@
+comparison	both_up	ERG_up_total	IK1_up_total	shared_genes	odds_ratio	conf_low	conf_high	pvalue
+IK1_up_enrichment_among_ERG_CRISPRi_up	36	115	451	11630	12.1795193879845	8.43483249052673	Inf	2.06469915988269e-23

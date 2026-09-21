@@ -1,0 +1,4 @@
+gene_id	comparator	log2FC_vs_NT2	gene_name	gene_biotype
+ENSG00000157554	CD19	-0.157463530946131	ERG	protein_coding
+ENSG00000157554	ERG_g1	-0.366377618681825	ERG	protein_coding
+ENSG00000157554	ERG_g2	-0.393657917885857	ERG	protein_coding

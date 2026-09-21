@@ -1,0 +1,5 @@
+metric	value
+Pearson_NES_r	0.689115738330171
+Spearman_NES_rho	0.71871793935359
+concordant_direction_percent	80.0605754669359
+significant_in_both_guides	20

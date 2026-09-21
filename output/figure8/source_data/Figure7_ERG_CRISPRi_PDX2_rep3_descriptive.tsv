@@ -1,0 +1,4 @@
+sample_id	sample_number	original_name	cell_line	experiment_code	condition	guide	control_class	replicate	qc_flag_vendor	primary_analysis	ERG_count	ERG_CPM
+M72NNN_10	10	control_P_NT2_rep_3	PDX2	P	control	NT2	non_targeting	3	low_reads	no	268	92.9611512469918
+M72NNN_11	11	Exp_P_ERG_g1_rep_3	PDX2	P	ERG_CRISPRi	ERG_g1	ERG_targeting	3	very_low_reads	no	5	33.8005287484313
+M72NNN_12	12	Exp_P_ERG_g2_rep_3	PDX2	P	ERG_CRISPRi	ERG_g2	ERG_targeting	3	pass	no	158	23.1789924812571

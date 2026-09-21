@@ -1,0 +1,12 @@
+metric	value
+shared_genes	11630
+IK1_DEGs	1172
+IK1_down	721
+IK1_up	451
+ERG_CRISPRi_DEGs	296
+ERG_CRISPRi_down	181
+ERG_CRISPRi_up	115
+both_significant	143
+both_down	85
+both_up	36
+opposite_significant	22
