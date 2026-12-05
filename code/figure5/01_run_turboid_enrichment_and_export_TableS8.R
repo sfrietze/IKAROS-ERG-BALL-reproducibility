@@ -61,18 +61,14 @@ if (length(missing_cols) > 0) {
   )
 }
 
-# Detect adjusted-P columns if present.
-ik1_adj_col <- if ("EV_vs_IK1_p.adj" %in% colnames(df_wide)) {
-  "EV_vs_IK1_p.adj"
-} else {
-  NULL
-}
+# Recalculate Benjamini-Hochberg adjusted P values across all
+# 665 tested proteins.
 
-ik6_adj_col <- if ("EV_vs_IK6_p.adj" %in% colnames(df_wide)) {
-  "EV_vs_IK6_p.adj"
-} else {
-  NULL
-}
+df_wide <- df_wide %>%
+  mutate(
+    EV_vs_IK1_BH = p.adjust(EV_vs_IK1_p.val, method = "BH"),
+    EV_vs_IK6_BH = p.adjust(EV_vs_IK6_p.val, method = "BH")
+  )
 
 # Significant proximal interactors:
 # nominal P < 0.05 and |effect| > 0.58 in either IK1 or IK6 vs EV/NLS.
@@ -100,16 +96,18 @@ message(
   length(sig_proteins)
 )
 
-# Build export table while preserving adjusted P-values when available.
+# Positive effects indicate greater abundance with IK1 or IK6
+# relative to the NLS/empty-vector control.
+
 df_export <- df_sig %>%
   transmute(
     Protein = name,
-    IK1_vs_NLS_effect = EV_vs_IK1_diff,
+    IK1_vs_NLS_effect = -EV_vs_IK1_diff,
     IK1_vs_NLS_nominal_P = EV_vs_IK1_p.val,
-    IK1_vs_NLS_adjusted_P = if (!is.null(ik1_adj_col)) .data[[ik1_adj_col]] else NA_real_,
-    IK6_vs_NLS_effect = EV_vs_IK6_diff,
+    IK1_vs_NLS_BH_adjusted_P = EV_vs_IK1_BH,
+    IK6_vs_NLS_effect = -EV_vs_IK6_diff,
     IK6_vs_NLS_nominal_P = EV_vs_IK6_p.val,
-    IK6_vs_NLS_adjusted_P = if (!is.null(ik6_adj_col)) .data[[ik6_adj_col]] else NA_real_
+    IK6_vs_NLS_BH_adjusted_P = EV_vs_IK6_BH
   )
 
 # Enrichment databases used for Table S8.
@@ -146,8 +144,6 @@ combined_enrichment <- bind_rows(
     Overlap,
     P.value,
     Adjusted.P.value,
-    Old.P.value,
-    Old.Adjusted.P.value,
     Odds.Ratio,
     Combined.Score,
     Genes
@@ -213,8 +209,19 @@ write_tsv(
   )
 )
 
+legend <- data.frame(
+  Description = c(
+    "Table S8. IKAROS proximity interactome and functional enrichment.",
+    "Proximal interactors were selected using nominal P < 0.05 and absolute effect > 0.58 in either IK1 versus NLS or IK6 versus NLS.",
+    "Positive effects indicate greater abundance with IK1 or IK6 relative to NLS; negative effects indicate lower abundance.",
+    "BH-adjusted P values were calculated separately for each comparison across all 665 tested proteins.",
+    "Functional enrichment was performed using the 196 selected proteins with Enrichr GO Molecular Function 2021 and Reactome 2022."
+  )
+)
+
 write.xlsx(
   list(
+    Legend = legend,
     Proximal_Interactors = df_export,
     Functional_Enrichment = combined_enrichment
   ),
