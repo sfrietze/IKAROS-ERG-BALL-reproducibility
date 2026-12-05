@@ -1,4 +1,4 @@
-# B-ALL IKAROS/ERG manuscript analysis repository
+# IKAROS-ERG B-ALL reproducibility repository
 
 This repository contains the analysis code, processed input data, source data, and figure outputs associated with the manuscript.
 
@@ -87,7 +87,7 @@ Additional details and the complete archive contents are documented in
 ## Large reproducibility data
 
 Large sequencing-derived signal files and HiChIP matrices required by the
-figure-generation scripts are distributed separately through Zenodo. The
+figure-generation scripts are distributed separately through Dryad. The
 files retain the repository-relative paths expected by the scripts.
 
 `data_manifest/zenodo_files.tsv` lists the 43 large reproducibility files,
@@ -107,3 +107,9 @@ repository:
 
 These resources should be obtained from their respective source databases when
 rerunning analyses that require them.
+
+## Data availability
+
+Sequencing data are deposited in GEO under accession numbers GSE310976, GSE345122, GSE345042, GSE342407, GSE310887, GSE310890, GSE310891, GSE310958, and GSE310959.
+
+Processed data and additional files required for computational reproduction are available through Dryad: https://doi.org/10.5061/dryad.fqz612k7x
