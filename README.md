@@ -75,7 +75,7 @@ The PECA sample-network files are organized within per-sample subdirectories.
 
 `09_plot_Figure2BCD_BM_TF_programs.py` uses processed B-lineage AnnData
 objects from the healthy bone marrow multiome workflow. Large processed
-multiome objects are archived on Zenodo (DOI: `10.5281/zenodo.22084269`),
+multiome objects are archived on Dryad (DOI: `10.5061/dryad.fqz612k7x`),
 including:
 
     scRNA/adata_filtered.h5ad
@@ -90,11 +90,11 @@ Large sequencing-derived signal files and HiChIP matrices required by the
 figure-generation scripts are distributed separately through Dryad. The
 files retain the repository-relative paths expected by the scripts.
 
-`data_manifest/zenodo_files.tsv` lists the 43 large reproducibility files,
+`data_manifest/dryad_files.tsv` lists the 43 large reproducibility files,
 their sizes in bytes, and SHA256 checksums.
 
-Figure 2 multiome data are archived separately at Zenodo DOI
-`10.5281/zenodo.22084269` and are documented in
+Figure 2 multiome data are archived separately at Dryad DOI
+`10.5061/dryad.fqz612k7x` and are documented in
 `code/figure2/multiome/README.md`.
 
 ## External reference data

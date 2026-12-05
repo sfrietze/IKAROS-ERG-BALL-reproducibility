@@ -3,9 +3,9 @@
 Supplemental Figure 2 extends the healthy human bone marrow developmental
 analysis shown in Figure 2.
 
-Large processed multiome inputs are archived on Zenodo:
+Large processed multiome inputs are archived on Dryad:
 
-    DOI: 10.5281/zenodo.22084269
+    DOI: 10.5061/dryad.fqz612k7x
 
 ## Figure S2E
 
@@ -22,7 +22,7 @@ The linked-accessibility analysis uses:
     pseudobulk_scATAC/Pre_Bs.bw
     pseudobulk_scATAC/Immature_B.bw
 
-from the Zenodo archive.
+from the Dryad archive.
 
 Linked accessibility is prepared with:
 

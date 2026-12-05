@@ -69,9 +69,9 @@ Figure source-data tables are stored under:
 ## Large processed data
 
 Large processed multiome objects required by the final Figure 2 and
-Supplemental Figure 2 workflows are archived on Zenodo:
+Supplemental Figure 2 workflows are archived on Dryad:
 
-    DOI: 10.5281/zenodo.22084269
+    DOI: 10.5061/dryad.fqz612k7x
 
 Archive contents used by these analyses include:
 
@@ -90,7 +90,7 @@ Archive contents used by these analyses include:
     pseudobulk_scATAC/Pre_Bs.bw
     pseudobulk_scATAC/Immature_B.bw
 
-The Zenodo archive includes a file manifest and SHA-256 checksums. Small
+The Dryad archive includes a file manifest and SHA-256 checksums. Small
 figure-specific inputs, source-data tables, plotting resources, and analysis
 code are maintained in this GitHub repository.
 
@@ -166,7 +166,7 @@ The V2 SCENIC+ inputs used to reconstruct the developmental trajectory were:
     dem_results.hdf5
 
 These processed objects are archived with the Figure 2 reproducibility
-dataset on Zenodo (DOI: 10.5281/zenodo.22084269) under:
+dataset on Dryad (DOI: 10.5061/dryad.fqz612k7x) under:
 
     scenicplus/scplusmdata.h5mu
     scenicplus/ctx_results.hdf5
@@ -254,11 +254,11 @@ The final Figure 2H tracks are generated with:
     code/figure2/multiome/figures/Figure2H_ERG_scATAC_tracks.R
 
 The six stage-specific BigWigs are archived with the Figure 2
-reproducibility dataset on Zenodo (DOI: 10.5281/zenodo.22084269) under:
+reproducibility dataset on Dryad (DOI: 10.5061/dryad.fqz612k7x) under:
 
     pseudobulk_scATAC/
 
-After downloading the Zenodo data archive:
+After downloading the Dryad data archive:
 
     export FIG2_SCATAC_BW_DIR="/path/to/pseudobulk_scATAC"
     export FIG2_GTF="/path/to/gencode.v36.annotation.gtf"
