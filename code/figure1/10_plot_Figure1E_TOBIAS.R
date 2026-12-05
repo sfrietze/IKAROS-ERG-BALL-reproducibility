@@ -28,7 +28,7 @@ plot_dt <- dt[
   by = TF
 ]
 
-plot_dt[, score := -footprint_score_change]
+plot_dt[, score := footprint_score_change]
 plot_dt[, direction := ifelse(score > 0, "Activated", "Inhibited")]
 
 plot_dt[, TF := factor(

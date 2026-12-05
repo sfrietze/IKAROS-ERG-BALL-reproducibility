@@ -272,7 +272,7 @@ tobias[
   ,
   `:=`(
     footprint_delta =
-      -footprint_score_change,
+      footprint_score_change,
     absolute_footprint_delta =
       abs(footprint_score_change)
   )

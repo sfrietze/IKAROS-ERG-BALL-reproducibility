@@ -110,7 +110,7 @@ tf_info <- tf_info %>%
         pvalue = as.numeric(
           Combined_GFP_Combined_IK_pvalue
         ),
-        score_change = as.numeric(
+        score_change = -as.numeric(
           Combined_GFP_Combined_IK_change
         ),
         direction = if_else(
@@ -651,7 +651,7 @@ table_s5 <- tobias %>%
     IK1_bound_sites = as.integer(
       Combined_IK_bound
     ),
-    footprint_score_change = as.numeric(
+    footprint_score_change = -as.numeric(
       Combined_GFP_Combined_IK_change
     ),
     pvalue = as.numeric(
