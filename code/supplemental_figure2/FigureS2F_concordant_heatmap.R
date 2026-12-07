@@ -310,8 +310,8 @@ make_side_plot <- function(cluster_name) {
     ,
     xpos := fifelse(
       cell_line == "MXP5",
-      fifelse(condition == "CON", 1, 2),
-      fifelse(condition == "CON", 3.2, 4.2)
+      fifelse(condition == "CON", 1, 3),
+      fifelse(condition == "CON", 2, 4)
     )
   ]
 
@@ -346,8 +346,8 @@ make_side_plot <- function(cluster_name) {
       color = "grey50"
     ) +
     scale_x_continuous(
-      breaks = c(1, 2, 3.2, 4.2),
-      labels = c("CON", "IK1", "CON", "IK1")
+      breaks = c(1, 2, 3, 4),
+      labels = c("MXP5\nCON", "PDX2\nCON", "MXP5\nIK1", "PDX2\nIK1")
     ) +
     labs(
       x = NULL,
